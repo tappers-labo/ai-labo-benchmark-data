@@ -1,0 +1,1 @@
+[{"op":"open","returncode":0,"sequence":0},{"op":"snapshot","returncode":0,"sequence":1},{"op":"click","returncode":0,"sequence":2},{"op":"fill","returncode":0,"sequence":3},{"op":"fill","returncode":0,"sequence":4},{"op":"click","returncode":0,"sequence":5},{"op":"screenshot","returncode":0,"sequence":6},{"op":"SUBMIT","returncode":0,"sequence":7}]

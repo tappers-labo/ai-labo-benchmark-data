@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at_utc": "2026-12-01T15:02:44Z",
+  "generated_at_jst": "2026-12-02 00:02:44 JST",
+  "experiments_total": 96,
+  "runs_exported": 95,
+  "include_actions_trace": true,
+  "json_files_exported": 1798,
+  "runs_total_bytes": 25977415,
+  "sha256": {
+    "data/bill_of_design.json": "3e4da1d16239272bcfe4fe30242d40df5dc40f12d679ecb2bfdfd04b7db897a1",
+    "data/experiments_master.csv": "59f4e034c0fb7c1ae192b327566c6ad6b9ea2157bc6bcd67a48acca477c07cd7",
+    "data/experiments_master.json": "4c3124b979ff676fd2cac5e219db013cd779d5330e2c39cc0b8ba099b078680a",
+    "data/experiments_master.jsonl": "43441ce5e060c3d80742298799c5a7aecf621a6f3b26cda9f3d7037d225c97e3"
+  },
+  "verification_receipt": {
+    "files_scanned": 1805,
+    "json_parse_errors": [],
+    "hit_counts": {
+      "private_ip_hits": 0,
+      "users_path_hits": 0,
+      "home_path_hits": 0,
+      "file_uri_hits": 0,
+      "secret_token_hits": 0,
+      "personal_name_hits": 0
+    },
+    "hit_samples": [],
+    "passed": true
+  }
+}

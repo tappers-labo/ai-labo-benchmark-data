@@ -1,0 +1,1 @@
+{"agent_exit_status":"Submitted","candidate_iterations":1,"elapsed_seconds_including_transfer_and_grading":36.223954644,"evaluation_passed":true,"human_edits":0,"independent_cases":3,"model_calls":8,"result":"E03_passed","run_id":"e03-20261027-vm207-01","submitted":true,"tool":"pi-autoresearch","version":"1.9.0","vmid":207}
