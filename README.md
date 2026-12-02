@@ -2,7 +2,7 @@
 
 * **Interactive Trial Explorer (GitHub Pages):** https://tappers-labo.github.io/ai-labo-benchmark-data
 * **Dataset Repository:** https://github.com/tappers-labo/ai-labo-benchmark-data
-* **Experiments Covered:** `96` (`E01`–`E95` + `E56A`) | **Sanitized Raw Runs:** `95` | **Raw JSON Files:** `1798`
+* **Experiments Covered:** `104` (`E01`–`E95` + `E56A`) | **Sanitized Raw Runs:** `103` | **Raw JSON Files:** `1978`
 
 ## Directory Structure
 

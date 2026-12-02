@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0.0",
-  "generated_at_utc": "2026-12-01T15:41:49Z",
-  "generated_at_jst": "2026-12-02 00:41:49 JST",
-  "experiments_total": 96,
-  "runs_exported": 95,
+  "generated_at_utc": "2026-12-02T03:40:47Z",
+  "generated_at_jst": "2026-12-02 12:40:47 JST",
+  "experiments_total": 104,
+  "runs_exported": 103,
   "include_actions_trace": true,
-  "json_files_exported": 1798,
-  "runs_total_bytes": 25977415,
+  "json_files_exported": 1978,
+  "runs_total_bytes": 27981219,
   "sha256": {
-    "data/bill_of_design.json": "3e4da1d16239272bcfe4fe30242d40df5dc40f12d679ecb2bfdfd04b7db897a1",
-    "data/experiments_master.csv": "bd2d876679b4fbf274746690831c2eff8799962a65dc9ac467f8f385a7cfe435",
-    "data/experiments_master.json": "19b963ff433ee7616e1507331f88480dd16cd414fab05285307e60fd19f79f54",
-    "data/experiments_master.jsonl": "542e0f85c7d5748ebfee5e17e47ef2b7981886db7730e0dcad3a630967c88a0c"
+    "data/bill_of_design.json": "e6c07ebaa3396a2e04a9c689f85569766d5c8579efa6cb15eda7a37789672014",
+    "data/experiments_master.csv": "a81bfea25689ff93b0b1fb4ff9800df0e6a733801f6ff0804f079e618607d7dd",
+    "data/experiments_master.json": "8eebe1a7f7b2b490db6cd3a59bd256fd026ef26fcb110517871f16845ad242e9",
+    "data/experiments_master.jsonl": "590ae4b1cd0cc3d496cfb3829dc9677eb18f2bf2047e18a754cea8f9db8cb905"
   },
   "verification_receipt": {
-    "files_scanned": 1805,
+    "files_scanned": 1985,
     "json_parse_errors": [],
     "hit_counts": {
       "private_ip_hits": 0,
