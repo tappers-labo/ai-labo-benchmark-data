@@ -1,20 +1,24 @@
 {
-  "schema_version": "1.0.0",
-  "generated_at_utc": "2026-12-02T03:40:47Z",
-  "generated_at_jst": "2026-12-02 12:40:47 JST",
+  "schema_version": "1.1.0",
+  "generated_at_utc": "2026-12-02T23:54:58Z",
+  "generated_at_jst": "2026-12-03 08:54:58 JST",
   "experiments_total": 104,
+  "reports_exported": 104,
+  "bill_of_design_md_path": "data/bill_of_design_ja.md",
+  "sponsors_enabled": false,
   "runs_exported": 103,
   "include_actions_trace": true,
   "json_files_exported": 1978,
   "runs_total_bytes": 27981219,
   "sha256": {
-    "data/bill_of_design.json": "e6c07ebaa3396a2e04a9c689f85569766d5c8579efa6cb15eda7a37789672014",
-    "data/experiments_master.csv": "a81bfea25689ff93b0b1fb4ff9800df0e6a733801f6ff0804f079e618607d7dd",
-    "data/experiments_master.json": "8eebe1a7f7b2b490db6cd3a59bd256fd026ef26fcb110517871f16845ad242e9",
-    "data/experiments_master.jsonl": "590ae4b1cd0cc3d496cfb3829dc9677eb18f2bf2047e18a754cea8f9db8cb905"
+    "data/bill_of_design.json": "3f7ca3061684a1a45c1cd2c89d0edac9af37f610ec6d1b9710a2bec4245f86ee",
+    "data/experiments_master.csv": "66aab2b9f19d4899e76943f20e3b45ac81e39873f54266df88c92fd1db58ccf2",
+    "data/experiments_master.json": "48f4357b5a64ac757e68d2e9e2e8051836eff0a97165962562d11373db76a065",
+    "data/experiments_master.jsonl": "b46ef78ebfe8bfab3fb8d47a97c8d3ccdf97813ff44d40e3719f4697e6d1c0c9",
+    "data/bill_of_design_ja.md": "25f9247966019bf81891f1b1042ea5c3d141276ccc6303e384033e2c8d7d3b77"
   },
   "verification_receipt": {
-    "files_scanned": 1985,
+    "files_scanned": 2090,
     "json_parse_errors": [],
     "hit_counts": {
       "private_ip_hits": 0,

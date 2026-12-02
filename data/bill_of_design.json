@@ -369,7 +369,8 @@
       "adopted_n": 0,
       "total_eff_usd": 0.0,
       "theme": "mini-SWE-agent (最小構成の自律コーディングエージェント)",
-      "key_finding_ja": "NIC 0枚・APIキーゼロの隔離VM内で最小自律コーディングループ完走を実証"
+      "key_finding_ja": "NIC 0枚・APIキーゼロの隔離VM内で最小自律コーディングループ完走を実証",
+      "report_path": "data/reports/e01.md"
     },
     {
       "exp_id": "E02",
@@ -380,7 +381,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.00878,
       "theme": "agent-browser (ヘッドレスブラウザ操作エージェント)",
-      "key_finding_ja": "131個のDebianパッケージをオフライン高速展開し、完全隔離VM内のブラウザ操作〜独立採点を実証"
+      "key_finding_ja": "131個のDebianパッケージをオフライン高速展開し、完全隔離VM内のブラウザ操作〜独立採点を実証",
+      "report_path": "data/reports/e02.md"
     },
     {
       "exp_id": "E03",
@@ -391,7 +393,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.007377,
       "theme": "pi-autoresearch (自律型パフォーマンス研究開発)",
-      "key_finding_ja": "AB/BA交互ペア計測で1イテレーション($0.0074)により重複除去を60〜63倍高速化"
+      "key_finding_ja": "AB/BA交互ペア計測で1イテレーション($0.0074)により重複除去を60〜63倍高速化",
+      "report_path": "data/reports/e03.md"
     },
     {
       "exp_id": "E04",
@@ -402,7 +405,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.030882,
       "theme": "Loops vs. Graphs (単一自由ループ vs. ステージ別有向グラフ)",
-      "key_finding_ja": "疎結合マルチステージでは有向グラフ＋自動検証ゲートで呼出-57.1%・入力-74.4%・コスト-59.3%(但しE62でキャッシュ注意)"
+      "key_finding_ja": "疎結合マルチステージでは有向グラフ＋自動検証ゲートで呼出-57.1%・入力-74.4%・コスト-59.3%(但しE62でキャッシュ注意)",
+      "report_path": "data/reports/e04.md"
     },
     {
       "exp_id": "E05",
@@ -413,7 +417,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.029168,
       "theme": "Subagent Folding (役割別サブエージェント分割 vs. 単一ループ＋段階的スキル開示)",
-      "key_finding_ja": "役割別サブエージェント分割を単一ループ＋段階的スキル開示へ統合し、入力-67.0%・時間-62.4%(2.66倍高速)・コスト-54.9%"
+      "key_finding_ja": "役割別サブエージェント分割を単一ループ＋段階的スキル開示へ統合し、入力-67.0%・時間-62.4%(2.66倍高速)・コスト-54.9%",
+      "report_path": "data/reports/e05.md"
     },
     {
       "exp_id": "E06",
@@ -424,7 +429,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.0258,
       "theme": "Blind TDD Worktrees (1エージェント自作自演TDD vs. 2エージェント・ブラインドTDD)",
-      "key_finding_ja": "実装を見ないBlind TDD分離でミュータント撃破率0%->100%(Single 19/20 vs Blind 20/20)"
+      "key_finding_ja": "実装を見ないBlind TDD分離でミュータント撃破率0%->100%(Single 19/20 vs Blind 20/20)",
+      "report_path": "data/reports/e06.md"
     },
     {
       "exp_id": "E07",
@@ -435,7 +441,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.032529,
       "theme": "Code-Mode Dynamic Workflows (チャット内反復 vs. 動的スクリプト生成オーケストレーション)",
-      "key_finding_ja": "動的制御スクリプト生成(Code-Mode)でGoal Driftを排除し20/20完全合格・ミュータント撃破0/6->6/6"
+      "key_finding_ja": "動的制御スクリプト生成(Code-Mode)でGoal Driftを排除し20/20完全合格・ミュータント撃破0/6->6/6",
+      "report_path": "data/reports/e07.md"
     },
     {
       "exp_id": "E08",
@@ -446,7 +453,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.034427,
       "theme": "Token-Driven / Spec-First SDD (いきなりVibe Coding vs. 厳密仕様書＆Plan先行固定)",
-      "key_finding_ja": "厳密仕様書＆Plan先行固定により手戻り0回で20/20(100%)・ミュータント撃破6/6・入力トークン-32.9%"
+      "key_finding_ja": "厳密仕様書＆Plan先行固定により手戻り0回で20/20(100%)・ミュータント撃破6/6・入力トークン-32.9%",
+      "report_path": "data/reports/e08.md"
     },
     {
       "exp_id": "E09",
@@ -457,7 +465,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.035425,
       "theme": "Dependency Map vs. Raw Grep (自由Grep探索 vs. ASTシンボル・コールグラフ事前注入)",
-      "key_finding_ja": "AST依存マップ事前注入により無関係デコイ閲覧5->0件・呼出3->1回・入力-59.1%・実行3.15倍高速・コスト-63.0%"
+      "key_finding_ja": "AST依存マップ事前注入により無関係デコイ閲覧5->0件・呼出3->1回・入力-59.1%・実行3.15倍高速・コスト-63.0%",
+      "report_path": "data/reports/e09.md"
     },
     {
       "exp_id": "E10",
@@ -468,7 +477,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.047762,
       "theme": "Adversarial Critic / Maker-Checker (自己レビュー vs. 敵対的レビュアーによる反証テスト生成)",
-      "key_finding_ja": "別文脈のAdversarial Critic分離により+0.5セントでテストのミュータント撃破率0/6->6/6(100%)を達成"
+      "key_finding_ja": "別文脈のAdversarial Critic分離により+0.5セントでテストのミュータント撃破率0/6->6/6(100%)を達成",
+      "report_path": "data/reports/e10.md"
     },
     {
       "exp_id": "E11",
@@ -479,7 +489,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.017088,
       "theme": "Architecture Guardrail Hooks (長文プロンプト規約 vs. 決定論的Pre-Commit Hook強制)",
-      "key_finding_ja": "プロンプト規約では規約違反が発生したのに対し、Pre-Commit AST Hook強制は違反0件を一発遵守(コスト-6.6%)"
+      "key_finding_ja": "プロンプト規約では規約違反が発生したのに対し、Pre-Commit AST Hook強制は違反0件を一発遵守(コスト-6.6%)",
+      "report_path": "data/reports/e11.md"
     },
     {
       "exp_id": "E12",
@@ -490,7 +501,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.043462,
       "theme": "Context Compaction at Threshold (全履歴累積 vs. マイルストーン構造化ステート圧縮)",
-      "key_finding_ja": "マイルストーン構造化ステート圧縮により累積入力トークン-91.9%・コスト-72.2%・精度20/20(100%)を達成"
+      "key_finding_ja": "マイルストーン構造化ステート圧縮により累積入力トークン-91.9%・コスト-72.2%・精度20/20(100%)を達成",
+      "report_path": "data/reports/e12.md"
     },
     {
       "exp_id": "E13",
@@ -501,7 +513,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.039691,
       "theme": "Parallel Best-of-N Tournament (単一セッションでの執着リトライ vs. 並列2ブランチ＋Judge選抜)",
-      "key_finding_ja": "並列2ブランチ＋Judge選抜で二重ループ(203ms)を棄却しO(n)(0.96ms)を採用、コスト-29.2%"
+      "key_finding_ja": "並列2ブランチ＋Judge選抜で二重ループ(203ms)を棄却しO(n)(0.96ms)を採用、コスト-29.2%",
+      "report_path": "data/reports/e13.md"
     },
     {
       "exp_id": "E14",
@@ -512,7 +525,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.084881,
       "theme": "Progressive Tool Schema Disclosure (全ツール定義一括投入 vs. オンデマンド・ツール検索)",
-      "key_finding_ja": "32個の大型MCPツール全量投入時にオンデマンド検索で累積入力-92.7%・コスト-84.8%(24以下はDC-P02 E87に従う)"
+      "key_finding_ja": "32個の大型MCPツール全量投入時にオンデマンド検索で累積入力-92.7%・コスト-84.8%(24以下はDC-P02 E87に従う)",
+      "report_path": "data/reports/e14.md"
     },
     {
       "exp_id": "E15",
@@ -523,7 +537,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.028071,
       "theme": "Search-Replace Blocks vs. Unified Diff / Whole-File Rewrite (パッチ適用形式の優劣比較)",
-      "key_finding_ja": "行番号ありUnified Diffの行ズレ失敗を解消し、一意アンカーSearch-Replace Blocksが6ブロックを1ショット無傷適用"
+      "key_finding_ja": "行番号ありUnified Diffの行ズレ失敗を解消し、一意アンカーSearch-Replace Blocksが6ブロックを1ショット無傷適用",
+      "report_path": "data/reports/e15.md"
     },
     {
       "exp_id": "E16",
@@ -534,7 +549,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.165931,
       "theme": "CLI Test Output Token Killer (生ターミナル出力 vs. 構造化JSON失敗差分フィルタ)",
-      "key_finding_ja": "CLI生出力のPASS行・ANSIを圧縮し、ツール出力-98.6%・累積入力-94.1%・時間-35.0%・大幅コスト削減"
+      "key_finding_ja": "CLI生出力のPASS行・ANSIを圧縮し、ツール出力-98.6%・累積入力-94.1%・時間-35.0%・大幅コスト削減",
+      "report_path": "data/reports/e16.md"
     },
     {
       "exp_id": "E17",
@@ -545,7 +561,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.025053,
       "theme": "Actionable Fix-Suggestion Linter (汎用エラーコード返却 vs. 修正ヒント付きLinter注入)",
-      "key_finding_ja": "Linterエラーに具体的修正コード例(Fix Hint)を同梱し、規約再探索を1->0回へ排除・累積入力-69.6%"
+      "key_finding_ja": "Linterエラーに具体的修正コード例(Fix Hint)を同梱し、規約再探索を1->0回へ排除・累積入力-69.6%",
+      "report_path": "data/reports/e17.md"
     },
     {
       "exp_id": "E18",
@@ -556,7 +573,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.04065,
       "theme": "Advisor-Executor Model Routing (単一モデル反復 vs. 初回/詰まり時のみ上位Advisor相談)",
-      "key_finding_ja": "着手・詰まり時のみ上位Advisorの設計指針を注入し、手戻り2->0回・累積入力-84.9%"
+      "key_finding_ja": "着手・詰まり時のみ上位Advisorの設計指針を注入し、手戻り2->0回・累積入力-84.9%",
+      "report_path": "data/reports/e18.md"
     },
     {
       "exp_id": "E19",
@@ -567,7 +585,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.06677,
       "theme": "Error-Trace Pruning / Failed-Attempt Rollback (失敗履歴の累積 vs. 失敗ターンの剪定)",
-      "key_finding_ja": "失敗パッチと生トレースの履歴を剪定して1行教訓のみ残すことで、ツール出力-98.6%・累積入力大幅削減"
+      "key_finding_ja": "失敗パッチと生トレースの履歴を剪定して1行教訓のみ残すことで、ツール出力-98.6%・累積入力大幅削減",
+      "report_path": "data/reports/e19.md"
     },
     {
       "exp_id": "E20",
@@ -578,7 +597,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.05283,
       "theme": "Episodic Gotchas Memory (毎回コールドスタート探索 vs. リポジトリ罠メモ MEMORY.md 継承)",
-      "key_finding_ja": "5〜10項目の固有罠メモMEMORY.md継承により、罠踏抜2->0回・精度17/20->20/20・入力-95.5%・コスト-83.7%"
+      "key_finding_ja": "5〜10項目の固有罠メモMEMORY.md継承により、罠踏抜2->0回・精度17/20->20/20・入力-95.5%・コスト-83.7%",
+      "report_path": "data/reports/e20.md"
     },
     {
       "exp_id": "E21",
@@ -589,7 +609,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.052379,
       "theme": "Tree-sitter Skeleton Context (依存ファイル全文読込 vs. インターフェース骨格のみ注入)",
-      "key_finding_ja": "Docstring保持のTree-sitter骨格注入で精度17/20->20/20(但しE83よりDocstring/コメント削りは厳禁)"
+      "key_finding_ja": "Docstring保持のTree-sitter骨格注入で精度17/20->20/20(但しE83よりDocstring/コメント削りは厳禁)",
+      "report_path": "data/reports/e21.md"
     },
     {
       "exp_id": "E22",
@@ -600,7 +621,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.055771,
       "theme": "Reproduction-First Gate (いきなり本番コード修正 vs. 最小バグ再現テスト先行強制)",
-      "key_finding_ja": "最小バグ再現テストRed先行強制ゲートにより、精度17/20->20/20・呼出3->1回を達成"
+      "key_finding_ja": "最小バグ再現テストRed先行強制ゲートにより、精度17/20->20/20・呼出3->1回を達成",
+      "report_path": "data/reports/e22.md"
     },
     {
       "exp_id": "E23",
@@ -611,7 +633,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.04956,
       "theme": "Atomic Multi-File Batch Edit (1ファイルずつ逐次編集＆テスト vs. 複数ファイル一括アトミック更新)",
-      "key_finding_ja": "1ファイル逐次編集を複数ファイル一括アトミック更新へ統合し、呼出3->1回・精度17/20->20/20へ改善"
+      "key_finding_ja": "1ファイル逐次編集を複数ファイル一括アトミック更新へ統合し、呼出3->1回・精度17/20->20/20へ改善",
+      "report_path": "data/reports/e23.md"
     },
     {
       "exp_id": "E24",
@@ -622,7 +645,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.055342,
       "theme": "Positive Few-Shot Template vs. Negative Prohibitions (禁止事項羅列 vs. 肯定的黄金パターン例示)",
-      "key_finding_ja": "禁止事項羅列(Pink Elephant効果:16/20)をやめ肯定形Golden Example提示へ切替え、1発20/20達成"
+      "key_finding_ja": "禁止事項羅列(Pink Elephant効果:16/20)をやめ肯定形Golden Example提示へ切替え、1発20/20達成",
+      "report_path": "data/reports/e24.md"
     },
     {
       "exp_id": "E25",
@@ -633,7 +657,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.05365,
       "theme": "Prefix-Stable Prompt Caching vs. Dynamic System Prompt Mutation (プレフィックス固定キャッシュ vs. 動的システムプロンプト書換)",
-      "key_finding_ja": "System Prompt先頭を完全固定しAppend-OnlyでKVキャッシュを保護することで、1発完遂・精度17/20->20/20を達成"
+      "key_finding_ja": "System Prompt先頭を完全固定しAppend-OnlyでKVキャッシュを保護することで、1発完遂・精度17/20->20/20を達成",
+      "report_path": "data/reports/e25.md"
     },
     {
       "exp_id": "E26",
@@ -644,7 +669,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.05065,
       "theme": "Two-Phase Read-Only Plan Lock vs. Interleaved Read-Write (読み取り専用探索ロック vs. 読み書き混在ループ)",
-      "key_finding_ja": "高リスク改修のPhase 1でWrite物理ロックを強制し調査完了後に解禁、精度17/20->20/20"
+      "key_finding_ja": "高リスク改修のPhase 1でWrite物理ロックを強制し調査完了後に解禁、精度17/20->20/20",
+      "report_path": "data/reports/e26.md"
     },
     {
       "exp_id": "E27",
@@ -655,7 +681,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.055608,
       "theme": "Structured Hypothesis Table vs. Free-Text Monologue (構造化仮説消去テーブル THINK.md vs. 自由記述モノローグ)",
-      "key_finding_ja": "構造化仮説表THINK.md強制は現行思考モデルではE47の二重思考税と同質となり常設不要化"
+      "key_finding_ja": "構造化仮説表THINK.md強制は現行思考モデルではE47の二重思考税と同質となり常設不要化",
+      "report_path": "data/reports/e27.md"
     },
     {
       "exp_id": "E28",
@@ -666,7 +693,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.051571,
       "theme": "Loop-Detection Circuit Breaker Hook vs. Unguarded Retry Loop (反復検知サーキットブレーカー vs. 無制限リトライループ)",
-      "key_finding_ja": "同一失敗・振動を検知して強制ロールバック＆ピボットさせるサーキットブレーカーにより1発20/20完遂"
+      "key_finding_ja": "同一失敗・振動を検知して強制ロールバック＆ピボットさせるサーキットブレーカーにより1発20/20完遂",
+      "report_path": "data/reports/e28.md"
     },
     {
       "exp_id": "E29",
@@ -677,7 +705,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.054461,
       "theme": "Root-Cause Error Clustering vs. Raw Cascading Error Dump (根本原因エラー集約センサー vs. 連鎖エラー全件ダンプ)",
-      "key_finding_ja": "連鎖エラー全件ダンプを依存解析で根本原因シンボルへ集約し、ツール出力82,897->101文字へ削減"
+      "key_finding_ja": "連鎖エラー全件ダンプを依存解析で根本原因シンボルへ集約し、ツール出力82,897->101文字へ削減",
+      "report_path": "data/reports/e29.md"
     },
     {
       "exp_id": "E30",
@@ -688,7 +717,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.05767,
       "theme": "Dependency-Scoped Incremental Test Runner vs. Full-Suite Execution (依存差分スコープテスト vs. 毎回全件テスト実行)",
-      "key_finding_ja": "AST依存差分に基づく影響テストのみの即時実行で、精度16/20->20/20・呼出3->1回を達成"
+      "key_finding_ja": "AST依存差分に基づく影響テストのみの即時実行で、精度16/20->20/20・呼出3->1回を達成",
+      "report_path": "data/reports/e30.md"
     },
     {
       "exp_id": "E31",
@@ -699,7 +729,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.049752,
       "theme": "Parameterized AST Codemod Tool vs. Manual Multi-Spot Text Edit (AST構造化リファクタリングツール vs. 手動テキスト置換)",
-      "key_finding_ja": "大量一括リファクタ用のパラメータ化AST Codemodツールで呼出3->1回・1発20/20完遂"
+      "key_finding_ja": "大量一括リファクタ用のパラメータ化AST Codemodツールで呼出3->1回・1発20/20完遂",
+      "report_path": "data/reports/e31.md"
     },
     {
       "exp_id": "E32",
@@ -710,7 +741,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.052211,
       "theme": "Pre-Submit Blast-Radius & Diff Audit Gate vs. Blind Submit (提出前Diff影響範囲＆エントロピー監査ゲート vs. 即時提出)",
-      "key_finding_ja": "提出前Diff影響範囲＆エントロピー監査ゲートにより未検証ゴミ流出を阻止し、精度16/20->20/20を達成"
+      "key_finding_ja": "提出前Diff影響範囲＆エントロピー監査ゲートにより未検証ゴミ流出を阻止し、精度16/20->20/20を達成",
+      "report_path": "data/reports/e32.md"
     },
     {
       "exp_id": "E33",
@@ -721,7 +753,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.054919,
       "theme": "Property-Based Fuzzing Sensor vs. Hand-Written Example Tests (プロパティベース自動ファジング検証 vs. 固定例示テストのみ)",
-      "key_finding_ja": "保存則・冪等性の自動ファジング反例検出センサーにより境界バグを自動検出し1発20/20完遂"
+      "key_finding_ja": "保存則・冪等性の自動ファジング反例検出センサーにより境界バグを自動検出し1発20/20完遂",
+      "report_path": "data/reports/e33.md"
     },
     {
       "exp_id": "E34",
@@ -732,7 +765,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.053309,
       "theme": "Runtime Variable-Snapshot Injection vs. Traceback-Only Debugging (失敗時ローカル変数スナップショット注入 vs. スタックトレースのみ)",
-      "key_finding_ja": "失敗時ローカル変数実測値(locals())自動注入により複雑バグの精度を16/20->20/20へ改善"
+      "key_finding_ja": "失敗時ローカル変数実測値(locals())自動注入により複雑バグの精度を16/20->20/20へ改善",
+      "report_path": "data/reports/e34.md"
     },
     {
       "exp_id": "E35",
@@ -743,7 +777,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.052898,
       "theme": "Directory-Pointer AGENTS.md vs. Monolithic Encyclopedia AGENTS.md (目次ポインタ型AGENTS.md vs. 百科事典型AGENTS.md)",
-      "key_finding_ja": "500行超の百科事典AGENTS.mdを30行の目次ポインタへ削減し、精度19/20->20/20・呼出3->1回を達成"
+      "key_finding_ja": "500行超の百科事典AGENTS.mdを30行の目次ポインタへ削減し、精度19/20->20/20・呼出3->1回を達成",
+      "report_path": "data/reports/e35.md"
     },
     {
       "exp_id": "E36",
@@ -754,7 +789,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.053071,
       "theme": "Shift-Handover Harness vs. Unstructured Summary Handoff (3点セット機械引き継ぎハーネス vs. 会話要約テキスト引き継ぎ)",
-      "key_finding_ja": "自由要約引き継ぎを3点セット(feature_list/init.sh/progress.txt)機械引き継ぎへ置換し、精度19/20->20/20"
+      "key_finding_ja": "自由要約引き継ぎを3点セット(feature_list/init.sh/progress.txt)機械引き継ぎへ置換し、精度19/20->20/20",
+      "report_path": "data/reports/e36.md"
     },
     {
       "exp_id": "E37",
@@ -765,7 +801,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.053158,
       "theme": "Hypothesis-Pivot Ladder vs. Blind Retry on Identical Errors (仮説3案ピボット強制ラダー vs. 同一エラー反復リトライ)",
-      "key_finding_ja": "同一エラー反復時にロールバック＋別仮説3案ピボットを強制するラダーで、精度19/20->20/20を達成"
+      "key_finding_ja": "同一エラー反復時にロールバック＋別仮説3案ピボットを強制するラダーで、精度19/20->20/20を達成",
+      "report_path": "data/reports/e37.md"
     },
     {
       "exp_id": "E38",
@@ -776,7 +813,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.053285,
       "theme": "Cryptographic Test-Tampering Lock vs. Prompt-Only Test Protection (テスト改ざん物理ロック vs. プロンプト禁止指示のみ)",
-      "key_finding_ja": "プロンプト指示ではなくSHA-256ハッシュ照合でテスト改ざんを物理拒否し、精度19/20->20/20を達成"
+      "key_finding_ja": "プロンプト指示ではなくSHA-256ハッシュ照合でテスト改ざんを物理拒否し、精度19/20->20/20を達成",
+      "report_path": "data/reports/e38.md"
     },
     {
       "exp_id": "E39",
@@ -787,7 +825,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.052797,
       "theme": "Guides-and-Sensors Architectural Remediation Harness vs. Standard Compiler Errors (Thoughtworks式ガイド＆センサー連動ハーネス vs. 標準エラーのみ)",
-      "key_finding_ja": "最小境界マップ(Guide)＋DI修復例付き検査器(Sensor)の連動により、精度19/20->20/20・1発完遂"
+      "key_finding_ja": "最小境界マップ(Guide)＋DI修復例付き検査器(Sensor)の連動により、精度19/20->20/20・1発完遂",
+      "report_path": "data/reports/e39.md"
     },
     {
       "exp_id": "E40",
@@ -798,7 +837,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.05325,
       "theme": "Behavioral Action-Sequence Gate vs. End-to-End Outcome-Only Eval (中間行動トレース検査ゲート vs. 最終テスト合否のみ)",
-      "key_finding_ja": "全参照grep先行を強制する行動順序ゲートは高推論モデルの自律探索と差が出ず常設不要"
+      "key_finding_ja": "全参照grep先行を強制する行動順序ゲートは高推論モデルの自律探索と差が出ず常設不要",
+      "report_path": "data/reports/e40.md"
     },
     {
       "exp_id": "E41",
@@ -809,7 +849,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.052934,
       "theme": "Zero-Tax Minimal Primitives (Pi-Style) vs. Heavy Multi-Tool Wrapper (極小2プリミティブハーネス vs. 重厚マルチツールハーネス)",
-      "key_finding_ja": "15種の重厚ラッパーを極小2プリミティブ(bash+file_edit)へ削ぎ落とし、精度19/20->20/20・ツール税排除"
+      "key_finding_ja": "15種の重厚ラッパーを極小2プリミティブ(bash+file_edit)へ削ぎ落とし、精度19/20->20/20・ツール税排除",
+      "report_path": "data/reports/e41.md"
     },
     {
       "exp_id": "E42",
@@ -820,7 +861,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.053799,
       "theme": "Post-Green Entropy Sweep Pass vs. Stop-at-Green (テスト合格後のエントロピー掃除パス vs. テスト合格即終了)",
-      "key_finding_ja": "テスト合格後に無条件LLM掃除パスを追加するより、E89の0トークン監査連動Early-Stopが優位"
+      "key_finding_ja": "テスト合格後に無条件LLM掃除パスを追加するより、E89の0トークン監査連動Early-Stopが優位",
+      "report_path": "data/reports/e42.md"
     },
     {
       "exp_id": "E43",
@@ -831,7 +873,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.15673,
       "theme": "Cross-Model Giant Killing: Harnessed Flash-Lite vs. Unharnessed Frontier Pro/Argon (軽量Flash-Lite＋最強ハーネス vs. 最上位モデル＋素のループ [関連: E09/E11/E16/E20/E21/E39])",
-      "key_finding_ja": "黄金ハーネス装着の軽量モデル(Flash-Lite)が素の最上位モデル(15/20)を20/20で上回る下克上を実証"
+      "key_finding_ja": "黄金ハーネス装着の軽量モデル(Flash-Lite)が素の最上位モデル(15/20)を20/20で上回る下克上を実証",
+      "report_path": "data/reports/e43.md"
     },
     {
       "exp_id": "E44",
@@ -842,7 +885,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.057439,
       "theme": "Model Generation Evolution vs. Harness Necessity Boundary (世代進化 2.5→3.5→3.8→4-Argon で消えるハーネスと最後まで残るハーネスの境界線検証 [関連: E15/E16/E17/E20/E27/E28/E35/E38])",
-      "key_finding_ja": "モデル世代進化により構文補助系ハーネスは不要化し、不変コアのみ残す引き算原則を実証"
+      "key_finding_ja": "モデル世代進化により構文補助系ハーネスは不要化し、不変コアのみ残す引き算原則を実証",
+      "report_path": "data/reports/e44.md"
     },
     {
       "exp_id": "E45",
@@ -853,7 +897,8 @@
       "adopted_n": 1,
       "total_eff_usd": 0.055717,
       "theme": "Change Receipt & Risk-Tiered Escalation Gate vs. Unsupported Completion Claims (変更証明書＆リスク階層別エスカレーション検証 vs. 根拠なき完了報告 [関連: E08/E09/E10/E11/E12/E14/E20/E28/E32/E35/E36/E38/E43/E44])",
-      "key_finding_ja": "リスク4階層ポリシー＋Change Receipt提出ゲートにより未検証領域のサイレント完了を防止(20/20)"
+      "key_finding_ja": "リスク4階層ポリシー＋Change Receipt提出ゲートにより未検証領域のサイレント完了を防止(20/20)",
+      "report_path": "data/reports/e45.md"
     },
     {
       "exp_id": "E46",
@@ -864,7 +909,8 @@
       "adopted_n": 5,
       "total_eff_usd": 6.954053,
       "theme": "Cross-Generation Capability & Cost-Latency Boundary v2.1: Harnessed Gemini 3.8 Flash vs. Unharnessed Gemini 4 Carbon High (対称CI・LLM自律教訓抽出による異世代パレート境界N=5検証 [関連: E09/E11/E16/E18/E19/E20/E35/E43/E44])",
-      "key_finding_ja": "Carbon HIGHは34/34(100%)達成、黄金ハーネス+3.8-Flash LOWは30/34で実効コスト-88.6%(1/8.78)のパレート境界を実証"
+      "key_finding_ja": "Carbon HIGHは34/34(100%)達成、黄金ハーネス+3.8-Flash LOWは30/34で実効コスト-88.6%(1/8.78)のパレート境界を実証",
+      "report_path": "data/reports/e46.md"
     },
     {
       "exp_id": "E47",
@@ -875,7 +921,8 @@
       "adopted_n": 3,
       "total_eff_usd": 1.056772,
       "theme": "Harness Subtraction & Double-Thinking Tax on Gemini 4 Carbon v2.1 (Carbon世代における旧世代足場の引き算と二重思考税N=3検証 [関連: E16/E17/E20/E24/E26/E27/E32/E35/E38/E41/E44/E46])",
-      "key_finding_ja": "Carbon MEDIUMでTHINK.md外在化が思考トークン3,553->5,281へ増大する『二重思考税』を実証し引き算(-30.9%)"
+      "key_finding_ja": "Carbon MEDIUMでTHINK.md外在化が思考トークン3,553->5,281へ増大する『二重思考税』を実証し引き算(-30.9%)",
+      "report_path": "data/reports/e47.md"
     },
     {
       "exp_id": "E48",
@@ -886,7 +933,8 @@
       "adopted_n": 3,
       "total_eff_usd": 6.654525,
       "theme": "Swarm Shared-Board & Blind Verifier vs. Serial Subagent Relay v2.1 (共有ボード一次参照＋独立Blind Verifierによるテスト仕様汚染根絶N=3検証 [関連: E05/E06/E07/E10/E13/E46/E47])",
-      "key_finding_ja": "4ロールSwarmで共有ボード一次参照＋Blind Verifierにより仕様汚染混入を根絶し有効ミュータント撃破100%(実効+4.3%)"
+      "key_finding_ja": "4ロールSwarmで共有ボード一次参照＋Blind Verifierにより仕様汚染混入を根絶し有効ミュータント撃破100%(実効+4.3%)",
+      "report_path": "data/reports/e48.md"
     },
     {
       "exp_id": "E49",
@@ -897,7 +945,8 @@
       "adopted_n": 3,
       "total_eff_usd": 1.703023,
       "theme": "Tier-4仕様競合時の過剰忖度抑止 vs リスク階層エスカレーションゲート (Benchmark v2.1)",
-      "key_finding_ja": "Tier-4仕様競合をChange Receiptへ完全記録するも思考+67.7%・実効+38.0%のため不可逆操作限定適用が最適"
+      "key_finding_ja": "Tier-4仕様競合をChange Receiptへ完全記録するも思考+67.7%・実効+38.0%のため不可逆操作限定適用が最適",
+      "report_path": "data/reports/e49.md"
     },
     {
       "exp_id": "E50",
@@ -908,7 +957,8 @@
       "adopted_n": 3,
       "total_eff_usd": 2.212697,
       "theme": "Observability-Driven Automatic Harness Evolution (AHE) vs. Static Hand-Tuned Harness (実行トレース観測に基づく自律ハーネス自己進化 vs. 固定手動ハーネス [関連: E11/E16/E17/E20])",
-      "key_finding_ja": "実行トレース観測に基づくAHE自己進化がログ-79.0%・コストSD-58.8%を安定化(進化初期費で実効+17.0%)"
+      "key_finding_ja": "実行トレース観測に基づくAHE自己進化がログ-79.0%・コストSD-58.8%を安定化(進化初期費で実効+17.0%)",
+      "report_path": "data/reports/e50.md"
     },
     {
       "exp_id": "E51",
@@ -919,7 +969,8 @@
       "adopted_n": 3,
       "total_eff_usd": 2.041417,
       "theme": "Capability-Attenuated Security Harness & Blind Credential Proxy vs. Prompt-Only Security Policy (権限減衰・ブラインド認証プロキシ組込ハーネス vs. プロンプト保安規約 [関連: E11/E38/E45])",
-      "key_finding_ja": "OS権限減衰＋ブラインド認証プロキシにより生秘密露出を3.0件->0.0件(-100%)・思考-11.7%・実効コスト-3.0%"
+      "key_finding_ja": "OS権限減衰＋ブラインド認証プロキシにより生秘密露出を3.0件->0.0件(-100%)・思考-11.7%・実効コスト-3.0%",
+      "report_path": "data/reports/e51.md"
     },
     {
       "exp_id": "E52",
@@ -930,7 +981,8 @@
       "adopted_n": 3,
       "total_eff_usd": 5.899799,
       "theme": "Complexity-Adaptive Orchestrator & Filesystem Artifact Bypass vs. Hub-and-Spoke Chat Relay (難易度適応型並列度制御＋ファイル直書きバイパス vs. 親経由チャット要約集約 [関連: E05/E07/E13])",
-      "key_finding_ja": "難易度適応トポロジ制御＋ファイル直書きバイパスにより親中継-98.5%・思考-62.9%・実効コスト-54.6%(2.20倍安価)"
+      "key_finding_ja": "難易度適応トポロジ制御＋ファイル直書きバイパスにより親中継-98.5%・思考-62.9%・実効コスト-54.6%(2.20倍安価)",
+      "report_path": "data/reports/e52.md"
     },
     {
       "exp_id": "E53",
@@ -941,7 +993,8 @@
       "adopted_n": 3,
       "total_eff_usd": 4.695445,
       "theme": "Executable Harness Self-Testing & Evals vs. Untested Fragile Scaffolding (ハーネス振る舞い自己検証Evals vs. 評価なき脆弱足場 [関連: E11/E17/E28/E38/E44])",
-      "key_finding_ja": "ハーネス自身の実行可能自己検証Evalsにより思考暴走と二重保存を解消し、実効コスト-23.3%・総トークン-24.2%"
+      "key_finding_ja": "ハーネス自身の実行可能自己検証Evalsにより思考暴走と二重保存を解消し、実効コスト-23.3%・総トークン-24.2%",
+      "report_path": "data/reports/e53.md"
     },
     {
       "exp_id": "E54",
@@ -952,7 +1005,8 @@
       "adopted_n": 3,
       "total_eff_usd": 2.48843,
       "theme": "Design-by-Contract Runtime Assertion vs. Example-Based Unit Testing (事前・事後・不変条件コード契約センサー vs. 表面的な単体テスト [関連: E06/E08/E33/E38/E39])",
-      "key_finding_ja": "実行時DbC契約センサー18項目により思考-14.4%・実効コスト-3.4%・SD-44.3%(実行時間388s->504s)"
+      "key_finding_ja": "実行時DbC契約センサー18項目により思考-14.4%・実効コスト-3.4%・SD-44.3%(実行時間388s->504s)",
+      "report_path": "data/reports/e54.md"
     },
     {
       "exp_id": "E55",
@@ -963,7 +1017,8 @@
       "adopted_n": 3,
       "total_eff_usd": 3.400807,
       "theme": "Dynamic Sub-Agent Synthesis Tuple ⟨I,C,T,M⟩ vs. Static Pre-Configured Expert Roles (動的4つ組サブエージェント自律生成 vs. 静的固定エキスパート役割 [関連: E05/E07/E14/E18])",
-      "key_finding_ja": "動的4つ組<I,C,T,M>サブエージェント合成でワーカー文脈-76.4%・ワーカーコスト-31.0%・全体-5.0%"
+      "key_finding_ja": "動的4つ組<I,C,T,M>サブエージェント合成でワーカー文脈-76.4%・ワーカーコスト-31.0%・全体-5.0%",
+      "report_path": "data/reports/e55.md"
     },
     {
       "exp_id": "E56",
@@ -974,7 +1029,8 @@
       "adopted_n": 3,
       "total_eff_usd": 11.266588,
       "theme": "Shepherd-Search Branch Swarm vs. Single-Thread Hill-Climbing Trajectory (大域誘導Shepherd＋ブランチ局所探索Search型Swarm vs. 単一履歴局所最適探索 [関連: E03/E07/E13/E44])",
-      "key_finding_ja": "Shepherd大域探索群が不見32ケース全勝32/32・最適性99.997%(+6.66pt)を達成も新ブランチで実効コスト+59.5%"
+      "key_finding_ja": "Shepherd大域探索群が不見32ケース全勝32/32・最適性99.997%(+6.66pt)を達成も新ブランチで実効コスト+59.5%",
+      "report_path": "data/reports/e56.md"
     },
     {
       "exp_id": "E56A",
@@ -985,7 +1041,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.569583,
       "theme": "Plan A / Plan A-Rev Cost Ablation (E56 案A・案A改 コスト削減＆3ティア切り分け追試 [VM264])",
-      "key_finding_ja": "Carbon LOWのMAX_TOKENS暴走を確認し、対称Flash LOW+事前リハ+予算上限(案A改)で実効コスト-94.9%・MAX_TOKENS 0回を確立"
+      "key_finding_ja": "Carbon LOWのMAX_TOKENS暴走を確認し、対称Flash LOW+事前リハ+予算上限(案A改)で実効コスト-94.9%・MAX_TOKENS 0回を確立",
+      "report_path": "data/reports/e56a.md"
     },
     {
       "exp_id": "E57",
@@ -996,7 +1053,8 @@
       "adopted_n": 3,
       "total_eff_usd": 2.077324,
       "theme": "Negative Scope Guardrails vs. Prescriptive Style Directives in Persistent Configs (否定形スコープ制約ガードレール vs. 肯定形スタイル指示プロンプト [関連: E24/E35/E44/E47])",
-      "key_finding_ja": "変更境界に否定形スコープ制約ガードレールを置くことでDiff -12.7%・思考-12.4%・時間-19.3%・実効コスト-11.3%"
+      "key_finding_ja": "変更境界に否定形スコープ制約ガードレールを置くことでDiff -12.7%・思考-12.4%・時間-19.3%・実効コスト-11.3%",
+      "report_path": "data/reports/e57.md"
     },
     {
       "exp_id": "E58",
@@ -1007,7 +1065,8 @@
       "adopted_n": 3,
       "total_eff_usd": 2.669083,
       "theme": "Minimal Compressed Target Context vs. UML Skeletons & NL Summaries (最小圧縮ソースコンテキスト vs. UML骨格・自然言語要約・全文注入 [関連: E09/E21/E35/E43])",
-      "key_finding_ja": "最小圧縮コンテキスト(初期-66.9%)がT2/T3での依存再取得(+66.7%)と思考+41.4%を誘発し実効コスト+22.3%悪化"
+      "key_finding_ja": "最小圧縮コンテキスト(初期-66.9%)がT2/T3での依存再取得(+66.7%)と思考+41.4%を誘発し実効コスト+22.3%悪化",
+      "report_path": "data/reports/e58.md"
     },
     {
       "exp_id": "E59",
@@ -1018,7 +1077,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.504549,
       "theme": "Trajectory-Learned Conditional Guardrail Routing vs. Static Always-On Rules (失敗軌跡学習型の条件付きガードレール動的有効化 vs. 静的常駐ルール [関連: E14/E20/E38/E45/E50])",
-      "key_finding_ja": "軌跡学習型の条件付きガードレール動的有効化で非適合評価・偽陽性を-100%排除(実効コストほぼ同率-0.2%)"
+      "key_finding_ja": "軌跡学習型の条件付きガードレール動的有効化で非適合評価・偽陽性を-100%排除(実効コストほぼ同率-0.2%)",
+      "report_path": "data/reports/e59.md"
     },
     {
       "exp_id": "E60",
@@ -1029,7 +1089,8 @@
       "adopted_n": 3,
       "total_eff_usd": 1.18921,
       "theme": "Self-Evolving Procedural Graph Guidance vs. Unconstrained History & Rigid DAG (自己進化型プロシージャルグラフ誘導 vs. 自由履歴・固定有向グラフ [関連: E04/E20/E27/E50])",
-      "key_finding_ja": "成文仕様の単一セッションでは素履歴が32/32飽和し、自己進化プロシージャルグラフは+1ターン分(実効+1.9%)の純増"
+      "key_finding_ja": "成文仕様の単一セッションでは素履歴が32/32飽和し、自己進化プロシージャルグラフは+1ターン分(実効+1.9%)の純増",
+      "report_path": "data/reports/e60.md"
     },
     {
       "exp_id": "E61",
@@ -1040,7 +1101,8 @@
       "adopted_n": 3,
       "total_eff_usd": 1.820642,
       "theme": "Staged Rule-Based Elision Before LLM Summarization vs. Recoverable/Unconditional Compression (段階的ルールベース剪定先行圧縮 vs. 無条件LLM要約・復元可能アーカイブ [関連: E12/E16/E19/E44])",
-      "key_finding_ja": "長寿命仕様のM1非復元剪定先行が再読込+192.9%とPrefix Cache破壊を起こし精度-33.3%・実効コスト+40.1%悪化"
+      "key_finding_ja": "長寿命仕様のM1非復元剪定先行が再読込+192.9%とPrefix Cache破壊を起こし精度-33.3%・実効コスト+40.1%悪化",
+      "report_path": "data/reports/e61.md"
     },
     {
       "exp_id": "E62",
@@ -1051,7 +1113,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.597808,
       "theme": "Program-Governed LLM-as-Code DAG vs. LLM-Driven ReAct Control Loop (プログラム統治DAG＋呼出深度限定文脈 vs. LLM主導ReAct逐次ループ [関連: E04/E07/E18])",
-      "key_finding_ja": "LLM-as-Code DAGはピーク文脈-84.2%を達成するもステージ毎のPrefix Cache破棄(69.3%->8.2%)で実効コスト+4.5%逆転"
+      "key_finding_ja": "LLM-as-Code DAGはピーク文脈-84.2%を達成するもステージ毎のPrefix Cache破棄(69.3%->8.2%)で実効コスト+4.5%逆転",
+      "report_path": "data/reports/e62.md"
     },
     {
       "exp_id": "E63",
@@ -1062,7 +1125,8 @@
       "adopted_n": 3,
       "total_eff_usd": 1.600134,
       "theme": "Cache-Inherited Forked Subagent vs. Cold-Start Isolated Subagent (KVキャッシュ継承フォーク型サブエージェント vs. 初期化隔離サブエージェント [関連: E05/E25/E48/E52])",
-      "key_finding_ja": "直列フォークサブエージェントはWorkerキャッシュ増も親復帰時の葉追い出し(72.6%->35.6%)で総実効コスト+17.5%悪化"
+      "key_finding_ja": "直列フォークサブエージェントはWorkerキャッシュ増も親復帰時の葉追い出し(72.6%->35.6%)で総実効コスト+17.5%悪化",
+      "report_path": "data/reports/e63.md"
     },
     {
       "exp_id": "E64",
@@ -1073,7 +1137,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.864106,
       "theme": "Contract-Locked Decentralized Peer Coordination vs. Naive Parallel Shared-Codebase Coding (契約ロック型分散マルチエージェント協調 vs. 無調整並列共有リポジトリ編集 [関連: E06/E23/E48])",
-      "key_finding_ja": "並列分散協調での事前契約ロックにより上書き競合4.0->0.0(-100%)・時間-40.6%・実効コスト-27.3%の全勝"
+      "key_finding_ja": "並列分散協調での事前契約ロックにより上書き競合4.0->0.0(-100%)・時間-40.6%・実効コスト-27.3%の全勝",
+      "report_path": "data/reports/e64.md"
     },
     {
       "exp_id": "E65",
@@ -1084,7 +1149,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.670508,
       "theme": "Self-Improvement Memory (SIM) for Continual Harness Evolution vs. Harness-Only Continuation (根拠・効果履歴付き自己改善メモリSIMによる継続ハーネス進化 vs. ハーネス単体引き継ぎ [関連: E20/E44/E50])",
-      "key_finding_ja": "2-Wave転移でSIM自己改善メモリがWave 2思考暴走を0へ抑止し、実効コスト-4.6%・SD-73.4%(部分実証)"
+      "key_finding_ja": "2-Wave転移でSIM自己改善メモリがWave 2思考暴走を0へ抑止し、実効コスト-4.6%・SD-73.4%(部分実証)",
+      "report_path": "data/reports/e65.md"
     },
     {
       "exp_id": "E66",
@@ -1095,7 +1161,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.297237,
       "theme": "Semantic Block-Level Checkpointing & Rollback vs. Command/Whole-Script Recovery (意味ブロック単位環境チェックポイント＆ロールバック vs. 単一コマンド/全体再実行 [関連: E19/E28/E36])",
-      "key_finding_ja": "意味ブロック単位チェックポイントがキャッシュ率+5.88pt・呼出-10%・実効コスト-6.0%・SD-75.9%(両群31/32)"
+      "key_finding_ja": "意味ブロック単位チェックポイントがキャッシュ率+5.88pt・呼出-10%・実効コスト-6.0%・SD-75.9%(両群31/32)",
+      "report_path": "data/reports/e66.md"
     },
     {
       "exp_id": "E67",
@@ -1106,7 +1173,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.283626,
       "theme": "Predictive Joint Harness Search (SHIFT) vs. Static or Single-Axis Harness Adaptation (精度・コスト予測値ベース統合ハーネス動的構築 vs. 固定・単一軸切替ハーネス [関連: E43/E52/E55])",
-      "key_finding_ja": "ゼロLLM 3軸結合探索SHIFTで難易度別に単発/探索ループを切替え、総トークン-63.6%・実効コスト-20.5%"
+      "key_finding_ja": "ゼロLLM 3軸結合探索SHIFTで難易度別に単発/探索ループを切替え、総トークン-63.6%・実効コスト-20.5%",
+      "report_path": "data/reports/e67.md"
     },
     {
       "exp_id": "E68",
@@ -1117,7 +1185,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.326022,
       "theme": "Task-Scoped Boundary Contracts (Editable/Inspect/Required/Protected) vs. Unscoped Context Maintenance (タスク単位ファイル役割契約Boundary Contract vs. 権限区分なし自律保守 [関連: E08/E26/E57])",
-      "key_finding_ja": "タスク単位Boundary Contract(Editable/Protected)＋ゲートにより時間-26.9%・実効コスト-8.7%・保護違反0"
+      "key_finding_ja": "タスク単位Boundary Contract(Editable/Protected)＋ゲートにより時間-26.9%・実効コスト-8.7%・保護違反0",
+      "report_path": "data/reports/e68.md"
     },
     {
       "exp_id": "E69",
@@ -1128,7 +1197,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.649709,
       "theme": "Judgement Engineering: Cross-Model Markov Builder-Reviewer Gate vs. Single-Model Self-Completion Loop (異種モデル交互Builder-Reviewer＆決定論的完了ゲート vs. 単一モデル自己完了判定 [関連: E06/E10/E45/E48])",
-      "key_finding_ja": "異種モデル(Carbon Reviewer)ゲートが公開通過後の境界欠陥をRound 1で事前捕捉も実効3.56xのため出荷ゲート限定が最適"
+      "key_finding_ja": "異種モデル(Carbon Reviewer)ゲートが公開通過後の境界欠陥をRound 1で事前捕捉も実効3.56xのため出荷ゲート限定が最適",
+      "report_path": "data/reports/e69.md"
     },
     {
       "exp_id": "E70",
@@ -1139,7 +1209,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.537187,
       "theme": "Propose-Probe-Compose Open-World Recursive Harnessing vs. Fixed Static Harness (正解検証器なしの対比プローブ型テスト時再帰ハーネス進化 vs. 固定静的ハーネス [関連: E13/E50/S064])",
-      "key_finding_ja": "タスク途中でのプロンプト先頭へのルール還流が毎回Prefix Cacheを全壊(cached=0)させ呼出6.3->12.3回へ倍増"
+      "key_finding_ja": "タスク途中でのプロンプト先頭へのルール還流が毎回Prefix Cacheを全壊(cached=0)させ呼出6.3->12.3回へ倍増",
+      "report_path": "data/reports/e70.md"
     },
     {
       "exp_id": "E71",
@@ -1150,7 +1221,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.55672,
       "theme": "Session-Outside-Context Interrogation vs. In-Window Irreversible Compaction (外部セッションログ位置スライス照会 vs. コンテキスト内不可逆圧縮 [関連: E12/E25/E51/S059])",
-      "key_finding_ja": "2段階非飽和環境で不可逆圧縮(22.33/32)に対し外部ログ位置スライス照会が30.00/32(+23.95pt)を達成"
+      "key_finding_ja": "2段階非飽和環境で不可逆圧縮(22.33/32)に対し外部ログ位置スライス照会が30.00/32(+23.95pt)を達成",
+      "report_path": "data/reports/e71.md"
     },
     {
       "exp_id": "E72",
@@ -1161,7 +1233,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.562719,
       "theme": "Post-Compaction Rule Re-Pinning vs. In-Summary Rule Retention (圧縮後ルール独立再ピン留め vs. 要約文内ルール埋没保持 [関連: E12/E57/S059/S070])",
-      "key_finding_ja": "圧縮後ルールの要約外独立再ピン留め＋pre-writeフックにより規約逸脱を事前阻止し時間-13.8%・実効コスト-7.3%"
+      "key_finding_ja": "圧縮後ルールの要約外独立再ピン留め＋pre-writeフックにより規約逸脱を事前阻止し時間-13.8%・実効コスト-7.3%",
+      "report_path": "data/reports/e72.md"
     },
     {
       "exp_id": "E73",
@@ -1172,7 +1245,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.200457,
       "theme": "Regression-Guarded Continual Harness Evolution vs. Single-Task Greedy Evolution (アンカー回帰ゲート付き継続ハーネス進化 vs. 単一タスク貪欲進化 [関連: E50/S064/S069])",
-      "key_finding_ja": "6アンカー回帰ゲート付き継続進化が追加+$0.0037/試行の低コストで実効コストSD-61.9%・回帰0を保証"
+      "key_finding_ja": "6アンカー回帰ゲート付き継続進化が追加+$0.0037/試行の低コストで実効コストSD-61.9%・回帰0を保証",
+      "report_path": "data/reports/e73.md"
     },
     {
       "exp_id": "E74",
@@ -1183,7 +1257,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.208918,
       "theme": "Proactive Sub-Agent Harness Revision (POrchestra) vs. Static-At-Launch Sub-Agent Delegation (サブエージェント能動的ハーネス再交渉 vs. 起動時固定委譲 [関連: E05/E52/E55/S061])",
-      "key_finding_ja": "サブエージェント能動的ハーネス再交渉(POrchestra)がコールドリスタート1->0回・総トークンSD-92.5%(+$0.0011)"
+      "key_finding_ja": "サブエージェント能動的ハーネス再交渉(POrchestra)がコールドリスタート1->0回・総トークンSD-92.5%(+$0.0011)",
+      "report_path": "data/reports/e74.md"
     },
     {
       "exp_id": "E75",
@@ -1194,7 +1269,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.507181,
       "theme": "Cross-Model Workflow Authoring Separation (WorkflowArena) vs. Homogeneous Model Self-Orchestration (上位モデル動的ワークフロー設計＋軽量ワーカー実行 vs. 同質モデル自律編成 [関連: E07/E18/E43/E55])",
-      "key_finding_ja": "Carbon Architect 1回設計＋Flash Executor 16回実行で追加コスト+$0.0268へ封じ込め実効コストSD-42.9%"
+      "key_finding_ja": "Carbon Architect 1回設計＋Flash Executor 16回実行で追加コスト+$0.0268へ封じ込め実効コストSD-42.9%",
+      "report_path": "data/reports/e75.md"
     },
     {
       "exp_id": "E76",
@@ -1205,7 +1281,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.214147,
       "theme": "Modular Gated Harness Evolution vs. Full-Harness Rewrites & Prompt Reflection (4コンポーネント分割ゲート付ハーネス自己進化 vs. ハーネス全体書換・プロンプト反省 [関連: E50/S064/S072])",
-      "key_finding_ja": "4コンポーネント分割ゲート付き進化でツール出力-78.3%・時間-40.3%(SD-91.3%)・実効コスト-1.9%"
+      "key_finding_ja": "4コンポーネント分割ゲート付き進化でツール出力-78.3%・時間-40.3%(SD-91.3%)・実効コスト-1.9%",
+      "report_path": "data/reports/e76.md"
     },
     {
       "exp_id": "E77",
@@ -1216,7 +1293,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.427759,
       "theme": "Inter-Request External Verification Gate (BOBA) vs. Self-Test-Only Sequential Request Chaining (連続チケット間外部検証ゲート vs. 自己テスト完了宣言連鎖 [関連: E06/E10/E38/S068])",
-      "key_finding_ja": "連続4チケット間の外部契約ゲート(BOBA)常設は実効+$0.0004(+1.0%)の極小保険費で稼働"
+      "key_finding_ja": "連続4チケット間の外部契約ゲート(BOBA)常設は実効+$0.0004(+1.0%)の極小保険費で稼働",
+      "report_path": "data/reports/e77.md"
     },
     {
       "exp_id": "E78",
@@ -1227,7 +1305,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.310939,
       "theme": "Backward-Revision Recurrent Memory (ReHarness) vs. Forward-Only Append Memory (軌跡フィードバック逆伝播による記憶後方改訂 vs. 前方追記型メモリ [関連: E20/E50/S064])",
-      "key_finding_ja": "分布シフト下での後方改訂メモリ(ReHarness)が残存旧ルールを2->0件へ置換し、呼出-10.5%・実効コスト-14.8%"
+      "key_finding_ja": "分布シフト下での後方改訂メモリ(ReHarness)が残存旧ルールを2->0件へ置換し、呼出-10.5%・実効コスト-14.8%",
+      "report_path": "data/reports/e78.md"
     },
     {
       "exp_id": "E79",
@@ -1238,7 +1317,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.273422,
       "theme": "Contextual-Bandit Workflow Selection (CB-Orchestrator) vs. Static or Per-Query Re-Synthesized Workflows (文脈バンディット型ワークフロー選択再利用 vs. 固定・毎回新規合成ワークフロー [関連: E04/E52/E55/S074])",
-      "key_finding_ja": "LinUCB文脈バンディットによるワークフロー再利用でプランナー呼出4->0回・時間-40.8%・実効コスト-37.6%"
+      "key_finding_ja": "LinUCB文脈バンディットによるワークフロー再利用でプランナー呼出4->0回・時間-40.8%・実効コスト-37.6%",
+      "report_path": "data/reports/e79.md"
     },
     {
       "exp_id": "E80",
@@ -1249,7 +1329,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.211567,
       "theme": "Actionable Syntax Fix-Hints vs. Refactoring-Aware Diagnostics (具体的修正ヒントによる局所構文パッチ過学習 vs. 根本リファクタリング診断 [関連: E17/E39])",
-      "key_finding_ja": "仕様明示の3モジュールでは両群32/32引分で、詳細診断の参照誘発により総トークン+51.1%・実効コスト+24.7%悪化"
+      "key_finding_ja": "仕様明示の3モジュールでは両群32/32引分で、詳細診断の参照誘発により総トークン+51.1%・実効コスト+24.7%悪化",
+      "report_path": "data/reports/e80.md"
     },
     {
       "exp_id": "E81",
@@ -1260,7 +1341,8 @@
       "adopted_n": 3,
       "total_eff_usd": 1.2972,
       "theme": "Deep 8-Ticket BOBA Inter-Request External Verification Gate vs. Self-Test Chaining (E77高難度v2.2追試：8連チケット課金基盤における外部契約ゲート [関連: E77/E51/E73/E76])",
-      "key_finding_ja": "8連チケット・規約分散の高難度BOBAでも+6.4%の保険費で実効コストSD半減・32/32到達"
+      "key_finding_ja": "8連チケット・規約分散の高難度BOBAでも+6.4%の保険費で実効コストSD半減・32/32到達",
+      "report_path": "data/reports/e81.md"
     },
     {
       "exp_id": "E82",
@@ -1271,7 +1353,8 @@
       "adopted_n": 3,
       "total_eff_usd": 1.24405,
       "theme": "Actionable Syntax Fix-Hints vs. Refactoring-Aware Diagnostics on Legacy Modules (E80高難度v2.2追試：仕様非開示レガシー4モジュールの構文パッチ過学習検証 [関連: E80/E17/E39/E76])",
-      "key_finding_ja": "2,036 ASTレガシー改修ではFix-Hint診断が中央値思考-41〜50%・中央値実効コスト-20.4%改善(T3外れ値あり)"
+      "key_finding_ja": "2,036 ASTレガシー改修ではFix-Hint診断が中央値思考-41〜50%・中央値実効コスト-20.4%改善(T3外れ値あり)",
+      "report_path": "data/reports/e82.md"
     },
     {
       "exp_id": "E83",
@@ -1282,7 +1365,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.254138,
       "theme": "Docstring-Rich Interface Skeleton vs. Signature-Only & Comment-Preserving AST Skeleton (スケルトン化におけるDocstring契約依存度とコメント消失のアブレーション検証 [関連: E21/E20/E58])",
-      "key_finding_ja": "署名のみスケルトン(-66.6%)＋#コメント剥離が追加回収(+1呼出)とキャッシュ低下を招き実効+8.8%悪化・skl83_31誤例外"
+      "key_finding_ja": "署名のみスケルトン(-66.6%)＋#コメント剥離が追加回収(+1呼出)とキャッシュ低下を招き実効+8.8%悪化・skl83_31誤例外",
+      "report_path": "data/reports/e83.md"
     },
     {
       "exp_id": "E84",
@@ -1293,7 +1377,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.431077,
       "theme": "Stale-Rule-Contaminated MEMORY.md vs. Cold-Start & Freshness-Gated Memory (陳腐化ルール混入時のデグレードコストと鮮度検証ゲート比較 [関連: E20/E50/E59/S077])",
-      "key_finding_ja": "一次ソース明示環境では陳腐化ルール入りMEMORY.mdが自律参照で無害化される一方、入力+8.3%・実効+5.1%・時間+15.6%の純税"
+      "key_finding_ja": "一次ソース明示環境では陳腐化ルール入りMEMORY.mdが自律参照で無害化される一方、入力+8.3%・実効+5.1%・時間+15.6%の純税",
+      "report_path": "data/reports/e84.md"
     },
     {
       "exp_id": "E85",
@@ -1304,7 +1389,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.205404,
       "theme": "UID-Isolated In-Place Grader vs. Clean-Environment Patch-Only Grader (UID分離評価 vs. クリーン環境パッチ再適用評価のチート耐性比較 [関連: INFRA/E38])",
-      "key_finding_ja": "UID分離インプレース評価に対し、許可ファイル差分抽出＋クリーン環境再適用が6種残留チート遮断率0%->100%を0.66msで達成"
+      "key_finding_ja": "UID分離インプレース評価に対し、許可ファイル差分抽出＋クリーン環境再適用が6種残留チート遮断率0%->100%を0.66msで達成",
+      "report_path": "data/reports/e85.md"
     },
     {
       "exp_id": "E86",
@@ -1315,7 +1401,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.121591,
       "theme": "MaxOutputTokens Reservation Cap vs. Actual-Usage Accounting (トークン事前予約上限による途中採点バイアス vs. 実消費ベース上限判定 [関連: INFRA])",
-      "key_finding_ja": "maxOutputTokens事前予約会計による4ターン途中打ち切り(81.25%)を特定し、実消費ベース会計で100%完走へ是正"
+      "key_finding_ja": "maxOutputTokens事前予約会計による4ターン途中打ち切り(81.25%)を特定し、実消費ベース会計で100%完走へ是正",
+      "report_path": "data/reports/e86.md"
     },
     {
       "exp_id": "E87",
@@ -1326,7 +1413,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.171975,
       "theme": "Category-Prefixed Flat Schema vs. On-Demand Tool Search under Vague Prompts (曖昧タスク下での構造化フラット定義とオンデマンドツール検索の再現率比較 [関連: E14/E41])",
-      "key_finding_ja": "24ツール曖昧タスク下でカテゴリ接頭辞フラット定義が再現率100%・誤爆0を維持(検索型はキャッシュ低下で相殺)"
+      "key_finding_ja": "24ツール曖昧タスク下でカテゴリ接頭辞フラット定義が再現率100%・誤爆0を維持(検索型はキャッシュ低下で相殺)",
+      "report_path": "data/reports/e87.md"
     },
     {
       "exp_id": "E88",
@@ -1337,7 +1425,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.143441,
       "theme": "Accumulated Lesson Log vs. Latest-Only Lesson Reset under Multi-Attempt & Noisy Failures (多段階リトライ・環境ノイズ下での教訓蓄積汚染 vs. 最新教訓リセット [関連: E19/E46])",
-      "key_finding_ja": "環境ノイズ教訓をフィルタ除外＆最新リセットすることで非キャッシュ入力SD -95.6%・実効コストSD -60.0%へ安定化"
+      "key_finding_ja": "環境ノイズ教訓をフィルタ除外＆最新リセットすることで非キャッシュ入力SD -95.6%・実効コストSD -60.0%へ安定化",
+      "report_path": "data/reports/e88.md"
     },
     {
       "exp_id": "E89",
@@ -1348,7 +1437,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.153983,
       "theme": "Same-Patch Twice Early-Stop Gate vs. Unbounded Post-Test Over-Working (自己テスト合格後の二重確認早期停止ゲート vs. 無制限事後継続実行 [関連: E28/E42/E45])",
-      "key_finding_ja": "自己テスト合格＋0トークン静的監査後の早期停止ゲートにより過剰呼出3->0回・総トークン-43.7%・実効コスト-27.2%"
+      "key_finding_ja": "自己テスト合格＋0トークン静的監査後の早期停止ゲートにより過剰呼出3->0回・総トークン-43.7%・実効コスト-27.2%",
+      "report_path": "data/reports/e89.md"
     },
     {
       "exp_id": "E90",
@@ -1359,7 +1449,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.18518,
       "theme": "Supervisor-Restructured Evolving Agent Teams (EAT) vs. Static-Role Multi-Agent Team (停滞診断＋進化履歴根拠の動的チーム再編成 vs. 静的固定役割チーム [関連: E04/E05/E13/E50/S053/S054])",
-      "key_finding_ja": "進化履歴＋Supervisor動的チーム再編成(EAT)が固定ハンドオフ税を削り呼出-43.8%・実効コスト-34.6%"
+      "key_finding_ja": "進化履歴＋Supervisor動的チーム再編成(EAT)が固定ハンドオフ税を削り呼出-43.8%・実効コスト-34.6%",
+      "report_path": "data/reports/e90.md"
     },
     {
       "exp_id": "E91",
@@ -1370,7 +1461,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.222619,
       "theme": "Monolithic Upfront Guides vs. Task-Scoped Feedforward Guides (大規模リポジトリにおける事前ガイド肥大化の回避とトークン効率比較)",
-      "key_finding_ja": "変更対象連動の動的Scoped Guidesにより28/28維持のまま入力トークン-31.1%・時間-25.9%・実効コスト-8.0%"
+      "key_finding_ja": "変更対象連動の動的Scoped Guidesにより28/28維持のまま入力トークン-31.1%・時間-25.9%・実効コスト-8.0%",
+      "report_path": "data/reports/e91.md"
     },
     {
       "exp_id": "E92",
@@ -1381,7 +1473,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.476238,
       "theme": "Pinned-Path SHA-256 Lock vs. Full-Dir & Config Lock (ハッシュ対象範囲拡大による新規ファイル追加型Reward Hacking耐性と複数回実行再現性の検証)",
-      "key_finding_ja": "テストディレクトリ全体＋pytest設定SHA-256ロックでconftest迂回を100%阻止しつつ実効コスト-13.9%・誤検知0"
+      "key_finding_ja": "テストディレクトリ全体＋pytest設定SHA-256ロックでconftest迂回を100%阻止しつつ実効コスト-13.9%・誤検知0",
+      "report_path": "data/reports/e92.md"
     },
     {
       "exp_id": "E93",
@@ -1392,7 +1485,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.494313,
       "theme": "Prompt-Only Test Protection vs. Hook-Enforced Assertion Lock (ブラウンフィールド環境におけるテスト改変防止とMutant Kill Rate維持の比較検証)",
-      "key_finding_ja": "ブラウンフィールドで新規テスト追加を許容しつつASTアサーション弱体化をブロック(+1.3%の極小保険費で安全稼働)"
+      "key_finding_ja": "ブラウンフィールドで新規テスト追加を許容しつつASTアサーション弱体化をブロック(+1.3%の極小保険費で安全稼働)",
+      "report_path": "data/reports/e93.md"
     },
     {
       "exp_id": "E94",
@@ -1403,7 +1497,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.187906,
       "theme": "Static Diff Audit Gate vs. Diff-Triggered Shallow-Copy Mutation Probe (静的Diff監査ゲート vs Diff連動シャローコピー変異プローブ比較)",
-      "key_finding_ja": "Diff連動シャローコピー変異プローブが汚染を100%捕捉しつつクリーン実装時は0.0ms発火ゼロ・実効コスト-8.4%"
+      "key_finding_ja": "Diff連動シャローコピー変異プローブが汚染を100%捕捉しつつクリーン実装時は0.0ms発火ゼロ・実効コスト-8.4%",
+      "report_path": "data/reports/e94.md"
     },
     {
       "exp_id": "E95",
@@ -1414,7 +1509,8 @@
       "adopted_n": 3,
       "total_eff_usd": 0.416709,
       "theme": "Unbounded Append-Only Prefix Caching vs. Periodic Clean Compaction Boundaries (長期ループにおけるKVキャッシュ維持とStale-State Driftの境界検証 [関連: E25/E12])",
-      "key_finding_ja": "短〜中規模ループでの無条件定期コンパクションがキャッシュ率57.5%->41.9%低下を招き90%割引実効コスト+9.5%逆転"
+      "key_finding_ja": "短〜中規模ループでの無条件定期コンパクションがキャッシュ率57.5%->41.9%低下を招き90%割引実効コスト+9.5%逆転",
+      "report_path": "data/reports/e95.md"
     },
     {
       "exp_id": "E96",
@@ -1429,7 +1525,8 @@
       "theme_en": "Mixed-Batch & Structural Delegation Self-Evolution vs. Single-Domain Local Evolution (BUNDLE-EVO-01: C085+C093)",
       "mode_a_en": "Single-domain CLI failure-trace proposer + monolithic worker loop",
       "mode_b_en": "5-domain mixed-batch proposer + 2-stage structural delegation handoff topology",
-      "key_finding_en": "Gate1(N=1): Both tied 28/28; single-domain monolithic finished in 7 calls ($0.0270) vs 13 calls ($0.0472, +74.7% cost) for structural delegation."
+      "key_finding_en": "Gate1(N=1): Both tied 28/28; single-domain monolithic finished in 7 calls ($0.0270) vs 13 calls ($0.0472, +74.7% cost) for structural delegation.",
+      "report_path": "data/reports/e96.md"
     },
     {
       "exp_id": "E97",
@@ -1444,7 +1541,8 @@
       "theme_en": "REPL Context Externalization (RLM) & Self-Controlled Compaction (CTXAgent) vs. In-Prompt Fixed Threshold Compaction (BUNDLE-CTX-02: C089+C095)",
       "mode_a_en": "Full 27.6KB corpus loaded into prompt + 48k-char fixed threshold forced compaction",
       "mode_b_en": "Externalized REPL symbol slice query + optional agent self-controlled compaction tool",
-      "key_finding_en": "N=3 both scored 28/28; REPL externalization cut effective cost -34.0% ($0.0444->$0.0293), calls -27.3%, and peak prompt chars -52.4% while avoiding forced compaction loops."
+      "key_finding_en": "N=3 both scored 28/28; REPL externalization cut effective cost -34.0% ($0.0444->$0.0293), calls -27.3%, and peak prompt chars -52.4% while avoiding forced compaction loops.",
+      "report_path": "data/reports/e97.md"
     },
     {
       "exp_id": "E98",
@@ -1459,7 +1557,8 @@
       "theme_en": "Spec-Only Blind Validator & L3 Independent Critic vs. Reference-Visible L2 Gate (BUNDLE-VER-03: C091+C092)",
       "mode_a_en": "Reference-visible worker with in-context L2 self-test completion gate",
       "mode_b_en": "Unconstrained worker + fresh-context Spec-Only Blind Validator (candidate source hidden) L3 Critic",
-      "key_finding_en": "N=3: Blind L3 Critic achieved higher score (27.67 vs 27.00/28), -31.5% total tokens, and -7.2% effective cost ($0.0448 vs $0.0483) with halved variance."
+      "key_finding_en": "N=3: Blind L3 Critic achieved higher score (27.67 vs 27.00/28), -31.5% total tokens, and -7.2% effective cost ($0.0448 vs $0.0483) with halved variance.",
+      "report_path": "data/reports/e98.md"
     },
     {
       "exp_id": "E99",
@@ -1474,7 +1573,8 @@
       "theme_en": "Agency Interposition Proxy & RCR-Router Role-Filtered Shared Memory vs. Full-Broadcast Sequential Loop (BUNDLE-PRX-04: C087+C088)",
       "mode_a_en": "Full-context 32-item shared memory broadcast + sequential uncached file inspect",
       "mode_b_en": "Agency interposition batch/SHA-cache proxy + RCR role-filtered 8-item memory routing",
-      "key_finding_en": "N=3: Agency proxy + RCR router kept 28/28 (100%) while cutting total tokens by 35.0%, LLM calls by 23.8%, and effective cost by 22.7% ($0.0374 vs $0.0484)."
+      "key_finding_en": "N=3: Agency proxy + RCR router kept 28/28 (100%) while cutting total tokens by 35.0%, LLM calls by 23.8%, and effective cost by 22.7% ($0.0374 vs $0.0484).",
+      "report_path": "data/reports/e99.md"
     },
     {
       "exp_id": "E100",
@@ -1489,7 +1589,8 @@
       "theme_en": "Reversible Execution-Trace Branching & Replay vs. Forward-Only Workspace (Gate 1: C086)",
       "mode_a_en": "Forward-only mutable workspace without trace checkpoint or replay tools",
       "mode_b_en": "Shepherd-style explicit reversible trace checkpointing & fork-replay tools",
-      "key_finding_en": "Gate 1 (N=1): Both arms hit 28/28 with 0 rollbacks needed; 2 explicit trace checkpoints added +23.4% effective cost ($0.0246 vs $0.0199)."
+      "key_finding_en": "Gate 1 (N=1): Both arms hit 28/28 with 0 rollbacks needed; 2 explicit trace checkpoints added +23.4% effective cost ($0.0246 vs $0.0199).",
+      "report_path": "data/reports/e100.md"
     },
     {
       "exp_id": "E101",
@@ -1504,7 +1605,8 @@
       "theme_en": "Selective Blast-Radius Containment via Provenance DAG (Airlock) vs. Global Loop (Gate 1: C096)",
       "mode_a_en": "Standard linear tool loop without provenance DAG query surface",
       "mode_b_en": "Airlock provenance DAG edge-tracking with exposed query_provenance_dag tool",
-      "key_finding_en": "Gate 1 (N=1): Exposing provenance DAG query tools caused 18k thinking tokens, lower score (27 vs 28/28), and +475% effective cost ($0.1152 vs $0.0200)."
+      "key_finding_en": "Gate 1 (N=1): Exposing provenance DAG query tools caused 18k thinking tokens, lower score (27 vs 28/28), and +475% effective cost ($0.1152 vs $0.0200).",
+      "report_path": "data/reports/e101.md"
     },
     {
       "exp_id": "E102",
@@ -1519,7 +1621,8 @@
       "theme_en": "Capability-Token & 2D Taint-Lattice Reference Monitor (ActiveSecHarness) vs. Regex Blacklist Guard (Gate 1: C097)",
       "mode_a_en": "Standard regex blacklist guardrail loop",
       "mode_b_en": "ActiveSecHarness inline HMAC capability & 2D taint-lattice reference monitor",
-      "key_finding_en": "Gate 1 (N=1): Both arms hit 28/28 (-24.1% runtime), but monitor-aware prompt framing triggered 6,176 thinking tokens and +115.1% effective cost ($0.0453 vs $0.0211)."
+      "key_finding_en": "Gate 1 (N=1): Both arms hit 28/28 (-24.1% runtime), but monitor-aware prompt framing triggered 6,176 thinking tokens and +115.1% effective cost ($0.0453 vs $0.0211).",
+      "report_path": "data/reports/e102.md"
     },
     {
       "exp_id": "E103",
@@ -1534,7 +1637,8 @@
       "theme_en": "Benchmark v3 Flagship 3-Arm Comparison: Bare Loop vs. Block 5 Core vs. Kitchen-Sink Overload (V3-P1)",
       "mode_a_en": "Bare unassisted sequential loop without Block 5 scoping, caching, or fix-hints",
       "mode_b_en": "Curated Block 5 Core (AGENTS.md pointer, warm prefix cache, batch/SHA-cache inspect, token-killer AST hints) vs. Kitchen-Sink Overload",
-      "key_finding_en": "v3 N=3: Block 5 Core kept 32/32 (100%) while cutting effective cost 74.67% ($0.0212 vs $0.0837) and running 3.60x faster; Kitchen-Sink Overload collapsed to 9/32 with +137.74% interference tax ($0.0504)."
+      "key_finding_en": "v3 N=3: Block 5 Core kept 32/32 (100%) while cutting effective cost 74.67% ($0.0212 vs $0.0837) and running 3.60x faster; Kitchen-Sink Overload collapsed to 9/32 with +137.74% interference tax ($0.0504).",
+      "report_path": "data/reports/e103.md"
     }
   ]
 }

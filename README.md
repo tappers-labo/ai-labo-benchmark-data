@@ -1,16 +1,18 @@
-# AI Labo — Agent Harness Engineering Open Benchmark Dataset
+# AI Labo — Agent Harness Engineering Open Benchmark Dataset & Full Reports
 
 * **Interactive Trial Explorer (GitHub Pages):** https://tappers-labo.github.io/ai-labo-benchmark-data
+* **Block 5 Bill of Design (JA Viewer):** https://tappers-labo.github.io/ai-labo-benchmark-data/#doc=bill-of-design
 * **Dataset Repository:** https://github.com/tappers-labo/ai-labo-benchmark-data
-* **Experiments Covered:** `104` (`E01`–`E95` + `E56A`) | **Sanitized Raw Runs:** `103` | **Raw JSON Files:** `1978`
+* **Experiments Covered:** `104` (`E01–E103 + E56A`) | **Full Reports (JA):** `104` | **Sanitized Raw Runs:** `103` | **Raw JSON Files:** `1978`
 
 ## Directory Structure
 
-- `index.html` — Self-contained bilingual (EN / 日本語) Trial Explorer (works offline over `file://` and live on GitHub Pages)
-- `data/experiments_master.csv` / `.json` / `.jsonl` — Unified ledger of all 96 benchmarks + per-trial digest
-- `data/bill_of_design.json` — Frozen Block 5 (v2.0) Design Criteria & experiment verdicts
+- `index.html` — Self-contained bilingual (EN / 日本語) Trial Explorer + built-in Markdown reader (zero external CDN dependencies)
+- `data/experiments_master.csv` / `.json` / `.jsonl` — Unified ledger of all 104 benchmarks + per-trial digest
+- `data/bill_of_design.json` & `data/bill_of_design_ja.md` — Frozen Block 5 (v2.0) Design Criteria, immutable requirements, subtraction list, & traceability ledger
+- `data/reports/<exp_id>.md` — Sanitized full Japanese lab reports for all 104 experiments (`E01`–`E103` + `E56A`)
 - `data/runs/<exp_id>/evidence/*.json` — Aggregate `usage.json`, `comparison-summary.json`, `independent-tests.json`, `run-summary.json`, `execution-traces.json`, and `actions.json`
-- `data/runs/<exp_id>/trials/trial-XX/*.json` — Per-trial raw artifacts from counterbalanced `AB`/`BA` runs
+- `data/runs/<exp_id>/trials/trial-XX/*.json` — Per-trial raw artifacts from counterbalanced runs
 - `data/manifest.json` — SHA-256 checksums and zero-leak verification receipt
 
 ## Methodology Notes
@@ -23,5 +25,5 @@
 
 ```bash
 python3 -m http.server 8080
-# Open http://localhost:8080/#cluster=CLUSTER1&exp=E95
+# Open http://localhost:8080/#report=E103 or http://localhost:8080/#doc=bill-of-design
 ```

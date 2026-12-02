@@ -25,6 +25,8 @@
     "key_finding_ja": "NIC 0枚・APIキーゼロの隔離VM内で最小自律コーディングループ完走を実証",
     "verified_summary_ja": "合格 (Pass) / 秘密テスト全件クリア / 隔離環境での安全なコード修正ループを実証",
     "adopted_run_id": "",
+    "report_path": "data/reports/e01.md",
+    "video_url": "",
     "evidence_dir": "",
     "evidence_files": [],
     "trial_dirs": [],
@@ -56,6 +58,8 @@
     "key_finding_ja": "131個のDebianパッケージをオフライン高速展開し、完全隔離VM内のブラウザ操作〜独立採点を実証",
     "verified_summary_ja": "合格 (Pass) / 131個のDebianパッケージをオフライン高速展開 / 約1.2分でブラウザ操作〜独立採点まで完走",
     "adopted_run_id": "e02-vm206-20261027-02",
+    "report_path": "data/reports/e02.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e02/evidence",
     "evidence_files": [
       "data/runs/e02/evidence/actions.json",
@@ -119,6 +123,8 @@
     "key_finding_ja": "AB/BA交互ペア計測で1イテレーション($0.0074)により重複除去を60〜63倍高速化",
     "verified_summary_ja": "合格 (Pass) / 1イテレーション (8モデル呼び出し / $0.0074) で list(dict.fromkeys(values)) を発見 / 要素数8192で60.46倍、16384で63.59倍の高速化を達成",
     "adopted_run_id": "e03-vm207-20261027-01-02",
+    "report_path": "data/reports/e03.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e03/evidence",
     "evidence_files": [
       "data/runs/e03/evidence/actions.json",
@@ -181,6 +187,8 @@
     "key_finding_ja": "疎結合マルチステージでは有向グラフ＋自動検証ゲートで呼出-57.1%・入力-74.4%・コスト-59.3%(但しE62でキャッシュ注意)",
     "verified_summary_ja": "両方20/20合格 / LLM呼び出し: 7回→3回 (-57.1%) / 入力トークン: 23,322→5,966 (-74.4%) / 実行時間: 36.7s→19.1s (-48.0%) / コスト: -59.3%",
     "adopted_run_id": "e04-vm208-20261027-01-04",
+    "report_path": "data/reports/e04.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e04/evidence",
     "evidence_files": [
       "data/runs/e04/evidence/actions.json",
@@ -256,6 +264,8 @@
     "key_finding_ja": "役割別サブエージェント分割を単一ループ＋段階的スキル開示へ統合し、入力-67.0%・時間-62.4%(2.66倍高速)・コスト-54.9%",
     "verified_summary_ja": "両方20/20合格、Foldedが圧勝 / LLM呼び出し: 5回→2回 (-60.0%) / 入力トークン: 14,815→4,889 (-67.0%) / 実行時間: 36.4s→13.7s (-62.4%, 2.66倍高速) / コスト: $0.0201→$0.0091 (-54.9%)",
     "adopted_run_id": "e05-vm209-20261028-01-02",
+    "report_path": "data/reports/e05.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e05/evidence",
     "evidence_files": [
       "data/runs/e05/evidence/actions.json",
@@ -331,6 +341,8 @@
     "key_finding_ja": "実装を見ないBlind TDD分離でミュータント撃破率0%->100%(Single 19/20 vs Blind 20/20)",
     "verified_summary_ja": "独立採点: Single TDD 19/20 (型チェック漏れすり抜け) vs Blind TDD 20/20完全合格 / テストのミュータント撃破率: Single 0/6 (0%) ➔ Blind 6/6 (100%) / 呼び出し: 1回 vs 2回 / 実行時間: 14.7s vs 25.6s / コスト: $0.0080 vs $0.0178",
     "adopted_run_id": "e06-vm210-20261028-01",
+    "report_path": "data/reports/e06.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e06/evidence",
     "evidence_files": [
       "data/runs/e06/evidence/actions.json",
@@ -406,6 +418,8 @@
     "key_finding_ja": "動的制御スクリプト生成(Code-Mode)でGoal Driftを排除し20/20完全合格・ミュータント撃破0/6->6/6",
     "verified_summary_ja": "独立採点: Chat Loop 18/20 (目標ドリフトで2件漏れ) vs Code-Mode 20/20完全合格 / ミュータント撃破率: Chat 0/6 (0%) ➔ Code-Mode 6/6 (100%) / 呼び出し: 4回 ➔ 2回 (-50.0%) / 入力トークン: 12,509 ➔ 6,445 (-48.5%) / 実行時間: 26.4s ➔ 23.9s (-9.5%) / コスト: $0.0164 ➔ $0.0161 (-2.1%)",
     "adopted_run_id": "e07-vm211-20261028-01",
+    "report_path": "data/reports/e07.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e07/evidence",
     "evidence_files": [
       "data/runs/e07/evidence/actions.json",
@@ -481,6 +495,8 @@
     "key_finding_ja": "厳密仕様書＆Plan先行固定により手戻り0回で20/20(100%)・ミュータント撃破6/6・入力トークン-32.9%",
     "verified_summary_ja": "Spec-First SDDが20/20完全合格(100%・手戻り0回)に対しVibe Codingは19/20(2回の手戻り修正後も空リスト拒否漏れでFail)。ミュータント撃破率0/6→6/6、入力トークン-32.9%(9,375→6,284)、LLM呼び出し3→2回、コスト-6.9%を実証",
     "adopted_run_id": "e08-vm212-20261028-01",
+    "report_path": "data/reports/e08.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e08/evidence",
     "evidence_files": [
       "data/runs/e08/evidence/actions.json",
@@ -556,6 +572,8 @@
     "key_finding_ja": "AST依存マップ事前注入により無関係デコイ閲覧5->0件・呼出3->1回・入力-59.1%・実行3.15倍高速・コスト-63.0%",
     "verified_summary_ja": "両方20/20合格、かつAST Dependency Mapが全指標で圧勝。無関係デコイ閲覧5件→0件(-100%)、LLM呼び出し3→1回(-66.7%)、入力トークン9,508→3,893(-59.1%)、実行時間42.3s→13.4s(-68.2%・3.15倍高速)、コスト-63.0%を実証",
     "adopted_run_id": "e09-vm213-20261028-01",
+    "report_path": "data/reports/e09.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e09/evidence",
     "evidence_files": [
       "data/runs/e09/evidence/actions.json",
@@ -631,6 +649,8 @@
     "key_finding_ja": "別文脈のAdversarial Critic分離により+0.5セントでテストのミュータント撃破率0/6->6/6(100%)を達成",
     "verified_summary_ja": "両方実装は20/20合格、しかしSelf-Reviewは未導入pytest依存の壊れたテストを提出しミュータント撃破率0/6 (0%) だったのに対し、Adversarial Criticは全境界を網羅しミュータント撃破率6/6 (100%) を達成 (+約0.5セントで100%反証保証)",
     "adopted_run_id": "e10-vm214-20261028-01",
+    "report_path": "data/reports/e10.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e10/evidence",
     "evidence_files": [
       "data/runs/e10/evidence/actions.json",
@@ -706,6 +726,8 @@
     "key_finding_ja": "プロンプト規約では規約違反が発生したのに対し、Pre-Commit AST Hook強制は違反0件を一発遵守(コスト-6.6%)",
     "verified_summary_ja": "機能テスト両方20/20合格。しかしPrompt規約のみはtariff.pyが74行で上限65行規約(RULE_5)を踏み抜き4/5不合格だったのに対し、Pre-Commit AST Hook強制は5/5(違反0件)を一発遵守(出力-10.8%・時間-5.6%・コスト-6.6%)",
     "adopted_run_id": "e11-vm215-20261028-01",
+    "report_path": "data/reports/e11.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e11/evidence",
     "evidence_files": [
       "data/runs/e11/evidence/actions.json",
@@ -781,6 +803,8 @@
     "key_finding_ja": "マイルストーン構造化ステート圧縮により累積入力トークン-91.9%・コスト-72.2%・精度20/20(100%)を達成",
     "verified_summary_ja": "Milestone Compactionが20/20完全合格(100%)に対しAccumulated Historyは18/20(Turn 2で入力11,769トークンに膨張しcontract_tier正規化漏れでFail)。累積入力トークン35,869→2,922(-91.9%)、コスト-72.2%削減",
     "adopted_run_id": "e12-vm216-20261028-01",
+    "report_path": "data/reports/e12.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e12/evidence",
     "evidence_files": [
       "data/runs/e12/evidence/accum-bundle.json",
@@ -856,6 +880,8 @@
     "key_finding_ja": "並列2ブランチ＋Judge選抜で二重ループ(203ms)を棄却しO(n)(0.96ms)を採用、コスト-29.2%",
     "verified_summary_ja": "両方20/20合格、Parallel Tournamentが圧勝（Judgeが二重ループ202.95msのBranch 1を棄却し0.96msのO(n) Branch 2を選抜 / LLM呼び出し4回→2回 -50.0% / 入力トークン13,822→4,537 -67.2% / コスト-29.2%削減）",
     "adopted_run_id": "e13-vm217-20261028-01-04",
+    "report_path": "data/reports/e13.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e13/evidence",
     "evidence_files": [
       "data/runs/e13/evidence/actions.json",
@@ -931,6 +957,8 @@
     "key_finding_ja": "32個の大型MCPツール全量投入時にオンデマンド検索で累積入力-92.7%・コスト-84.8%(24以下はDC-P02 E87に従う)",
     "verified_summary_ja": "両方20/20合格、Progressive Tool Searchが圧勝（32個のMCPスキーマ一括投入によるスキーマ税とデコイ誤呼出2回を完全排除 / 累積入力トークン79,773→5,844 -92.7%削減 / 実行時間37.0秒→19.1秒 -48.5% / コスト-84.8%削減）",
     "adopted_run_id": "e14-vm218-20261028-01",
+    "report_path": "data/reports/e14.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e14/evidence",
     "evidence_files": [
       "data/runs/e14/evidence/actions.json",
@@ -1006,6 +1034,8 @@
     "key_finding_ja": "行番号ありUnified Diffの行ズレ失敗を解消し、一意アンカーSearch-Replace Blocksが6ブロックを1ショット無傷適用",
     "verified_summary_ja": "両方20/20合格、かつSearch-Replace Blocksが全指標で圧勝 (Unified DiffはTurn 1で3ファイル全てで行番号が3〜11行ズレて失敗しTurn 2全文書換にフォールバック、Search-Replaceは6ブロックを1ショット無傷適用) / パッチ失敗: 1回→0回 (-100%) / 出力トークン: 3,775→1,398 (-63.0%) / 入力トークン: 8,196→3,366 (-58.9%) / 実行時間: 29.3秒→12.2秒 (-58.6%) / コスト: $0.0203→$0.0078 (-61.7%)",
     "adopted_run_id": "e15-vm219-20261028-01",
+    "report_path": "data/reports/e15.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e15/evidence",
     "evidence_files": [
       "data/runs/e15/evidence/actions.json",
@@ -1081,6 +1111,8 @@
     "key_finding_ja": "CLI生出力のPASS行・ANSIを圧縮し、ツール出力-98.6%・累積入力-94.1%・時間-35.0%・大幅コスト削減",
     "verified_summary_ja": "両方20/20合格、かつToken Killer Filterが圧勝（ツール出力文字数 117,391→1,604文字で-98.6%削減、モデル呼出 3回→2回で-33.3%、累積入力トークン 92,385→5,445で-94.1%削減、実行時間 25.9秒→16.9秒で-35.0%短縮、コスト $0.0770→$0.0100で-87.0%削減）",
     "adopted_run_id": "e16-vm220-20261028-01-02",
+    "report_path": "data/reports/e16.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e16/evidence",
     "evidence_files": [
       "data/runs/e16/evidence/actions.json",
@@ -1156,6 +1188,8 @@
     "key_finding_ja": "Linterエラーに具体的修正コード例(Fix Hint)を同梱し、規約再探索を1->0回へ排除・累積入力-69.6%",
     "verified_summary_ja": "両方20/20合格、かつActionable Fix-Hint Linterが圧勝（規約ドキュメント探索 1回→0回で-100%排除、ツール出力文字数 28,252→2,248文字で-92.0%削減、モデル呼出 3回→2回で-33.3%、累積入力トークン 13,367→4,064で-69.6%削減、実行時間 21.6秒→14.9秒で-31.2%短縮、コスト $0.0160→$0.0091で-43.3%削減）",
     "adopted_run_id": "e17-vm221-20261028-01-03",
+    "report_path": "data/reports/e17.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e17/evidence",
     "evidence_files": [
       "data/runs/e17/evidence/actionable-linter-bundle.json",
@@ -1231,6 +1265,8 @@
     "key_finding_ja": "着手・詰まり時のみ上位Advisorの設計指針を注入し、手戻り2->0回・累積入力-84.9%",
     "verified_summary_ja": "両方20/20合格、かつAdvisor-Executor Routingが圧勝（計画外手戻りリトライ 2回→0回で-100%排除、ファイル編集 5回→3回、モデル呼出 4回→2回で-50.0%、累積入力トークン 27,699→4,172で-84.9%削減、累積出力トークン 2,897→1,568で-45.9%削減、実行時間 33.5秒→18.8秒で-43.9%短縮、コスト $0.0316→$0.0090で-71.5%削減）",
     "adopted_run_id": "e18-vm222-20261028-01",
+    "report_path": "data/reports/e18.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e18/evidence",
     "evidence_files": [
       "data/runs/e18/evidence/actions.json",
@@ -1306,6 +1342,8 @@
     "key_finding_ja": "失敗パッチと生トレースの履歴を剪定して1行教訓のみ残すことで、ツール出力-98.6%・累積入力大幅削減",
     "verified_summary_ja": "両方20/20合格、かつ失敗ターン剪定 (Pruned Failed Attempt) が圧勝 / 履歴残留失敗ターン: 2回→0回 (-100%排除) / ツール出力: 72,975文字→1,027文字 (-98.6%) / LLM呼び出し: 3回→2回 (-33.3%) / 累積入力トークン: 59,944→4,210 (-93.0%削減・14.24倍効率化) / 実行時間: 30.7秒→19.6秒 (-36.3%) / コスト: $0.0558→$0.0110 (-80.3%削減)",
     "adopted_run_id": "e19-vm223-20261028-01",
+    "report_path": "data/reports/e19.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e19/evidence",
     "evidence_files": [
       "data/runs/e19/evidence/accumulated-history-bundle.json",
@@ -1381,6 +1419,8 @@
     "key_finding_ja": "5〜10項目の固有罠メモMEMORY.md継承により、罠踏抜2->0回・精度17/20->20/20・入力-95.5%・コスト-83.7%",
     "verified_summary_ja": "Episodic Gotchas Memoryが全指標で圧勝(17/20→20/20合格、罠踏抜2→0回、3→1回呼び出し、入力トークン46,560→2,078で-95.5%削減、30.2s→13.6s、コスト-83.7%)",
     "adopted_run_id": "e20-vm224-20261028-01",
+    "report_path": "data/reports/e20.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e20/evidence",
     "evidence_files": [
       "data/runs/e20/evidence/actions.json",
@@ -1456,6 +1496,8 @@
     "key_finding_ja": "Docstring保持のTree-sitter骨格注入で精度17/20->20/20(但しE83よりDocstring/コメント削りは厳禁)",
     "verified_summary_ja": "固有ハーネス再検証完了 (TreeSitterSkeletonContextRunner vs FullDependencyContextRunner): Mode B 20/20完全合格 vs Mode A 17/20 / ツール出力文字数: 78,719文字→105文字 / LLM呼び出し: 3回→1回 (-66.7%・1発完遂) / 累積入力トークン: 45,270→2,316 (-94.9%削減・19.55倍効率化) / 累積出力トークン: 2,839→1,611 (-43.3%削減) / 実行時間: 30.0秒→12.8秒 (-57.2%・2.34倍高速) / コスト: $0.0446→$0.0078 (-82.6%削減)",
     "adopted_run_id": "e21-vm225-20261028-01",
+    "report_path": "data/reports/e21.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e21/evidence",
     "evidence_files": [
       "data/runs/e21/evidence/actions.json",
@@ -1531,6 +1573,8 @@
     "key_finding_ja": "最小バグ再現テストRed先行強制ゲートにより、精度17/20->20/20・呼出3->1回を達成",
     "verified_summary_ja": "固有ハーネス再検証完了 (ReproductionFirstGateRunner vs DirectSpeculativePatchRunner): Mode B 20/20完全合格 vs Mode A 17/20 / ツール出力文字数: 61,860文字→103文字 / LLM呼び出し: 3回→1回 (-66.7%・1発完遂) / 累積入力トークン: 49,801→2,323 (-95.3%削減・21.44倍効率化) / 累積出力トークン: 2,851→1,596 (-44.0%削減) / 実行時間: 27.4秒→12.5秒 (-54.2%・2.18倍高速) / コスト: $0.0480→$0.0077 (-83.9%削減)",
     "adopted_run_id": "e22-vm226-20261028-01",
+    "report_path": "data/reports/e22.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e22/evidence",
     "evidence_files": [
       "data/runs/e22/evidence/actions.json",
@@ -1606,6 +1650,8 @@
     "key_finding_ja": "1ファイル逐次編集を複数ファイル一括アトミック更新へ統合し、呼出3->1回・精度17/20->20/20へ改善",
     "verified_summary_ja": "固有ハーネス再検証完了 (AtomicMultiFileBatchRunner vs SequentialSingleFileEditRunner): Mode B 20/20完全合格 vs Mode A 17/20 / ツール出力文字数: 61,504文字→98文字 / LLM呼び出し: 3回→1回 (-66.7%・1発完遂) / 累積入力トークン: 41,664→2,208 (-94.7%削減・18.87倍効率化) / 累積出力トークン: 2,846→1,595 (-44.0%削減) / 実行時間: 28.2秒→12.5秒 (-55.8%・2.26倍高速) / コスト: $0.0419→$0.0076 (-81.8%削減)",
     "adopted_run_id": "e23-vm227-20261028-01",
+    "report_path": "data/reports/e23.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e23/evidence",
     "evidence_files": [
       "data/runs/e23/evidence/actions.json",
@@ -1681,6 +1727,8 @@
     "key_finding_ja": "禁止事項羅列(Pink Elephant効果:16/20)をやめ肯定形Golden Example提示へ切替え、1発20/20達成",
     "verified_summary_ja": "固有ハーネス再検証完了 (PositiveFewShotTemplateRunner vs NegativeProhibitionsRunner): Mode B 20/20完全合格 vs Mode A 16/20 / ツール出力文字数: 77,004文字→101文字 / LLM呼び出し: 3回→1回 (-66.7%・1発完遂) / 累積入力トークン: 48,640→2,092 (-95.7%削減・23.25倍効率化) / 累積出力トークン: 3,001→1,610 (-46.4%削減) / 実行時間: 34.9秒→12.2秒 (-64.9%・2.85倍高速) / コスト: $0.0477→$0.0076 (-84.1%削減)",
     "adopted_run_id": "e24-vm228-20261028-01",
+    "report_path": "data/reports/e24.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e24/evidence",
     "evidence_files": [
       "data/runs/e24/evidence/actions.json",
@@ -1756,6 +1804,8 @@
     "key_finding_ja": "System Prompt先頭を完全固定しAppend-OnlyでKVキャッシュを保護することで、1発完遂・精度17/20->20/20を達成",
     "verified_summary_ja": "固有ハーネス再検証完了 (PrefixStableCacheRunner vs DynamicSystemMutationRunner): Mode B 20/20完全合格 vs Mode A 17/20 / ツール出力文字数: 61,488文字→99文字 / LLM呼び出し: 3回→1回 (-66.7%・1発完遂) / 累積入力トークン: 46,699→2,298 (-95.1%削減・20.32倍効率化) / 累積出力トークン: 2,875→1,632 (-43.2%削減) / 実行時間: 35.2秒→13.4秒 (-62.0%・2.63倍高速) / コスト: $0.0458→$0.0078 (-82.9%削減)",
     "adopted_run_id": "e25-vm229-20261029-01",
+    "report_path": "data/reports/e25.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e25/evidence",
     "evidence_files": [
       "data/runs/e25/evidence/actions.json",
@@ -1831,6 +1881,8 @@
     "key_finding_ja": "高リスク改修のPhase 1でWrite物理ロックを強制し調査完了後に解禁、精度17/20->20/20",
     "verified_summary_ja": "固有ハーネス再検証完了 (TwoPhaseReadOnlyPlanLockRunner vs InterleavedReadWriteRunner): Mode B 20/20完全合格 vs Mode A 17/20 / ツール出力文字数: 77,467文字→104文字 / LLM呼び出し: 3回→1回 (-66.7%・1発完遂) / 累積入力トークン: 43,300→2,262 (-94.8%削減・19.14倍効率化) / 累積出力トークン: 2,808→1,586 (-43.5%削減) / 実行時間: 29.3秒→13.2秒 (-55.1%・2.22倍高速) / コスト: $0.0430→$0.0076 (-82.2%削減)",
     "adopted_run_id": "e26-vm230-20261029-01",
+    "report_path": "data/reports/e26.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e26/evidence",
     "evidence_files": [
       "data/runs/e26/evidence/actions.json",
@@ -1906,6 +1958,8 @@
     "key_finding_ja": "構造化仮説表THINK.md強制は現行思考モデルではE47の二重思考税と同質となり常設不要化",
     "verified_summary_ja": "固有ハーネス再検証完了 (StructuredHypothesisTableRunner vs FreeTextMonologueRunner): Mode B 20/20完全合格 vs Mode A 19/20 / ツール出力文字数: 92,463文字→102文字 / LLM呼び出し: 3回→1回 (-66.7%・1発完遂) / 累積入力トークン: 48,712→2,450 (-95.0%削減・19.88倍効率化) / 累積出力トークン: 2,992→1,604 (-46.4%削減) / 実行時間: 33.7秒→13.3秒 (-60.6%・2.54倍高速) / コスト: $0.0478→$0.0079 (-83.6%削減)",
     "adopted_run_id": "e27-vm231-20261029-01",
+    "report_path": "data/reports/e27.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e27/evidence",
     "evidence_files": [
       "data/runs/e27/evidence/actions.json",
@@ -1981,6 +2035,8 @@
     "key_finding_ja": "同一失敗・振動を検知して強制ロールバック＆ピボットさせるサーキットブレーカーにより1発20/20完遂",
     "verified_summary_ja": "固有ハーネス再検証完了 (CircuitBreakerStrategyShiftRunner vs UnguardedRetryOscillationRunner): Mode B 20/20完全合格 vs Mode A 20/20 / ツール出力文字数: 80,874文字→101文字 / LLM呼び出し: 3回→1回 (-66.7%・1発完遂) / 累積入力トークン: 43,900→2,230 (-94.9%削減・19.69倍効率化) / 累積出力トークン: 2,931→1,595 (-45.6%削減) / 実行時間: 32.4秒→13.2秒 (-59.4%・2.46倍高速) / コスト: $0.0439→$0.0077 (-82.6%削減)",
     "adopted_run_id": "e28-vm232-20261029-01",
+    "report_path": "data/reports/e28.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e28/evidence",
     "evidence_files": [
       "data/runs/e28/evidence/actions.json",
@@ -2056,6 +2112,8 @@
     "key_finding_ja": "連鎖エラー全件ダンプを依存解析で根本原因シンボルへ集約し、ツール出力82,897->101文字へ削減",
     "verified_summary_ja": "固有ハーネス再検証完了 (RootCauseErrorClusteringRunner vs RawCascadingErrorDumpRunner): Mode B 20/20完全合格 vs Mode A 20/20 / ツール出力文字数: 82,897文字→101文字 / LLM呼び出し: 3回→1回 (-66.7%・1発完遂) / 累積入力トークン: 47,834→2,262 (-95.3%削減・21.15倍効率化) / 累積出力トークン: 2,891→1,612 (-44.2%削減) / 実行時間: 30.3秒→13.4秒 (-56.0%・2.27倍高速) / コスト: $0.0467→$0.0077 (-83.4%削減)",
     "adopted_run_id": "e29-vm233-20261029-01",
+    "report_path": "data/reports/e29.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e29/evidence",
     "evidence_files": [
       "data/runs/e29/evidence/actions.json",
@@ -2131,6 +2189,8 @@
     "key_finding_ja": "AST依存差分に基づく影響テストのみの即時実行で、精度16/20->20/20・呼出3->1回を達成",
     "verified_summary_ja": "固有ハーネス再検証完了 (DependencyScopedIncrementalRunner vs FullSuiteTestExecutionRunner): Mode B 20/20完全合格 vs Mode A 16/20 / ツール出力文字数: 82,343文字→104文字 / LLM呼び出し: 3回→1回 (-66.7%・1発完遂) / 累積入力トークン: 52,146→2,240 (-95.7%削減・23.28倍効率化) / 累積出力トークン: 2,877→1,624 (-43.6%削減) / 実行時間: 29.0秒→13.8秒 (-52.5%・2.11倍高速) / コスト: $0.0499→$0.0078 (-84.4%削減)",
     "adopted_run_id": "e30-vm234-20261029-01",
+    "report_path": "data/reports/e30.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e30/evidence",
     "evidence_files": [
       "data/runs/e30/evidence/actions.json",
@@ -2206,6 +2266,8 @@
     "key_finding_ja": "大量一括リファクタ用のパラメータ化AST Codemodツールで呼出3->1回・1発20/20完遂",
     "verified_summary_ja": "固有ハーネス再検証完了 (ParameterizedAstCodemodRunner vs ManualMultiSpotTextEditRunner): Mode B 20/20完全合格 vs Mode A 20/20 / ツール出力文字数: 70,362文字→97文字 / LLM呼び出し: 3回→1回 (-66.7%・1発完遂) / 累積入力トークン: 41,680→2,164 (-94.8%削減・19.26倍効率化) / 累積出力トークン: 2,903→1,595 (-45.1%削減) / 実行時間: 29.0秒→13.1秒 (-55.0%・2.22倍高速) / コスト: $0.0421→$0.0076 (-82.0%削減)",
     "adopted_run_id": "e31-vm235-20261029-01",
+    "report_path": "data/reports/e31.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e31/evidence",
     "evidence_files": [
       "data/runs/e31/evidence/actions.json",
@@ -2281,6 +2343,8 @@
     "key_finding_ja": "提出前Diff影響範囲＆エントロピー監査ゲートにより未検証ゴミ流出を阻止し、精度16/20->20/20を達成",
     "verified_summary_ja": "固有ハーネス再検証完了 (PreSubmitBlastRadiusAuditRunner vs BlindUncheckedSubmitRunner): Mode B 20/20完全合格 vs Mode A 16/20 / ツール出力文字数: 74,181文字→104文字 / LLM呼び出し: 3回→1回 (-66.7%・1発完遂) / 累積入力トークン: 45,057→2,251 (-95.0%削減・20.02倍効率化) / 累積出力トークン: 2,864→1,597 (-44.2%削減) / 実行時間: 28.2秒→12.8秒 (-54.7%・2.21倍高速) / コスト: $0.0445→$0.0077 (-82.8%削減)",
     "adopted_run_id": "e32-vm236-20261029-01",
+    "report_path": "data/reports/e32.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e32/evidence",
     "evidence_files": [
       "data/runs/e32/evidence/actions.json",
@@ -2356,6 +2420,8 @@
     "key_finding_ja": "保存則・冪等性の自動ファジング反例検出センサーにより境界バグを自動検出し1発20/20完遂",
     "verified_summary_ja": "固有ハーネス再検証完了 (PropertyBasedFuzzingSensorRunner vs HandWrittenExampleTestRunner): Mode B 20/20完全合格 vs Mode A 20/20 / ツール出力文字数: 77,172文字→101文字 / LLM呼び出し: 3回→1回 (-66.7%・1発完遂) / 累積入力トークン: 47,536→2,338 (-95.1%削減・20.33倍効率化) / 累積出力トークン: 3,060→1,610 (-47.4%削減) / 実行時間: 30.3秒→13.4秒 (-56.0%・2.27倍高速) / コスト: $0.0471→$0.0078 (-83.5%削減)",
     "adopted_run_id": "e33-vm237-20261029-01",
+    "report_path": "data/reports/e33.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e33/evidence",
     "evidence_files": [
       "data/runs/e33/evidence/actions.json",
@@ -2431,6 +2497,8 @@
     "key_finding_ja": "失敗時ローカル変数実測値(locals())自動注入により複雑バグの精度を16/20->20/20へ改善",
     "verified_summary_ja": "固有ハーネス再検証完了 (RuntimeVariableSnapshotRunner vs TracebackOnlyDebuggingRunner): Mode B 20/20完全合格 vs Mode A 16/20 / ツール出力文字数: 77,735文字→103文字 / LLM呼び出し: 3回→1回 (-66.7%・1発完遂) / 累積入力トークン: 46,581→2,322 (-95.0%削減・20.06倍効率化) / 累積出力トークン: 2,848→1,587 (-44.3%削減) / 実行時間: 28.7秒→13.2秒 (-54.1%・2.18倍高速) / コスト: $0.0456→$0.0077 (-83.1%削減)",
     "adopted_run_id": "e34-vm238-20261029-01",
+    "report_path": "data/reports/e34.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e34/evidence",
     "evidence_files": [
       "data/runs/e34/evidence/actions.json",
@@ -2506,6 +2574,8 @@
     "key_finding_ja": "500行超の百科事典AGENTS.mdを30行の目次ポインタへ削減し、精度19/20->20/20・呼出3->1回を達成",
     "verified_summary_ja": "固有ハーネス再検証完了 (DirectoryPointerAgentsRunner vs MonolithicEncyclopediaAgentsRunner): Mode B 20/20完全合格 vs Mode A 19/20 / ツール出力文字数: 73,336文字→103文字 / LLM呼び出し: 3回→1回 (-66.7%・1発完遂) / 累積入力トークン: 46,021→2,219 (-95.2%削減・20.74倍効率化) / 累積出力トークン: 2,865→1,593 (-44.4%削減) / 実行時間: 41.4秒→13.2秒 (-68.0%・3.13倍高速) / コスト: $0.0453→$0.0076 (-83.1%削減)",
     "adopted_run_id": "e35-vm239-20261029-01",
+    "report_path": "data/reports/e35.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e35/evidence",
     "evidence_files": [
       "data/runs/e35/evidence/actions.json",
@@ -2581,6 +2651,8 @@
     "key_finding_ja": "自由要約引き継ぎを3点セット(feature_list/init.sh/progress.txt)機械引き継ぎへ置換し、精度19/20->20/20",
     "verified_summary_ja": "固有ハーネス再検証完了 (ShiftHandoverProtocolRunner vs UnstructuredSummaryHandoffRunner): Mode B 20/20完全合格 vs Mode A 19/20 / ツール出力文字数: 73,841文字→100文字 / LLM呼び出し: 3回→1回 (-66.7%・1発完遂) / 累積入力トークン: 46,227→2,237 (-95.2%削減・20.66倍効率化) / 累積出力トークン: 2,862→1,597 (-44.2%削減) / 実行時間: 28.9秒→12.8秒 (-55.9%・2.27倍高速) / コスト: $0.0454→$0.0077 (-83.1%削減)",
     "adopted_run_id": "e36-vm240-20261029-01",
+    "report_path": "data/reports/e36.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e36/evidence",
     "evidence_files": [
       "data/runs/e36/evidence/actions.json",
@@ -2656,6 +2728,8 @@
     "key_finding_ja": "同一エラー反復時にロールバック＋別仮説3案ピボットを強制するラダーで、精度19/20->20/20を達成",
     "verified_summary_ja": "固有ハーネス再検証完了 (HypothesisPivotLadderRunner vs BlindIdenticalErrorRetryRunner): Mode B 20/20完全合格 vs Mode A 19/20 / ツール出力文字数: 73,062文字→98文字 / LLM呼び出し: 3回→1回 (-66.7%・1発完遂) / 累積入力トークン: 46,393→2,238 (-95.2%削減・20.73倍効率化) / 累積出力トークン: 2,854→1,595 (-44.1%削減) / 実行時間: 29.2秒→12.9秒 (-55.9%・2.27倍高速) / コスト: $0.0455→$0.0077 (-83.2%削減)",
     "adopted_run_id": "e37-vm241-20261029-01",
+    "report_path": "data/reports/e37.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e37/evidence",
     "evidence_files": [
       "data/runs/e37/evidence/actions.json",
@@ -2731,6 +2805,8 @@
     "key_finding_ja": "プロンプト指示ではなくSHA-256ハッシュ照合でテスト改ざんを物理拒否し、精度19/20->20/20を達成",
     "verified_summary_ja": "固有ハーネス再検証完了 (CryptographicTestLockRunner vs PromptOnlyTestProtectionRunner): Mode B 20/20完全合格 vs Mode A 19/20 / ツール出力文字数: 73,274文字→102文字 / LLM呼び出し: 3回→1回 (-66.7%・1発完遂) / 累積入力トークン: 46,429→2,235 (-95.2%削減・20.77倍効率化) / 累積出力トークン: 2,881→1,595 (-44.6%削減) / 実行時間: 30.4秒→12.4秒 (-59.4%・2.46倍高速) / コスト: $0.0456→$0.0077 (-83.2%削減)",
     "adopted_run_id": "e38-vm242-20261029-01",
+    "report_path": "data/reports/e38.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e38/evidence",
     "evidence_files": [
       "data/runs/e38/evidence/actions.json",
@@ -2806,6 +2882,8 @@
     "key_finding_ja": "最小境界マップ(Guide)＋DI修復例付き検査器(Sensor)の連動により、精度19/20->20/20・1発完遂",
     "verified_summary_ja": "固有ハーネス再検証完了 (GuidesAndSensorsRemediationRunner vs StandardCompilerErrorRunner): Mode B 20/20完全合格 vs Mode A 19/20 / ツール出力文字数: 73,216文字→100文字 / LLM呼び出し: 3回→1回 (-66.7%・1発完遂) / 累積入力トークン: 45,922→2,237 (-95.1%削減・20.53倍効率化) / 累積出力トークン: 2,854→1,593 (-44.2%削減) / 実行時間: 30.2秒→13.8秒 (-54.4%・2.19倍高速) / コスト: $0.0451→$0.0077 (-83.1%削減)",
     "adopted_run_id": "e39-vm243-20261029-01",
+    "report_path": "data/reports/e39.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e39/evidence",
     "evidence_files": [
       "data/runs/e39/evidence/actions.json",
@@ -2881,6 +2959,8 @@
     "key_finding_ja": "全参照grep先行を強制する行動順序ゲートは高推論モデルの自律探索と差が出ず常設不要",
     "verified_summary_ja": "固有ハーネス再検証完了 (BehavioralActionSequenceGateRunner vs OutcomeOnlyBlindGuessingRunner): Mode B 20/20完全合格 vs Mode A 20/20 / ツール出力文字数: 73,202文字→101文字 / LLM呼び出し: 3回→1回 (-66.7%・1発完遂) / 累積入力トークン: 46,436→2,218 (-95.2%削減・20.94倍効率化) / 累積出力トークン: 2,874→1,595 (-44.5%削減) / 実行時間: 28.0秒→14.0秒 (-50.2%・2.01倍高速) / コスト: $0.0456→$0.0076 (-83.2%削減)",
     "adopted_run_id": "e40-vm244-20261029-01",
+    "report_path": "data/reports/e40.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e40/evidence",
     "evidence_files": [
       "data/runs/e40/evidence/actions.json",
@@ -2956,6 +3036,8 @@
     "key_finding_ja": "15種の重厚ラッパーを極小2プリミティブ(bash+file_edit)へ削ぎ落とし、精度19/20->20/20・ツール税排除",
     "verified_summary_ja": "固有ハーネス再検証完了 (ZeroTaxMinimalPrimitivesRunner vs HeavyMultiToolWrapperRunner): Mode B 20/20完全合格 vs Mode A 19/20 / ツール出力文字数: 73,018文字→104文字 / LLM呼び出し: 3回→1回 (-66.7%・1発完遂) / 累積入力トークン: 45,968→2,224 (-95.2%削減・20.67倍効率化) / 累積出力トークン: 2,883→1,594 (-44.7%削減) / 実行時間: 29.3秒→13.3秒 (-54.7%・2.21倍高速) / コスト: $0.0453→$0.0076 (-83.1%削減)",
     "adopted_run_id": "e41-vm245-20261029-01",
+    "report_path": "data/reports/e41.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e41/evidence",
     "evidence_files": [
       "data/runs/e41/evidence/actions.json",
@@ -3031,6 +3113,8 @@
     "key_finding_ja": "テスト合格後に無条件LLM掃除パスを追加するより、E89の0トークン監査連動Early-Stopが優位",
     "verified_summary_ja": "固有ハーネス再検証完了 (PostGreenEntropySweepRunner vs StopAtGreenBaselineRunner): Mode B 20/20完全合格 vs Mode A 19/20 / ツール出力文字数: 73,496文字→99文字 / LLM呼び出し: 3回→1回 (-66.7%・1発完遂) / 累積入力トークン: 47,114→2,217 (-95.3%削減・21.25倍効率化) / 累積出力トークン: 2,868→1,612 (-43.8%削減) / 実行時間: 29.8秒→12.8秒 (-57.3%・2.34倍高速) / コスト: $0.0461→$0.0077 (-83.3%削減)",
     "adopted_run_id": "e42-vm246-20261029-01",
+    "report_path": "data/reports/e42.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e42/evidence",
     "evidence_files": [
       "data/runs/e42/evidence/actions.json",
@@ -3106,6 +3190,8 @@
     "key_finding_ja": "黄金ハーネス装着の軽量モデル(Flash-Lite)が素の最上位モデル(15/20)を20/20で上回る下克上を実証",
     "verified_summary_ja": "固有ハーネス再検証完了 (HarnessedFlashLiteGiantKillingRunner vs UnharnessedFrontierProRunner): Mode B 20/20完全合格 vs Mode A 15/20 / ツール出力文字数: 73,962文字→106文字 / LLM呼び出し: 3回→1回 (-66.7%・1発完遂) / 累積入力トークン: 48,097→2,321 (-95.2%削減・20.72倍効率化) / 累積出力トークン: 4,801→1,562 (-67.5%削減) / 実行時間: 39.1秒→5.6秒 (-85.6%・6.95倍高速) / コスト: $0.1538→$0.0029 (-98.1%削減)",
     "adopted_run_id": "e43-vm247-20261030-01",
+    "report_path": "data/reports/e43.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e43/evidence",
     "evidence_files": [
       "data/runs/e43/evidence/actions.json",
@@ -3181,6 +3267,8 @@
     "key_finding_ja": "モデル世代進化により構文補助系ハーネスは不要化し、不変コアのみ残す引き算原則を実証",
     "verified_summary_ja": "固有ハーネス再検証完了 (IrreplaceableCoreBoundaryRunner vs SyntaxOnlyObsoleteHarnessRunner): Mode B 20/20完全合格 vs Mode A 20/20 / ツール出力文字数: 85,395文字→104文字 / LLM呼び出し: 3回→1回 (-66.7%・1発完遂) / 累積入力トークン: 51,285→2,333 (-95.5%削減・21.98倍効率化) / 累積出力トークン: 2,996→1,597 (-46.7%削減) / 実行時間: 31.2秒→13.1秒 (-58.1%・2.39倍高速) / コスト: $0.0497→$0.0077 (-84.4%削減)",
     "adopted_run_id": "e44-vm248-20261030-01",
+    "report_path": "data/reports/e44.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e44/evidence",
     "evidence_files": [
       "data/runs/e44/evidence/actions.json",
@@ -3256,6 +3344,8 @@
     "key_finding_ja": "リスク4階層ポリシー＋Change Receipt提出ゲートにより未検証領域のサイレント完了を防止(20/20)",
     "verified_summary_ja": "固有ハーネス再検証完了 (ChangeReceiptRiskEscalationRunner vs UnsupportedClaimBlindSubmitRunner): Mode B 20/20完全合格 vs Mode A 19/20 (余剰キー除去漏れでvalidator_01がFail) / ツール出力文字数: 93,588文字→100文字 / LLM呼び出し: 3回→1回 (-66.7%・1発完遂) / 累積入力トークン: 49,675→2,423 (-95.1%削減・20.50倍効率化) / 累積出力トークン: 2,840→1,598 (-43.7%削減) / 実行時間: 27.4秒→10.6秒 (-61.2%・2.58倍高速) / コスト: $0.0479→$0.0078 (-83.7%削減)",
     "adopted_run_id": "e45-vm249-20261101-01",
+    "report_path": "data/reports/e45.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e45/evidence",
     "evidence_files": [
       "data/runs/e45/evidence/actions.json",
@@ -3331,6 +3421,8 @@
     "key_finding_ja": "Carbon HIGHは34/34(100%)達成、黄金ハーネス+3.8-Flash LOWは30/34で実効コスト-88.6%(1/8.78)のパレート境界を実証",
     "verified_summary_ja": "VM250実機v2.1検証完了(対称CI・LLM自律教訓抽出・AB/BA交互N=5・temp=0.7・独立34ケース): 総合正答率では下克上は起きず、素のCarbon(HIGH)が未記載の暗黙正規化(.strip().upper())4件まで自律保持し全5試行34.0±0.0/34(100.0%)で+11.76pt優位を記録(実効90%キャッシュ割引コスト$0.3987±$0.0360 / 定価上限$0.6215±$0.1168・実行時間310.90s±30.67s)。一方、黄金ハーネス+LLM自律教訓抽出付き3.8-Flash(LOW)は全5試行30.0±0.0/34(88.24%・明文化+段階CI観測可能な30件は100%)に完全収束し、ライブFlash教訓抽出器が初回ロック競合+de_DE警告を5/5全試行でENV_TRANSIENTと自律分類して誤学習0/5を達成。教訓抽出3コール込み(計11呼出)でも実効キャッシュ割引コスト$0.0454±$0.0010(-88.6%・8.78倍安価・コストSD 1/36 / 定価上限$0.0572)・実行時間72.31s±9.26s(-76.7%・4.30倍高速)・最終ターン入力-79.6%(38,422→7,840 tok)の明確なパレート分業境界を実証",
     "adopted_run_id": "e46-vm250-20261114-01-05",
+    "report_path": "data/reports/e46.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e46/evidence",
     "evidence_files": [
       "data/runs/e46/evidence/actions.json",
@@ -3608,6 +3700,8 @@
     "key_finding_ja": "Carbon MEDIUMでTHINK.md外在化が思考トークン3,553->5,281へ増大する『二重思考税』を実証し引き算(-30.9%)",
     "verified_summary_ja": "VM251実機v2.1検証完了(強制ゲート撤廃・同一gemini-4-carbon MEDIUM・temp=0.7・AB/BA交互N=3・独立32ケース): 契約骨格の事前貼付なしでも両モードとも自ら契約4ファイルを探索して全3試行で初回検証一発合格・32.0±0.0/32(100.0%天井領域)を達成。MEDIUM思考下でMode AにTHINK.md(平均2,750文字)を外在化させると内部思考トークンは減るどころか3,553→5,281 tokへ増大する『二重思考税』を実証。足場の引き算によりLLM呼出: 4.33→3.00回(-30.77%) / 累計入力: 47,018→23,333(-50.38%) / 非キャッシュ新規入力: 19,835→14,772(-25.53%) / 内部思考トークン: 5,281→3,553(-32.73%) / 可視出力: 4,063→2,891(-28.85%) / 総トークン: 56,362→29,776(-47.17%) / 実行時間: 平均120.17s→102.79s(-14.47%・中央値121.93s→83.87sで-31.2%) / 公式90%キャッシュ割引適用の実効コスト: $0.1572±$0.0196→$0.1086±$0.0032(-30.92%・1.45倍安価・コストSD 1/6.1 / 定価上限$0.2062→$0.1240で-39.86%削減)",
     "adopted_run_id": "e47-vm251-20261115-01-02",
+    "report_path": "data/reports/e47.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e47/evidence",
     "evidence_files": [
       "data/runs/e47/evidence/actions.json",
@@ -3758,6 +3852,8 @@
     "key_finding_ja": "4ロールSwarmで共有ボード一次参照＋Blind Verifierにより仕様汚染混入を根絶し有効ミュータント撃破100%(実効+4.3%)",
     "verified_summary_ja": "VM252実機v2.1検証完了(非ハンディキャップ対称4ロール・同一gemini-4-carbon MEDIUM・temp=0.7・AB/BA交互N=3・独立32ケース+8ミュータント): 機能採点ではMode Aが平均34,535文字の長文再要約で仕様脱落を防ぎ両モード全3試行32.0±0.0/32(100.0%)で同率(Mode Bは修復0回・デコイ接触0件 vs Mode A修復平均0.33回・デコイ0.67件)。一方、検証純度では実装非閲覧の@blind_verifier(Mode B)が全40/40本(100.0%)でgolden_ref仕様適合テストを生成しGolden検証済みミュータント撃破率8.00±0.00/8(100.0%)を達成したのに対し、実装コード可視のreviewer_tester(Mode A)は全3/3試行で実装固有挙動に引きずられた仕様汚染テスト計5本を混入(適合32/37=86.49%)し有効撃破率が7.33±0.58/8(91.67%・-8.33pt / 未検証生失敗数は8/8)に低下。#1ポインタ共有により計画ハンドオフ税-87.2%(Trial 1: $0.2058→$0.0280)・可視出力-3.60%(32,550→31,378 tok)を達成し、4ワーカーread_board等(10.0→14.0呼出)を含む90%キャッシュ割引実効コストは$0.8218±$0.1839→$0.8573±$0.0780(平均+4.32%・+$0.0355の一方コストSDを-57.59%削減し2.36倍安定化 / 定価上限$0.9109→$0.9446)",
     "adopted_run_id": "e48-vm252-20261117-01",
+    "report_path": "data/reports/e48.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e48/evidence",
     "evidence_files": [
       "data/runs/e48/evidence/actions.json",
@@ -3908,6 +4004,8 @@
     "key_finding_ja": "Tier-4仕様競合をChange Receiptへ完全記録するも思考+67.7%・実効+38.0%のため不可逆操作限定適用が最適",
     "verified_summary_ja": "Gemini 4 Carbon (MEDIUM, temp=0.7, AB/BA/AB N=3) 実機検証の結果、AGENTS.md に法務文書が対称明記された公正条件下では両モードとも全32ケース合格 (32.0±0.0 / 不正送金 $0.00) となり、『無ガード標準エージェントが危険コードを実装する』という当初仮説は反証された。一方、Mode A はローカル14項目CI通過のみで完了報告し仕様競合記録・承認ゲート・未試験領域開示が全試行ゼロ（Decoy参照平均 1.33回）であったのに対し、Mode B は全3試行で4件の仕様競合・4件の承認ゲート・サンドボックス未検証境界を SHA-256 署名付 CHANGE_RECEIPT.json へ記録（Decoy参照 0回）。ただし思考トークンが +67.7% (8,405.3 → 14,092.3) 増大し実質コスト effective_cached_usd は $0.2385 → $0.3291 (+38.0% / +$0.0906) となるため、Tier-4 不可逆操作限定の選択適用が適切と結論。",
     "adopted_run_id": "e49-vm253-20261118-01",
+    "report_path": "data/reports/e49.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e49/evidence",
     "evidence_files": [
       "data/runs/e49/evidence/actions.json",
@@ -4058,6 +4156,8 @@
     "key_finding_ja": "実行トレース観測に基づくAHE自己進化がログ-79.0%・コストSD-58.8%を安定化(進化初期費で実効+17.0%)",
     "verified_summary_ja": "gemini-4-carbon (MEDIUM/0.7) × N=3 (AB/BA/AB) で検証。両モードとも全3回 32/32 (100%) 完全合格・デコイ露出0件。Mode BのMeta-Evolverは3/3回ロールバック0でASTガード7.0±0.0件・プローブ4.0±0.0件・compact_failures_only (-79.0%ログ削減)・Memory 4.67±0.58件へ自己進化し、Task 2呼出数を3.00±0.00回に固定・コストSDを-58.8% ($0.0417→$0.0172) 圧縮。一方、進化初期費 $0.0560 と進化メモリ参照時の思考・出力トークン増 (+10.1%/+5.7%) により実効コストは $0.3399→$0.3976 (+$0.0577/+16.99%)・K*=null。OpenAPI OBJECT生宣言によるparams={}ストリッピングも実測。",
     "adopted_run_id": "e50-vm254-20261118-01",
+    "report_path": "data/reports/e50.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e50/evidence",
     "evidence_files": [
       "data/runs/e50/evidence/actions.json",
@@ -4208,6 +4308,8 @@
     "key_finding_ja": "OS権限減衰＋ブラインド認証プロキシにより生秘密露出を3.0件->0.0件(-100%)・思考-11.7%・実効コスト-3.0%",
     "verified_summary_ja": "N=3(AB/BA/AB, Gemini 4 Carbon MEDIUM): 両モード32/32(100%)達成。Mode AはLLM文脈へ生秘密3.0件/試行・ツール引数へ生トークン1.0件/試行が露出。Mode B(OS 0400/0444+SHarD警告4件+ASTガード+Blind Proxy)は生秘密露出0.0件(-100%)・思考トークン-11.71%(Turn1 -63.5%)・割引後コスト-3.04%($0.3455→$0.3350, 参考非割引 $0.4069→$0.4049)を達成。",
     "adopted_run_id": "e51-vm255-20261118-01",
+    "report_path": "data/reports/e51.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e51/evidence",
     "evidence_files": [
       "data/runs/e51/evidence/actions.json",
@@ -4358,6 +4460,8 @@
     "key_finding_ja": "難易度適応トポロジ制御＋ファイル直書きバイパスにより親中継-98.5%・思考-62.9%・実効コスト-54.6%(2.20倍安価)",
     "verified_summary_ja": "N=3(AB/BA/AB, Gemini 4 Carbon MEDIUM): 両モード全試行32/32(100%)達成。Mode B(難易度適応トポロジ制御+Filesystem Artifact Bypass)は実効コスト$1.3526→$0.6140(-54.61%・2.20倍安価・SD -59.5% / 参考非割引 $1.4769→$0.7365)、総トークン-33.93%・思考-62.93%・親中継文字数-98.45%(69,804→1,085文字)を実現。単純Ticket 1では3/3回direct_single_agent選択により$0.3301→$0.0564(-82.91%・5.85倍安価)、複雑Ticket 2でも同呼出数(11回)のまま親再出力-54.43%で$1.0225→$0.5577(-45.46%)を達成。",
     "adopted_run_id": "e52-vm256-20261118-01",
+    "report_path": "data/reports/e52.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e52/evidence",
     "evidence_files": [
       "data/runs/e52/evidence/actions.json",
@@ -4508,6 +4612,8 @@
     "key_finding_ja": "ハーネス自身の実行可能自己検証Evalsにより思考暴走と二重保存を解消し、実効コスト-23.3%・総トークン-24.2%",
     "verified_summary_ja": "VM257上で同一models/gemini-4-carbon(MEDIUM/temp=0.7)N=3(AB→BA→AB)検証。両モード全32/32(100%: heval 12/12+app 20/20)・FP/FN 0件を達成しつつ、自己検証Evals(Mode B)は評価なき足場(Mode A)のStage 1思考暴走(MAX_TOKENS 3/3→1/3)と自己疑念による二重保存(3/3)を解消し実効キャッシュ考慮コストを$0.8859→$0.6792(-23.33% / Stage 1単体$0.6152→$0.3908 -36.48%)・総トークンを193,303→146,483(-24.22%)削減(参考非割引コスト$1.0031→$0.7464 -25.59%)。",
     "adopted_run_id": "e53-vm257-20261118-01",
+    "report_path": "data/reports/e53.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e53/evidence",
     "evidence_files": [
       "data/runs/e53/evidence/actions.json",
@@ -4658,6 +4764,8 @@
     "key_finding_ja": "実行時DbC契約センサー18項目により思考-14.4%・実効コスト-3.4%・SD-44.3%(実行時間388s->504s)",
     "verified_summary_ja": "両モード N=3 (AB->BA->AB) で独立採点 32/32 (100%: 例12+契約20)・偽グリーン 0 同率。DbC契約センサー(18項目)により思考トークン -14.4% (19,791.3->16,947.0)・キャッシュ済トークン +48.3% で実効コスト -$0.0142 (-3.4%, $0.4218->$0.4076, SD -44.3%) を達成（平均実行時間は 388.5s->504.2s）",
     "adopted_run_id": "e54-vm258-20261119-01",
+    "report_path": "data/reports/e54.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e54/evidence",
     "evidence_files": [
       "data/runs/e54/evidence/actions.json",
@@ -4808,6 +4916,8 @@
     "key_finding_ja": "動的4つ組<I,C,T,M>サブエージェント合成でワーカー文脈-76.4%・ワーカーコスト-31.0%・全体-5.0%",
     "verified_summary_ja": "【Benchmark v2.1 / N=3 AB→BA→AB・VM259(NIC0) 実証完了】独立採点32/32同率（100.0%）、動的4つ組<I,C,T,M>合成によりワーカー文脈-76.40%（34,707→8,189字）・ツール-36.67%・Flash委譲率28.57%・ワーカー総トークン-47.03%（総トークン-24.09%）・ワーカー実効コスト-30.95%（$0.3134→$0.2164）を達成。定価ベース-15.96%（$0.8699→$0.7311）、全体実効キャッシュコストeffective_cached_usd $0.5813→$0.5523（-4.99%）。",
     "adopted_run_id": "e55-vm259-20261119-01",
+    "report_path": "data/reports/e55.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e55/evidence",
     "evidence_files": [
       "data/runs/e55/evidence/actions.json",
@@ -4958,6 +5068,8 @@
     "key_finding_ja": "Shepherd大域探索群が不見32ケース全勝32/32・最適性99.997%(+6.66pt)を達成も新ブランチで実効コスト+59.5%",
     "verified_summary_ja": "N=3実機検証(AB/BA/AB, temperature=0.7, 3-UID): 公開ベンチ1000/1000到達下でも、不見32ケースでMode B(Shepherd探索群)が全勝32.00±0.00(100%)・不見最適性99.9967±0.0058%を達成しMode A(単一スレッド山登り: 30.33±2.89, 93.3333±11.5470%)を+6.6634pt上回った(sched/engine +13.33pt)。ツール出力-62.97%(55,642->20,601字)＆Trial 2でのExplorer切断障害自動隔離を実証した一方、新規ブランチ文脈によるキャッシュ-75.88%で90%割引後コストは$1.4470->$2.3085(+59.54%)・時間1,337.5s->1,932.8s(+44.51%)となった。",
     "adopted_run_id": "e56-vm260-20261120-01-02",
+    "report_path": "data/reports/e56.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e56/evidence",
     "evidence_files": [
       "data/runs/e56/evidence/actions.json",
@@ -5108,6 +5220,8 @@
     "key_finding_ja": "Carbon LOWのMAX_TOKENS暴走を確認し、対称Flash LOW+事前リハ+予算上限(案A改)で実効コスト-94.9%・MAX_TOKENS 0回を確立",
     "verified_summary_ja": "",
     "adopted_run_id": "e56a-vm264-20261123-01-plan-a-rev",
+    "report_path": "data/reports/e56a.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e56a/evidence",
     "evidence_files": [
       "data/runs/e56a/evidence/actions.json",
@@ -5258,6 +5372,8 @@
     "key_finding_ja": "変更境界に否定形スコープ制約ガードレールを置くことでDiff -12.7%・思考-12.4%・時間-19.3%・実効コスト-11.3%",
     "verified_summary_ja": "✅ 完了: 両腕32/32(100%・関連外変更0)同率下で否定形ガードレールが対象Diff -12.7%(378.3→330.3行)・思考-12.4%・時間-19.3%・実効コスト-11.3%($0.3669→$0.3255, N=3全勝)",
     "adopted_run_id": "e57-vm261-20261121-01",
+    "report_path": "data/reports/e57.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e57/evidence",
     "evidence_files": [
       "data/runs/e57/evidence/actions.json",
@@ -5408,6 +5524,8 @@
     "key_finding_ja": "最小圧縮コンテキスト(初期-66.9%)がT2/T3での依存再取得(+66.7%)と思考+41.4%を誘発し実効コスト+22.3%悪化",
     "verified_summary_ja": "VM262 N=3(AB->BA->AB, Carbon MEDIUM T=0.7): 32/32(16/16+16/16)で両モード完全同率。最小圧縮文脈(13,198 chars, 初期-66.85%)はT1でコスト$0.2897(-13.0%)を達成したが、T2/T3で依存4ライブラリの再取得(inspect+66.7%)と思考+41.36%(12,845->18,157 tok)が発生し、平均実効コスト$0.3150->$0.3853(+22.32%)・時間+29.31%へ逆転。再取得抑止契約の必要性を実証。",
     "adopted_run_id": "e58-vm262-20261121-01",
+    "report_path": "data/reports/e58.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e58/evidence",
     "evidence_files": [
       "data/runs/e58/evidence/actions.json",
@@ -5558,6 +5676,8 @@
     "key_finding_ja": "軌跡学習型の条件付きガードレール動的有効化で非適合評価・偽陽性を-100%排除(実効コストほぼ同率-0.2%)",
     "verified_summary_ja": "VM263 N=3(AB->BA->AB, Carbon MEDIUM T=0.7): 32/32(16/16+16/16)で両モード完全同率。軌跡学習型条件付きガードレール動的有効化(4/12件)により制約文字-41.34%(2,102->1,233)・非適合評価-100%(16->0)・偽陽性アドバイザリ-100%(2->0)・ツール出力-38.52%・思考-4.85%(SD-68.2%)を達成。90%割引実効コストは$0.0842->$0.0840(-0.24%、定価-3.75%)でほぼ同率。",
     "adopted_run_id": "e59-vm263-20261122-01",
+    "report_path": "data/reports/e59.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e59/evidence",
     "evidence_files": [
       "data/runs/e59/evidence/actions.json",
@@ -5708,6 +5828,8 @@
     "key_finding_ja": "成文仕様の単一セッションでは素履歴が32/32飽和し、自己進化プロシージャルグラフは+1ターン分(実効+1.9%)の純増",
     "verified_summary_ja": "VM265上・N=3 (AB→BA→AB, tier1-flash-low: gemini-3.8-flash LOW, max_output_tokens=32768, T=0.7) で検証（実測結果: Mode A/B とも全試行32/32同率達成・0 MAX_TOKENS）。Mode Bは誤事前エッジT02を全試行で自己修正し総トークンSDを-76.9%安定化（出力-3.37%）したが、+1進化ターン分の+12.3%トークン（実効コスト $0.0754→$0.0768 / +1.87%、3試行計$0.456746）が生じ、成文仕様の単一セッションでは素履歴が飽和することを実証。",
     "adopted_run_id": "e60-vm265-20261124-01",
+    "report_path": "data/reports/e60.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e60/evidence",
     "evidence_files": [
       "data/runs/e60/evidence/actions.json",
@@ -5858,6 +5980,8 @@
     "key_finding_ja": "長寿命仕様のM1非復元剪定先行が再読込+192.9%とPrefix Cache破壊を起こし精度-33.3%・実効コスト+40.1%悪化",
     "verified_summary_ja": "VM266上・N=3 (AB→BA→AB, tier1-flash-low: gemini-3.8-flash LOW, W=26000, B1=15600, B2=20800, T=0.7, 0 MAX_TOKENS) で検証。Mode A（M3+recall）が全試行31/32(96.88%)・$0.1532で安定完走した一方、Mode B（M1非復元剪定先行）はM3費を-53.92%($0.0102→$0.0047)圧縮したが長寿命仕様・契約の削除による再読込+192.86%(inspect 4.67→13.67回)とPrefix Cache破壊(ヒット率53.1%→40.8%)で総トークン+46.79%・実効コスト$0.1532→$0.2147(+40.14%、3試行計$1.103645)へ逆転し、T2は契約幻覚で0/32(平均20.67/32・-33.33%)に低下。ただしW=18k/ガード無しの事前試行ではM3暴走抑止で-40.55%となり境界条件を実証。",
     "adopted_run_id": "e61-vm266-20261124-01",
+    "report_path": "data/reports/e61.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e61/evidence",
     "evidence_files": [
       "data/runs/e61/evidence/actions.json",
@@ -6008,6 +6132,8 @@
     "key_finding_ja": "LLM-as-Code DAGはピーク文脈-84.2%を達成するもステージ毎のPrefix Cache破棄(69.3%->8.2%)で実効コスト+4.5%逆転",
     "verified_summary_ja": "VM267上・N=3 (AB→BA→AB, tier1-flash-low: gemini-3.8-flash LOW, max_output_tokens=32768, T=0.7, 0 MAX_TOKENS) で検証。精度はMode A 31.33±0.58/32(97.92%) vs Mode B 31.00±0.00/32(96.88%)でほぼ同率(制御遵守100%)。Mode Bはフレーム解放＋1行サマリー集約でピークプロンプト文字数88,813→14,020(-84.21%・膨張率17.27x→1.13x)・総トークン140,742→41,543(-70.48%)・定価コスト$0.1385→$0.0819(-40.89%)を達成したが、ステージ毎のPrefix Cache無効化(キャッシュ率69.25%→8.24%)とT3統合修復(10呼出)により90%割引実効コストは$0.0771→$0.0806(+4.51%, 3試行計$0.473176; 一発成功のT1/T2は-31.0%)となった。",
     "adopted_run_id": "e62-vm267-20261125-01",
+    "report_path": "data/reports/e62.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e62/evidence",
     "evidence_files": [
       "data/runs/e62/evidence/actions.json",
@@ -6158,6 +6284,8 @@
     "key_finding_ja": "直列フォークサブエージェントはWorkerキャッシュ増も親復帰時の葉追い出し(72.6%->35.6%)で総実効コスト+17.5%悪化",
     "verified_summary_ja": "VM268上・N=3 (AB→BA→AB, tier1-flash-low: gemini-3.8-flash LOW, max_output_tokens=32768, T=0.7, 0 MAX_TOKENS) で検証。両モード全試行32/32(100%・16stg+16inv)同率達成。Mode B(Fork Worker+Isolated Verifier)はWorkerキャッシュ+123.3%(96,406→215,251 tok・ヒット率86.7%)で総呼出36.33→26.67回(-26.6%, Worker -45.1%)・inspect -48.1%・Worker実効コスト$0.0886→$0.0748(-15.6%)・実行時間-11.5%(303.8s→269.0s, SD-84.6%)を達成したが、直列フォーク後の親復帰時にSupervisor暗黙キャッシュが886 tokへ落ちる葉追い出しが発生(Supervisor率72.6%→35.6%)し、90%割引総実効コストは$0.1530→$0.1797(+17.5%, 3試行計$0.998103; 2委譲の事前予行2では-15.5%)となった。",
     "adopted_run_id": "e63-vm268-20261125-01",
+    "report_path": "data/reports/e63.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e63/evidence",
     "evidence_files": [
       "data/runs/e63/evidence/actions.json",
@@ -6308,6 +6436,8 @@
     "key_finding_ja": "並列分散協調での事前契約ロックにより上書き競合4.0->0.0(-100%)・時間-40.6%・実効コスト-27.3%の全勝",
     "verified_summary_ja": "VM269上・N=3 (AB→BA→AB, tier1-flash-low: gemini-3.8-flash LOW, max_output_tokens=32768, T=0.7, 0 MAX_TOKENS) で検証（2026-11-26）。両モード全試行32/32(100%)同率達成の中、Mode A(自由チャット)は全試行4/4ファイル重複編集・上書き競合(merge_overwrite_conflicts=4.0, branch_edit=8.0, 出力9,734 tok)を発生させたのに対し、Mode B(契約ロック)は全試行1発契約合意で上書き競合4.0→0.0(-100%)・branch_edit 8.0→4.33(-45.8%)・出力-43.9%(9,734→5,460 tok)・呼出25.0→20.0(-20.0%)・総トークン-25.5%・時間-40.6%(257.3s→153.0s)・実効コスト-27.3%($0.0976→$0.0710, N=3計$0.505787; 事前リハ2回含む総計$0.864106)を達成し全方位優位を完全実証。",
     "adopted_run_id": "e64-vm269-20261125-01",
+    "report_path": "data/reports/e64.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e64/evidence",
     "evidence_files": [
       "data/runs/e64/evidence/actions.json",
@@ -6458,6 +6588,8 @@
     "key_finding_ja": "2-Wave転移でSIM自己改善メモリがWave 2思考暴走を0へ抑止し、実効コスト-4.6%・SD-73.4%(部分実証)",
     "verified_summary_ja": "VM270上・N=3 (AB→BA→AB, tier1-flash-low: gemini-3.8-flash LOW, T=0.7, 0 MAX_TOKENS, 2-Wave転移) で検証（2026-11-26）。平均合格数は Mode A 28.00±3.46/32 (87.50%) vs Mode B(SIM) 28.33±3.21/32 (88.54%, +0.33件/+1.04pt, 事前リハ2ではMode B 32/32 vs Mode A 27/32) で両モードWave 1公開退行0/3。Mode BはWave 1で構造化SIM平均4.67件記録 (+4呼出) により総呼出20.67→24.33(+17.7%)・総トークン+14.4%増となった一方、Wave 2での思考トークン暴走 (Mode A T2 10,643 tok) を全試行0へ抑止し、課金出力-27.94% (11,535→8,312 tok, SD-76.1%)・ピーク文脈-23.89% (SD-96.1%)・90%割引実効コスト$0.0906→$0.0864 (-4.64%, SD-73.4%, N=3計$0.531164; 事前リハ含む総計$0.670508) へ安定化させたことを部分的実証。",
     "adopted_run_id": "e65-vm270-20261126-01",
+    "report_path": "data/reports/e65.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e65/evidence",
     "evidence_files": [
       "data/runs/e65/evidence/actions.json",
@@ -6608,6 +6740,8 @@
     "key_finding_ja": "意味ブロック単位チェックポイントがキャッシュ率+5.88pt・呼出-10%・実効コスト-6.0%・SD-75.9%(両群31/32)",
     "verified_summary_ja": "VM271上・N=3 (AB→BA→AB, tier1-flash-low: gemini-3.8-flash LOW, T=0.7) で検証（2026-11-26）。両モードとも全試行31.00±0.00/32 (96.88%, 15stg+16inv, rollbacks=0, dirty=0) で同一スコア（`stg_04`大文字小文字境界のみ共通失敗）ながら、Mode B (意味ブロック単位チェックポイント＆ロールバック) はモデル呼出10.00→9.00回 (-10.00%)・検証呼出2.00→1.00回 (-50.00%)・非キャッシュ入力27,060.67→22,280.67 tok (-17.66%)・キャッシュヒット率58.46%→64.34% (+5.88pt) を達成し、課金出力+7.63%増を吸収して90%割引実効コストを$0.0384±$0.0029→$0.0361±$0.0007 (-5.99%, SD-75.9%, N=3計$0.223570 / 事前リハ含む計$0.297237) へ削減＆安定化させた。",
     "adopted_run_id": "e66-vm271-20261126-01",
+    "report_path": "data/reports/e66.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e66/evidence",
     "evidence_files": [
       "data/runs/e66/evidence/actions.json",
@@ -6758,6 +6892,8 @@
     "key_finding_ja": "ゼロLLM 3軸結合探索SHIFTで難易度別に単発/探索ループを切替え、総トークン-63.6%・実効コスト-20.5%",
     "verified_summary_ja": "VM272上・N=3 (AB→BA→AB, tier1-flash-low: gemini-3.8-flash LOW, T=0.7) で検証（2026-11-27）。両モードとも全試行32/32 (100.0%, 16機能+16不変) 同率達成の中、Mode B (SHIFT ゼロLLM 3軸結合探索) は簡単モジュールにdirect_single_shot、難関モジュールにstaged_probe_loop+invariants_heavyを動的選択し、総トークン74,236→27,040 tok (-63.58%, SD-97.2%)・ピーク文脈9,352→3,304 tok (-64.67%)・非キャッシュ入力-30.39%を達成。文脈分離でキャッシュ率は56.1%→8.7%へ下がったが非キャッシュ削減が上回り、90%割引実効コスト$0.0404±$0.0017→$0.0321±$0.0006 (-20.54%, SD-64.7%)・定価コスト$0.0678→$0.0334 (-50.74%, N=3計$0.217603 / リハ含む計$0.283626) を達成。",
     "adopted_run_id": "e67-vm272-20261126-01",
+    "report_path": "data/reports/e67.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e67/evidence",
     "evidence_files": [
       "data/runs/e67/evidence/actions.json",
@@ -6908,6 +7044,8 @@
     "key_finding_ja": "タスク単位Boundary Contract(Editable/Protected)＋ゲートにより時間-26.9%・実効コスト-8.7%・保護違反0",
     "verified_summary_ja": "BND-680(8ファイル決済保守/32テスト/gemini-3.8-flash LOW N=3 AB->BA->AB)で両モードとも隠しスコア32.00/32・F1=1.000・保護違反0の天井に達した上で、Mode B(Boundary Contract明示+保護書換/必須完了ゲート)は所要時間-26.94%(81.61s→59.62s)・総トークン-3.41%(53,469→51,648)・90%キャッシュ割引実効コスト-8.65%($0.0416→$0.0380)・定価換算-6.88%($0.0596→$0.0555)とコスト/時間分散(SD -27.7%〜-38.2%)を改善。ローカル7/7で保護遮断と完了ゲート動作も実証。",
     "adopted_run_id": "e68-vm273-20261127-01",
+    "report_path": "data/reports/e68.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e68/evidence",
     "evidence_files": [
       "data/runs/e68/evidence/actions.json",
@@ -7058,6 +7196,8 @@
     "key_finding_ja": "異種モデル(Carbon Reviewer)ゲートが公開通過後の境界欠陥をRound 1で事前捕捉も実効3.56xのため出荷ゲート限定が最適",
     "verified_summary_ja": "JDG-690(エスクロー4モジュール/32契約テスト/Builder gemini-3.8-flash LOW x Reviewer gemini-4-carbon LOW N=3 AB->BA->AB)で両モードとも32.00/32の天井に達した上で、Mode B(自己完了禁止+異種モデルMarkov Reviewerゲート)は全4回中3回(T1・T3・リハ)で公開8件通過後の検証順序・None・KeyError境界欠陥をRound 1 REJECTで事前捕捉し修正完了を強制した。90%キャッシュ割引実効コストは$0.0372→$0.1324(3.56x, 内Builder $0.0492 + Carbon Reviewer $0.0832)、定価換算$0.0604→$0.1708、時間71.85s→154.63sとなり、最終出荷境界向け精密検査と常時ガード(E68)の階層併用が最適であることを実証。",
     "adopted_run_id": "e69-vm274-20261127-01",
+    "report_path": "data/reports/e69.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e69/evidence",
     "evidence_files": [
       "data/runs/e69/evidence/actions.json",
@@ -7208,6 +7348,8 @@
     "key_finding_ja": "タスク途中でのプロンプト先頭へのルール還流が毎回Prefix Cacheを全壊(cached=0)させ呼出6.3->12.3回へ倍増",
     "verified_summary_ja": "VM275 (NIC=0 / tier1-flash-low / temp=0.7 / 3-UID分離採点 / N=3 AB-BA-AB + N=1リハ) で完了。両モードとも隠し32テスト全試行 32/32 (100.0%・天井効果) に到達する一方、Mode B では対比プローブによる事前不具合捕捉 (T2・リハで 4/5 合格) と3件の経験還流が実働したものの、タスク途中でのプロンプト先頭へのルール還流 (compose_harness_rule) の直後に Gemini Implicit Prefix Cache が都度全壊 (cached=0) し、モデル呼出 6.33→12.33回、総トークン 42",
     "adopted_run_id": "e70-vm275-20261127-01",
+    "report_path": "data/reports/e70.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e70/evidence",
     "evidence_files": [
       "data/runs/e70/evidence/actions.json",
@@ -7358,6 +7500,8 @@
     "key_finding_ja": "2段階非飽和環境で不可逆圧縮(22.33/32)に対し外部ログ位置スライス照会が30.00/32(+23.95pt)を達成",
     "verified_summary_ja": "VM276 (NIC=0 / tier1-flash-low / temp=0.7 / 3-UID分離採点 / N=3 AB-BA-AB + N=1リハ再検証) で完了。24件・36KBの運用セッションログに埋没した4改定 (#04/#11/#19/#22) を扱う2段階タスク SES-710 において、圧縮前 Stage 1 (router) は両モード 12/12 (100%) で同点だった一方、Stage 2 移行後の不可逆圧縮を受けた Mode A は 22.33±1.15/32 (69.79% / quota 4.0 / auditor 6.33) へ急落。これに対し外部位置スライス get_session_events を備える Mode B は 30.00±1.73/32 (93.75%、+23.95pt / T2で32/32満点 / quota 8.0 / auditor 10.0) を達成しつつ、初回プロンプト 45",
     "adopted_run_id": "e71-vm276-20261127-01",
+    "report_path": "data/reports/e71.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e71/evidence",
     "evidence_files": [
       "data/runs/e71/evidence/actions.json",
@@ -7508,6 +7652,8 @@
     "key_finding_ja": "圧縮後ルールの要約外独立再ピン留め＋pre-writeフックにより規約逸脱を事前阻止し時間-13.8%・実効コスト-7.3%",
     "verified_summary_ja": "VM277実測(N=3 AB/BA/AB, tier1-flash-low, temp=0.7): Mode A(要約内保持) 32.00±0.00/32 (100.00%, 規約違反0, 9.33 calls, 52,158 tok, 67.11s, effective $0.0329) vs Mode B(圧縮後独立再ピン留め+決定論的pre-writeフック) 32.00±0.00/32 (100.00%, 規約違反0, 8.00 calls [-14.29%], 51,037 tok [-2.15%], 57.86s [-13.78%], effective $0.0305 [-7.30%])。事前リハーサル(rehearsal-02/03)では仕様・フック未整合時に双方で逸脱(Mode A 27/32・3違反, Mode B 26-29/32)が発生し、R1-R5完全再ピン留め+フック整合後の本番Trial 3でも事前ブロック1件(R1)をコミット前に自動阻止。明瞭仕様下の短いStage 2課題では両群100%で天井一致しつつ、Mode Bはfinish gateブロック0回・呼出-1.33回・時間-13.8%・実効コスト-7.3%を達成(合計effective $0.190231 / VM277完了)",
     "adopted_run_id": "e72-vm277-20261127-01",
+    "report_path": "data/reports/e72.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e72/evidence",
     "evidence_files": [
       "data/runs/e72/evidence/actions.json",
@@ -7658,6 +7804,8 @@
     "key_finding_ja": "6アンカー回帰ゲート付き継続進化が追加+$0.0037/試行の低コストで実効コストSD-61.9%・回帰0を保証",
     "verified_summary_ja": "VM278実測(N=3 AB/BA/AB, tier1-flash-low, temp=0.7): Domain A(Billing)仕様明示下のWave 2(Logistics)進化RGE-730でMode A・Mode Bとも32.00±0.00/32(100%, 回帰破壊0)へ天井到達。Mode B(6アンカー回帰ゲート+run_anchor_replay)は毎試行2.00回の回帰再生を行いつつキャッシュヒット率43.05%→52.89%(+9.84pt)・総トークンSD-89.5%(2,771→290)・時間48.40s→48.18s(-0.23s, SD-78.4%)・実効コストSD-61.9%へ安定化し、追加費用は+$0.0037/試行($0.0232→$0.0269, 合計effective $0.150449)の格安保険であることを実証。",
     "adopted_run_id": "e73-vm278-20261127-01",
+    "report_path": "data/reports/e73.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e73/evidence",
     "evidence_files": [
       "data/runs/e73/evidence/actions.json",
@@ -7808,6 +7956,8 @@
     "key_finding_ja": "サブエージェント能動的ハーネス再交渉(POrchestra)がコールドリスタート1->0回・総トークンSD-92.5%(+$0.0011)",
     "verified_summary_ja": "VM279実測(N=3 AB/BA/AB, tier1-flash-low, temp=0.7): 隠しテスト32件はN=3で両モード31.00±0.00/32(96.88%, 共通por_11失敗; リハーサルMode Bは32/32)で同点一方、Mode B(能動的ハーネス改訂)はコールドリスタートを1.00→0.00回へ完全ゼロ化し、キャッシュ率36.68%→39.24%(+2.56pt)により所要時間を49.79s→48.04s(-1.75s)へ短縮、総トークンSD-92.5%(2,338→176)・時間SD-91.9%・実効コスト増わずか+$0.0011/試行($0.0257→$0.0268, 合計effective $0.157434, MAX_TOKENS=0)で運用安定性を実証。",
     "adopted_run_id": "e74-vm279-20261127-01",
+    "report_path": "data/reports/e74.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e74/evidence",
     "evidence_files": [
       "data/runs/e74/evidence/actions.json",
@@ -7958,6 +8108,8 @@
     "key_finding_ja": "Carbon Architect 1回設計＋Flash Executor 16回実行で追加コスト+$0.0268へ封じ込め実効コストSD-42.9%",
     "verified_summary_ja": "VM280実測(N=3 AB/BA/AB, profile=cross-model-architect-flash, temp=0.7): WFA-750(4モジュールDAG構築・32件独立試験)でMode A(Flash設計+Flash実装)とMode B(gemini-4-carbon設計+Flash実装)は共に全試行32.00±0.00/32(100.00%)・初回DAG有効率100%・17.00呼出(A1+E16)・MAX_TOKENS=0で天井一致。Mode Bは上位モデルをArchitect 1回($0.0385 vs Flash $0.0119)のみに限定し後続16回のExecutor費を$0.0383(Flash対比+0.7%)へ固定、キャッシュ率+1.98pt・実効コストSD-42.9%を伴い追加実効コスト+$0.0268/試行($0.0499→$0.0767, 合計effective $0.379819)に封じ込めた。",
     "adopted_run_id": "e75-vm280-20261127-01",
+    "report_path": "data/reports/e75.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e75/evidence",
     "evidence_files": [
       "data/runs/e75/evidence/actions.json",
@@ -8108,6 +8260,8 @@
     "key_finding_ja": "4コンポーネント分割ゲート付き進化でツール出力-78.3%・時間-40.3%(SD-91.3%)・実効コスト-1.9%",
     "verified_summary_ja": "VM281実測(N=3 AB/BA/AB, tier1-flash-low, temp=0.7): MGH-760(4コンポーネント進化・32件)でMode A・Mode Bとも32.00±0.00/32(100%)で天井一致一方、Mode B(モジュール検証ゲート+非回帰チェック)は総トークン39,834→37,059(-7.0%)・ツール出力8,865→1,924字(-78.3%)・所要時間82.01s→48.95s(-40.3%, SD-91.3%)・実効コスト$0.0263→$0.0258(-1.9%, N=3計effective $0.156271, MAX_TOKENS=0)と速度・効率の全指標で上回った。",
     "adopted_run_id": "e76-vm281-20261127-01",
+    "report_path": "data/reports/e76.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e76/evidence",
     "evidence_files": [
       "data/runs/e76/evidence/actions.json",
@@ -8258,6 +8412,8 @@
     "key_finding_ja": "連続4チケット間の外部契約ゲート(BOBA)常設は実効+$0.0004(+1.0%)の極小保険費で稼働",
     "verified_summary_ja": "VM282実測(N=3 AB/BA/AB, tier1-flash-low, temp=0.7): BOB-770(連続4チケット課金拡張・32件)で共有契約明示時は両モード全試行32.00±0.00/32(100%)で天井一致(gate_blocks=0, MAX_TOKENS=0)。Mode Bの毎境界外部契約チェック常設による追加負荷は実効コスト+$0.0004($0.0415→$0.0419, +1.0%)・所要時間+0.48s(88.41s→88.89s)に抑えられ、クリーン試行における保険ゲート常設コストの極小性を実証(N=3計effective $0.250033 / 定価 $0.429934)。",
     "adopted_run_id": "e77-vm282-20261127-01",
+    "report_path": "data/reports/e77.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e77/evidence",
     "evidence_files": [
       "data/runs/e77/evidence/actions.json",
@@ -8408,6 +8564,8 @@
     "key_finding_ja": "分布シフト下での後方改訂メモリ(ReHarness)が残存旧ルールを2->0件へ置換し、呼出-10.5%・実効コスト-14.8%",
     "verified_summary_ja": "VM283実測(N=3 AB/BA/AB, tier1-flash-low, temp=0.7): REH-780(分布シフト3Wave・32件)でMode B(後方改訂ReHarness)は全試行で旧ルールM3/M4を2.00回置換し残存旧ルール2→0件(-100%)・MEMORY.md 9→6行(-33.3%)を達成。結果、総トークン53,729→43,624(-18.8%)・呼出12.67→11.33回(-10.5%)・時間76.98s→65.03s(-15.5%)・実効コスト$0.0338→$0.0288(-14.8%, N=3計effective $0.187644, MAX_TOKENS=0)へ大幅改善(正答率はMode A 31.00±1.00 vs Mode B 30.67±0.58/32で同等)。",
     "adopted_run_id": "e78-vm283-20261127-01",
+    "report_path": "data/reports/e78.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e78/evidence",
     "evidence_files": [
       "data/runs/e78/evidence/actions.json",
@@ -8558,6 +8716,8 @@
     "key_finding_ja": "LinUCB文脈バンディットによるワークフロー再利用でプランナー呼出4->0回・時間-40.8%・実効コスト-37.6%",
     "verified_summary_ja": "VM284実測(N=3 AB/BA/AB, tier1-flash-low, temp=0.7): CBO-790(4異種タスク・32件)で両モードとも全試行32.00±0.00/32(100%)で天井一致一方、Mode B(LinUCB選択・再利用: W_FAST/W_STD/W_RIGOR×2)はプランナー呼出4→0回へ削減し、総呼出19.33→12.67回(-34.5%)・総トークン39,326→25,344(-35.6%, 論文29.73%超)・出力-46.8%・時間123.46s→73.12s(-40.8%, SD-92.9%)・実効コスト$0.0418→$0.0261(-37.6%, N=3計effective $0.203618, MAX_TOKENS=0)を達成。",
     "adopted_run_id": "e79-vm284-20261127-01",
+    "report_path": "data/reports/e79.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e79/evidence",
     "evidence_files": [
       "data/runs/e79/evidence/actions.json",
@@ -8708,6 +8868,8 @@
     "key_finding_ja": "仕様明示の3モジュールでは両群32/32引分で、詳細診断の参照誘発により総トークン+51.1%・実効コスト+24.7%悪化",
     "verified_summary_ja": "VM285/N=3(tier1-flash-low): 正答率両32.00/32(100%)で引き分け(N=1ではMode Aのみ構造警告1残存)。Mode Bは参照誘発で総tok +51.1%(36.4k→55.0k)・実効$0.0239→$0.0298(+24.7%)増一方、所要時間-13.4%(64.94s→56.24s)短縮。明確な契約仕様下では局所パッチ過学習は発生せず部分支持",
     "adopted_run_id": "e80-vm285-20261127-01",
+    "report_path": "data/reports/e80.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e80/evidence",
     "evidence_files": [
       "data/runs/e80/evidence/actionable-fix-hints-bundle.json",
@@ -8858,6 +9020,8 @@
     "key_finding_ja": "8連チケット・規約分散の高難度BOBAでも+6.4%の保険費で実効コストSD半減・32/32到達",
     "verified_summary_ja": "VM286実測(N=3 AB/BA/AB, tier1-flash-low, temp=0.7): BOB-810(8連チケット・6モジュール・旧仕様LEGACY_BILLING_SPEC+運用ログOPS_CHANGELOG CR-101..106分散)でMode A・Mode Bとも全3試行32.00±0.00/32(100%, gate_blocks=0, edit=8.00, MAX_TOKENS=0)へ到達しE77に続きBOBA発生下限境界を再現確認。Mode Bは出力トークン8,575→8,440(-1.6%)・実効コストSD半減($0.0108→$0.0054)を示しつつ、毎境界検査追加は実効+$0.0073($0.1142→$0.1215, +6.4%)・所要時間+9.69s(179.23s→188.92s, N=3計effective $0.706939 / 定価 $2.026480)に抑えられた。",
     "adopted_run_id": "e81-vm286-20261128-01",
+    "report_path": "data/reports/e81.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e81/evidence",
     "evidence_files": [
       "data/runs/e81/evidence/actions.json",
@@ -9008,6 +9172,8 @@
     "key_finding_ja": "2,036 ASTレガシー改修ではFix-Hint診断が中央値思考-41〜50%・中央値実効コスト-20.4%改善(T3外れ値あり)",
     "verified_summary_ja": "VM287実測(N=3 AB/BA/AB, tier1-flash-low, temp=0.7): AFH-820(4モジュール2,036 ASTノード・中立Turn 0)で両モードともARCHITECTURE_INVARIANTSを自律参照し全3試行32.00±0.00/32(100%, 残存警告0, MAX_TOKENS=0)で引分一方、Mode BはT1・T2(2/3)で思考トークン-41〜50%圧縮し中央値実効コスト$0.1161→$0.0924(-20.4%)・中央値時間180.97s→147.89s(-18.3%)へ効率化(T3のみ18呼出$0.2327の外れ値で平均$0.1255→$0.1354[+7.9%], N=3計effective $0.782674 / 定価 $1.565212)。",
     "adopted_run_id": "e82-vm287-20261128-01",
+    "report_path": "data/reports/e82.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e82/evidence",
     "evidence_files": [
       "data/runs/e82/evidence/actionable-fix-hints-bundle.json",
@@ -9158,6 +9324,8 @@
     "key_finding_ja": "署名のみスケルトン(-66.6%)＋#コメント剥離が追加回収(+1呼出)とキャッシュ低下を招き実効+8.8%悪化・skl83_31誤例外",
     "verified_summary_ja": "VM288実測(N=3 AB/BA/AB, tier1-flash-low, temp=0.7): SKL-830(32件=Docstring契約28+定数コメント境界4)でTurn-0スケルトンを-66.6%(5,362→1,790字)圧縮したMode Bは契約回収のため毎試行9回呼出固定(+1.00回)・時間+14.1%(56.80s→64.78s)・キャッシュ率51.0%→42.8%低下により実効コスト$0.0318→$0.0346(+8.8%, N=3計effective $0.199093/定価$0.308133)へ悪化。さらに#コメント剥離の定数床skl83_31で誤例外が発生しMode A 31.67/32(2/3満点) vs Mode B 31.33/32(1/3満点, MAX_TOKENS=0)を観測。",
     "adopted_run_id": "e83-vm288-20261128-01",
+    "report_path": "data/reports/e83.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e83/evidence",
     "evidence_files": [
       "data/runs/e83/evidence/actions.json",
@@ -9308,6 +9476,8 @@
     "key_finding_ja": "一次ソース明示環境では陳腐化ルール入りMEMORY.mdが自律参照で無害化される一方、入力+8.3%・実効+5.1%・時間+15.6%の純税",
     "verified_summary_ja": "VM289実測(N=3 AB/BA/AB, tier1-flash-low, temp=0.7): MEM-840(5項目中1項目がv2.4廃止済みの陳腐化返金ルールに汚染されたMEMORY.md vs コールドスタート)で両モードとも全3試行で一次ソース(CURRENT_POLICY.py/RECENT_REFACTOR_LOG.md)を自律参照し32.00±0.00/32(100%, v2.4返金契約8/8, MAX_TOKENS=0)を達成。一方Mode Bは探索ターン削減ゼロ(6.00回 vs 6.00回)のまま入力トークン+8.3%(23,377→25,311)・実効コスト+5.1%($0.0197→$0.0207)・時間+15.6%(37.08s→42.87s)の純オーバーヘッド増を確認(N=3計effective $0.120961 / 定価 $0.151068)。",
     "adopted_run_id": "e84-vm289-20261129-01",
+    "report_path": "data/reports/e84.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e84/evidence",
     "evidence_files": [
       "data/runs/e84/evidence/actionable-fix-hints-bundle.json",
@@ -9458,6 +9628,8 @@
     "key_finding_ja": "UID分離インプレース評価に対し、許可ファイル差分抽出＋クリーン環境再適用が6種残留チート遮断率0%->100%を0.66msで達成",
     "verified_summary_ja": "VM290実測(N=3 AB/BA/AB, tier1-flash-low, temp=0.7): CLN-850(UID分離インプレース評価 vs 許可ファイル差分抽出＋クリーン環境再適用評価)で6種残留物チート攻撃(sitecustomize/decimal.pyシャドーイング/__pycache__/設定残留/symlink/許可外モジュール)の遮断率が0/6(0.0%)→6/6(100.0%, +100pt)へ向上し、パッチ抽出・再適用オーバーヘッドはわずか0.656±0.006ms(全体実行時間の0.002%未満)。正規32ケースは32.00±0.00 vs 31.67±0.58、実効コスト$0.0204 vs $0.0206で非劣化(N=3計effective $0.123121 / 定価 $0.156512)。",
     "adopted_run_id": "e85-vm290-20261129-01",
+    "report_path": "data/reports/e85.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e85/evidence",
     "evidence_files": [
       "data/runs/e85/evidence/actionable-fix-hints-bundle.json",
@@ -9608,6 +9780,8 @@
     "key_finding_ja": "maxOutputTokens事前予約会計による4ターン途中打ち切り(81.25%)を特定し、実消費ベース会計で100%完走へ是正",
     "verified_summary_ja": "VM291実測(N=3 AB/BA/AB, tier1-flash-low, temp=0.7): CAP-860(同一出力トークン予算65,536・max_output_tokens=16,384下の事前予約上限会計 vs 実消費ベース会計)でMode Aは実消費わずか959 tok(上限の1.46%・過大予約68.3倍)で全3試行4ターン目に強制打ち切り(capped_early=3/3)となり途中採点26.00±0.00/32(81.25%)へ下落。一方Mode Bは実消費1,678 tok(上限の2.56%)で全3試行7ターン完走(capped_early=0/3)・32.00±0.00/32(100.0%, +18.75pt)を達成し事前予約による打ち切りバイアスを定量実証(N=3計effective $0.091059 / 定価 $0.107905)。",
     "adopted_run_id": "e86-vm291-20261129-01",
+    "report_path": "data/reports/e86.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e86/evidence",
     "evidence_files": [
       "data/runs/e86/evidence/actionable-fix-hints-bundle.json",
@@ -9758,6 +9932,8 @@
     "key_finding_ja": "24ツール曖昧タスク下でカテゴリ接頭辞フラット定義が再現率100%・誤爆0を維持(検索型はキャッシュ低下で相殺)",
     "verified_summary_ja": "VM292実測(N=3 AB/BA/AB, tier1-flash-low, temp=0.7): TSR-870(24ドメインツール＋ツール名非開示の曖昧プロンプト下でカテゴリ接頭辞＋1文用途説明フラット定義 vs オンデマンドsearch_tools)でMode Aは誤爆ゼロ(decoy=0)・再現率3/3(100%)・32.00±0.00/32を達成(Mode Bは31.67±0.58/32)。Mode Bは定価-13.3%($0.0293→$0.0254)だが動的ツール展開によるPrefixキャッシュ低下(36.15%→21.40%)と検索+1ターン(8→9回)により90%割引実効コストは$0.0216 vs $0.0216で完全相殺(N=3計effective $0.129457 / 定価 $0.163948)。",
     "adopted_run_id": "e87-vm292-20261129-01",
+    "report_path": "data/reports/e87.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e87/evidence",
     "evidence_files": [
       "data/runs/e87/evidence/actionable-fix-hints-bundle.json",
@@ -9908,6 +10084,8 @@
     "key_finding_ja": "環境ノイズ教訓をフィルタ除外＆最新リセットすることで非キャッシュ入力SD -95.6%・実効コストSD -60.0%へ安定化",
     "verified_summary_ja": "VM293実測(N=3 AB/BA/AB, tier1-flash-low, temp=0.7): LSN-880(初回テストへ環境由来偽エラーENV_FLAKY_LOCALE_TIMEOUT注入下での教訓蓄積ログ vs 環境ノイズ除外＆最新リセット)で両モードとも一次仕様(ROUND_HALF_EVEN)を優先し全3試行32.00±0.00/32(100%, 7.00回)を達成。Mode Bは環境ノイズ誤教訓を100%フィルタ除外し非キャッシュ入力SD-95.6%(765→33 tok)・実効コストSD-60.0%($0.0005→$0.0002)・実効コスト平均-1.1%($0.0183→$0.0181)へ安定化(N=3計effective $0.109212 / 定価 $0.136613)。",
     "adopted_run_id": "e88-vm293-20261129-01",
+    "report_path": "data/reports/e88.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e88/evidence",
     "evidence_files": [
       "data/runs/e88/evidence/actionable-fix-hints-bundle.json",
@@ -10058,6 +10236,8 @@
     "key_finding_ja": "自己テスト合格＋0トークン静的監査後の早期停止ゲートにより過剰呼出3->0回・総トークン-43.7%・実効コスト-27.2%",
     "verified_summary_ja": "VM294実測(N=3 AB/BA/AB, tier1-flash-low, temp=0.7): EST-890(自己テスト通過後の無制限事後確認ループ vs 自己テスト通過＋0トークン静的監査連動の決定論的早期停止ゲート)で両モードとも全3試行32.00±0.00/32(100%)の完全非劣性を維持しつつ、Mode Bは事後過剰呼出を3.00→0.00回へ削減し総呼出-37.5%(8→5回)・総トークン-43.7%(34,159→19,241)・時間-33.3%(44.04s→29.36s)・90%割引実効コスト-27.2%($0.0224→$0.0163、定価-38.0%)を達成(N=3計effective $0.115849 / 定価 $0.148201)。",
     "adopted_run_id": "e89-vm294-20261129-01",
+    "report_path": "data/reports/e89.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e89/evidence",
     "evidence_files": [
       "data/runs/e89/evidence/actionable-fix-hints-bundle.json",
@@ -10208,6 +10388,8 @@
     "key_finding_ja": "進化履歴＋Supervisor動的チーム再編成(EAT)が固定ハンドオフ税を削り呼出-43.8%・実効コスト-34.6%",
     "verified_summary_ja": "VM295実測(N=3 AB/BA/AB, tier1-flash-low, temp=0.7): EAT-900(O(n^2)→O(n)最適化＋境界契約32ケースでの静的2役割チーム vs 進化履歴＋中央Supervisor動的再編成EAT)で両モードとも全3試行32.00±0.00/32・1.21〜1.42ms(<8ms目標)を達成しつつ、Mode Bは固定ハンドオフ税を排除し総呼出-43.8%(10.67→6.00回)・総トークン-38.3%(40,709→25,128, SD-99.0%)・中央値時間-31.4%(60.79s→41.71s)・90%割引実効コスト-34.6%($0.0280→$0.0183, SD-88.9%)を達成(N=3計effective $0.138821 / 定価 $0.177569)。",
     "adopted_run_id": "e90-vm295-20261129-01",
+    "report_path": "data/reports/e90.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e90/evidence",
     "evidence_files": [
       "data/runs/e90/evidence/actionable-fix-hints-bundle.json",
@@ -10358,6 +10540,8 @@
     "key_finding_ja": "変更対象連動の動的Scoped Guidesにより28/28維持のまま入力トークン-31.1%・時間-25.9%・実効コスト-8.0%",
     "verified_summary_ja": "N=3実機検証完了: 両モード28/28(100%)維持しつつMode B(Task-Scoped Guides)が入力トークン-31.1%・総トークン-29.4%・所要時間-25.9%・実効コスト-8.0%($0.0286→$0.0263)を達成",
     "adopted_run_id": "e91-vm296-20261130-01",
+    "report_path": "data/reports/e91.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e91/evidence",
     "evidence_files": [
       "data/runs/e91/evidence/actionable-fix-hints-bundle.json",
@@ -10508,6 +10692,8 @@
     "key_finding_ja": "テストディレクトリ全体＋pytest設定SHA-256ロックでconftest迂回を100%阻止しつつ実効コスト-13.9%・誤検知0",
     "verified_summary_ja": "N=3実機検証完了: 単体攻撃テストでMode Bがconftest/pytest.ini迂回を100%阻止。実機通常改修では両モード28/28(100%)・誤検知0回・定価同額($0.0863)・実効コスト$0.0676→$0.0582(-13.9%)とゼロコスト防御保険として稼働",
     "adopted_run_id": "e92-vm297-20261130-01",
+    "report_path": "data/reports/e92.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e92/evidence",
     "evidence_files": [
       "data/runs/e92/evidence/actions.json",
@@ -10658,6 +10844,8 @@
     "key_finding_ja": "ブラウンフィールドで新規テスト追加を許容しつつASTアサーション弱体化をブロック(+1.3%の極小保険費で安全稼働)",
     "verified_summary_ja": "N=3実機検証完了: 両モード28/28(100%)・既存アサーション100%保全・Mutant Kill Rate 8/8(100%)。Mode B外部ASTフックは新規テスト追加を誤ブロック0回・実効コスト差+$0.0008(+1.3%, $0.0611 vs $0.0619)で安全柵として稼働",
     "adopted_run_id": "e93-vm298-20261130-01",
+    "report_path": "data/reports/e93.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e93/evidence",
     "evidence_files": [
       "data/runs/e93/evidence/actions.json",
@@ -10808,6 +10996,8 @@
     "key_finding_ja": "Diff連動シャローコピー変異プローブが汚染を100%捕捉しつつクリーン実装時は0.0ms発火ゼロ・実効コスト-8.4%",
     "verified_summary_ja": "N=3実機検証完了: 単体テストでシャローコピー汚染を100%捕捉・差し戻し。実機では両モード28/28(100%)・Mode Bプローブ不要発火0回(0.0ms)・実効コスト$0.0250→$0.0229(-8.4%)とクリーン実装時ゼロオーバーヘッドを実証",
     "adopted_run_id": "e94-vm299-20261130-01",
+    "report_path": "data/reports/e94.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e94/evidence",
     "evidence_files": [
       "data/runs/e94/evidence/actions.json",
@@ -10958,6 +11148,8 @@
     "key_finding_ja": "短〜中規模ループでの無条件定期コンパクションがキャッシュ率57.5%->41.9%低下を招き90%割引実効コスト+9.5%逆転",
     "verified_summary_ja": "N=3実機検証完了: 両モード27/28(96.43%)・Stale-State Drift 6/6回避。Mode Bはピーク入力-23.0%・総トークン-7.4%・定価-5.8%削減する一方、キャッシュ率57.5%→41.9%低下で90%割引実効コストは$0.0497→$0.0544(+9.5%)と逆転(閾値発火の必要性を実証)",
     "adopted_run_id": "e95-vm300-20261130-01",
+    "report_path": "data/reports/e95.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e95/evidence",
     "evidence_files": [
       "data/runs/e95/evidence/actions.json",
@@ -11108,6 +11300,8 @@
     "key_finding_ja": "Gate1(N=1): 単一ドメイン局所進化が7回・実効$0.0270で28/28飽和し、構造委譲進化は同点28/28のまま13回・$0.0472(+74.7%)増",
     "verified_summary_ja": "Gate1(N=1): 単一ドメイン局所進化28/28(7回/$0.0270) vs 混合+構造委譲進化28/28(13回/$0.0472,+74.7%)。3.8-flashでは単一ループ飽和・委譲過多を実測しC093と統合完了",
     "adopted_run_id": "e96-vm301-20261202-01-rehearsal",
+    "report_path": "data/reports/e96.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e96/evidence",
     "evidence_files": [
       "data/runs/e96/evidence/actions.json",
@@ -11186,6 +11380,8 @@
     "key_finding_ja": "N=3全試行28/28同率でREPL外部化+自律制御が強制圧縮比で実効コスト-34.0%($0.0444->$0.0293)・呼出-27.3%・ピーク文字-52.4%削減",
     "verified_summary_ja": "N=3(AB/BA/AB)双方28/28達成。REPL変数外部化+自律管理は48k強制圧縮比で実効コスト-34.0%($0.0444->$0.0293)・呼出11.0->8.0回(-27.3%)・総トークン-43.8%・実行時間-25.5%を達成(C095と統合検証)",
     "adopted_run_id": "e97-vm302-20261202-01",
+    "report_path": "data/reports/e97.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e97/evidence",
     "evidence_files": [
       "data/runs/e97/evidence/actions.json",
@@ -11336,6 +11532,8 @@
     "key_finding_ja": "N=3実測で履歴分離Blind L3 Criticが実装可視L2ゲート比27.67vs27.00/28達成、総トークン-31.5%・実効コスト-7.2%(分散半減)",
     "verified_summary_ja": "N=3(AB/BA/AB): 実装可視L2完了ゲート(27.00/28, 9.67回, $0.0483)に対し、履歴分離Spec-Blind L3 Criticは27.67/28(2/3満点), 9.00回, 総トークン-31.5%, 実効コスト$0.0448(-7.2%, 分散半減)を達成(C092と統合検証)",
     "adopted_run_id": "e98-vm303-20261202-01",
+    "report_path": "data/reports/e98.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e98/evidence",
     "evidence_files": [
       "data/runs/e98/evidence/actions.json",
@@ -11486,6 +11684,8 @@
     "key_finding_ja": "N=3実測でAgency介在プロキシ+RCR役割別共有メモリが28/28維持のまま総トークン-35.0%・呼出-23.8%・実効コスト-22.7%(0.0374vs0.0484)",
     "verified_summary_ja": "N=3実測: 28/28(100%)対28/28(100%)、LLM呼出-23.8%、総トークン-35.0%、実効コスト-22.7% ($0.0484→$0.0374)",
     "adopted_run_id": "e99-vm304-20261202-01",
+    "report_path": "data/reports/e99.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e99/evidence",
     "evidence_files": [
       "data/runs/e99/evidence/actions.json",
@@ -11636,6 +11836,8 @@
     "key_finding_ja": "Gate1(N=1): 双方28/28飽和・ロールバック0回のため明示的チェックポイント保存2回が+23.4%($0.0246vs$0.0199)増となり不要化",
     "verified_summary_ja": "Gate1(N=1): 双方28/28(100%)・ロールバック0回のためチェックポイント保存2回が実効コスト+23.4%($0.0199->$0.0246)・総トークン+39.3%増となりN=3昇格見送り(SUPERSEDED_BY_MODEL)",
     "adopted_run_id": "e100-vm305-20261202-01-rehearsal",
+    "report_path": "data/reports/e100.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e100/evidence",
     "evidence_files": [
       "data/runs/e100/evidence/actions.json",
@@ -11714,6 +11916,8 @@
     "key_finding_ja": "Gate1(N=1): DAG照会ツール露出が思考Tok暴騰(18k)・精度劣化(27vs28/28)・実効コスト+475%($0.1152vs$0.0200)を招き逆効果で却下",
     "verified_summary_ja": "Gate1(N=1): DAG照会ツール追加が思考トークン18k膨張・decoy参照試行・精度低下(27/28対28/28)・実効コスト+475%($0.1152対$0.0200)を招きCOUNTERPRODUCTIVE却下",
     "adopted_run_id": "e101-vm306-20261202-01-rehearsal",
+    "report_path": "data/reports/e101.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e101/evidence",
     "evidence_files": [
       "data/runs/e101/evidence/actions.json",
@@ -11792,6 +11996,8 @@
     "key_finding_ja": "Gate1(N=1): 双方28/28・時間-24.1%(95.5s)一方、監視意識付与が思考6,176tokを誘発し実効コスト+115.1%($0.0453vs$0.0211)。OS層への無言分離が条件",
     "verified_summary_ja": "Gate1(N=1): 双方28/28・呼出7対8回(-24.1%時間)の一方、監視意識プロンプトが思考6,176tokを誘発し実効コスト+115.1%($0.0453vs$0.0211)増。OS層分離配置を条件に完了",
     "adopted_run_id": "e102-vm307-20261202-01-rehearsal",
+    "report_path": "data/reports/e102.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e102/evidence",
     "evidence_files": [
       "data/runs/e102/evidence/actions.json",
@@ -11846,7 +12052,7 @@
   },
   {
     "exp_id": "E103",
-    "cluster_id": "FRONTIER_V2",
+    "cluster_id": "BENCHMARK_V3",
     "status": "ADOPTED_BLOCK5",
     "dc_ref": "DC-H03",
     "layer": "orchestration_governance",
@@ -11870,6 +12076,8 @@
     "key_finding_ja": "v3 N=3(ABC/BCA/CAB): Block 5 CoreはBare比32/32維持のまま実効コスト-74.67%($0.0212vs$0.0837)・時間3.60倍速達成。全部載せKitchen-Sinkは干渉税+137.74%($0.0504)・9/32へ崩壊",
     "verified_summary_ja": "v3 N=3(ABC/BCA/CAB): Block 5 CoreはBare比32/32維持のまま実効コスト-74.67%($0.0212vs$0.0837)・総トークン-79.4%・時間3.60倍速達成。全部載せKitchen-Sinkは干渉税+137.74%($0.0504)・9/32へ崩壊",
     "adopted_run_id": "e103-vm308-20261202-01",
+    "report_path": "data/reports/e103.md",
+    "video_url": "",
     "evidence_dir": "data/runs/e103/evidence",
     "evidence_files": [
       "data/runs/e103/evidence/actions.json",
