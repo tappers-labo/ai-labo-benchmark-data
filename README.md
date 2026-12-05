@@ -22,6 +22,11 @@
 - **Primary Cost Metric (`effective_cached_usd`):** Applies Google's 90% implicit prefix-cache discount (`0.1x` cached prompt rate, `1.0x` uncached input).
 - **Sanitization:** Host usernames, local filesystem paths, `file://` URIs, private IPs, and token-shaped strings are automatically scrubbed before export.
 
+## Feedback, Questions & Experiment Ideas
+
+- 💬 **Questions, Discussions & Benchmark Requests:** [https://github.com/tappers-labo/ai-labo-benchmark-data/discussions](https://github.com/tappers-labo/ai-labo-benchmark-data/discussions) *(English & 日本語 welcome!)*
+- 🐛 **Data / Report / Viewer Issues:** [https://github.com/tappers-labo/ai-labo-benchmark-data/issues](https://github.com/tappers-labo/ai-labo-benchmark-data/issues)
+
 ## Quick Local Inspection
 
 ```bash

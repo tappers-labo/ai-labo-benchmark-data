@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
-  "generated_at_utc": "2026-12-05T23:22:13Z",
-  "generated_at_jst": "2026-12-06 08:22:13 JST",
+  "generated_at_utc": "2026-12-05T23:52:03Z",
+  "generated_at_jst": "2026-12-06 08:52:03 JST",
   "experiments_total": 104,
   "reports_exported": 104,
   "bill_of_design_md_path": "data/bill_of_design_ja.md",
@@ -29,7 +29,7 @@
     "data/bill_of_design_ja.md": "25f9247966019bf81891f1b1042ea5c3d141276ccc6303e384033e2c8d7d3b77"
   },
   "verification_receipt": {
-    "files_scanned": 2090,
+    "files_scanned": 2093,
     "json_parse_errors": [],
     "hit_counts": {
       "private_ip_hits": 0,

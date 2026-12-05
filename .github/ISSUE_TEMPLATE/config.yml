@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "💬 Questions, Feedback & Experiment Ideas (GitHub Discussions)"
+    url: "https://github.com/tappers-labo/ai-labo-benchmark-data/discussions"
+    about: "Ask questions, discuss findings, or propose new harness benchmarks (EN / 日本語どちらでも歓迎)"
