@@ -1,11 +1,22 @@
 {
   "schema_version": "1.1.0",
-  "generated_at_utc": "2026-12-02T23:54:58Z",
-  "generated_at_jst": "2026-12-03 08:54:58 JST",
+  "generated_at_utc": "2026-12-05T23:22:13Z",
+  "generated_at_jst": "2026-12-06 08:22:13 JST",
   "experiments_total": 104,
   "reports_exported": 104,
   "bill_of_design_md_path": "data/bill_of_design_ja.md",
   "sponsors_enabled": false,
+  "youtube_links_enabled": true,
+  "youtube_channels": {
+    "en": {
+      "name": "Tappers AI Labo",
+      "url": "https://www.youtube.com/@tappers-labo-en"
+    },
+    "ja": {
+      "name": "Tappers AI Labo 日本語",
+      "url": "https://www.youtube.com/@tappers-labo-jp"
+    }
+  },
   "runs_exported": 103,
   "include_actions_trace": true,
   "json_files_exported": 1978,
@@ -13,8 +24,8 @@
   "sha256": {
     "data/bill_of_design.json": "3f7ca3061684a1a45c1cd2c89d0edac9af37f610ec6d1b9710a2bec4245f86ee",
     "data/experiments_master.csv": "66aab2b9f19d4899e76943f20e3b45ac81e39873f54266df88c92fd1db58ccf2",
-    "data/experiments_master.json": "48f4357b5a64ac757e68d2e9e2e8051836eff0a97165962562d11373db76a065",
-    "data/experiments_master.jsonl": "b46ef78ebfe8bfab3fb8d47a97c8d3ccdf97813ff44d40e3719f4697e6d1c0c9",
+    "data/experiments_master.json": "c4beaa9e75b672097de6bb5d252156a3100f6ea24a2bd626f1f3e062bc86247a",
+    "data/experiments_master.jsonl": "35a0feb2667b14226fa353eb395383c358bc9b5d3dcb7aa7562efd011ac00c68",
     "data/bill_of_design_ja.md": "25f9247966019bf81891f1b1042ea5c3d141276ccc6303e384033e2c8d7d3b77"
   },
   "verification_receipt": {

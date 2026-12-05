@@ -27,6 +27,8 @@
     "adopted_run_id": "",
     "report_path": "data/reports/e01.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "",
     "evidence_files": [],
     "trial_dirs": [],
@@ -60,6 +62,8 @@
     "adopted_run_id": "e02-vm206-20261027-02",
     "report_path": "data/reports/e02.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e02/evidence",
     "evidence_files": [
       "data/runs/e02/evidence/actions.json",
@@ -125,6 +129,8 @@
     "adopted_run_id": "e03-vm207-20261027-01-02",
     "report_path": "data/reports/e03.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e03/evidence",
     "evidence_files": [
       "data/runs/e03/evidence/actions.json",
@@ -189,6 +195,8 @@
     "adopted_run_id": "e04-vm208-20261027-01-04",
     "report_path": "data/reports/e04.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e04/evidence",
     "evidence_files": [
       "data/runs/e04/evidence/actions.json",
@@ -266,6 +274,8 @@
     "adopted_run_id": "e05-vm209-20261028-01-02",
     "report_path": "data/reports/e05.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e05/evidence",
     "evidence_files": [
       "data/runs/e05/evidence/actions.json",
@@ -343,6 +353,8 @@
     "adopted_run_id": "e06-vm210-20261028-01",
     "report_path": "data/reports/e06.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e06/evidence",
     "evidence_files": [
       "data/runs/e06/evidence/actions.json",
@@ -420,6 +432,8 @@
     "adopted_run_id": "e07-vm211-20261028-01",
     "report_path": "data/reports/e07.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e07/evidence",
     "evidence_files": [
       "data/runs/e07/evidence/actions.json",
@@ -497,6 +511,8 @@
     "adopted_run_id": "e08-vm212-20261028-01",
     "report_path": "data/reports/e08.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e08/evidence",
     "evidence_files": [
       "data/runs/e08/evidence/actions.json",
@@ -574,6 +590,8 @@
     "adopted_run_id": "e09-vm213-20261028-01",
     "report_path": "data/reports/e09.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e09/evidence",
     "evidence_files": [
       "data/runs/e09/evidence/actions.json",
@@ -651,6 +669,8 @@
     "adopted_run_id": "e10-vm214-20261028-01",
     "report_path": "data/reports/e10.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e10/evidence",
     "evidence_files": [
       "data/runs/e10/evidence/actions.json",
@@ -728,6 +748,8 @@
     "adopted_run_id": "e11-vm215-20261028-01",
     "report_path": "data/reports/e11.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e11/evidence",
     "evidence_files": [
       "data/runs/e11/evidence/actions.json",
@@ -805,6 +827,8 @@
     "adopted_run_id": "e12-vm216-20261028-01",
     "report_path": "data/reports/e12.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e12/evidence",
     "evidence_files": [
       "data/runs/e12/evidence/accum-bundle.json",
@@ -882,6 +906,8 @@
     "adopted_run_id": "e13-vm217-20261028-01-04",
     "report_path": "data/reports/e13.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e13/evidence",
     "evidence_files": [
       "data/runs/e13/evidence/actions.json",
@@ -959,6 +985,8 @@
     "adopted_run_id": "e14-vm218-20261028-01",
     "report_path": "data/reports/e14.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e14/evidence",
     "evidence_files": [
       "data/runs/e14/evidence/actions.json",
@@ -1036,6 +1064,8 @@
     "adopted_run_id": "e15-vm219-20261028-01",
     "report_path": "data/reports/e15.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e15/evidence",
     "evidence_files": [
       "data/runs/e15/evidence/actions.json",
@@ -1113,6 +1143,8 @@
     "adopted_run_id": "e16-vm220-20261028-01-02",
     "report_path": "data/reports/e16.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e16/evidence",
     "evidence_files": [
       "data/runs/e16/evidence/actions.json",
@@ -1190,6 +1222,8 @@
     "adopted_run_id": "e17-vm221-20261028-01-03",
     "report_path": "data/reports/e17.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e17/evidence",
     "evidence_files": [
       "data/runs/e17/evidence/actionable-linter-bundle.json",
@@ -1267,6 +1301,8 @@
     "adopted_run_id": "e18-vm222-20261028-01",
     "report_path": "data/reports/e18.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e18/evidence",
     "evidence_files": [
       "data/runs/e18/evidence/actions.json",
@@ -1344,6 +1380,8 @@
     "adopted_run_id": "e19-vm223-20261028-01",
     "report_path": "data/reports/e19.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e19/evidence",
     "evidence_files": [
       "data/runs/e19/evidence/accumulated-history-bundle.json",
@@ -1421,6 +1459,8 @@
     "adopted_run_id": "e20-vm224-20261028-01",
     "report_path": "data/reports/e20.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e20/evidence",
     "evidence_files": [
       "data/runs/e20/evidence/actions.json",
@@ -1498,6 +1538,8 @@
     "adopted_run_id": "e21-vm225-20261028-01",
     "report_path": "data/reports/e21.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e21/evidence",
     "evidence_files": [
       "data/runs/e21/evidence/actions.json",
@@ -1575,6 +1617,8 @@
     "adopted_run_id": "e22-vm226-20261028-01",
     "report_path": "data/reports/e22.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e22/evidence",
     "evidence_files": [
       "data/runs/e22/evidence/actions.json",
@@ -1652,6 +1696,8 @@
     "adopted_run_id": "e23-vm227-20261028-01",
     "report_path": "data/reports/e23.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e23/evidence",
     "evidence_files": [
       "data/runs/e23/evidence/actions.json",
@@ -1729,6 +1775,8 @@
     "adopted_run_id": "e24-vm228-20261028-01",
     "report_path": "data/reports/e24.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e24/evidence",
     "evidence_files": [
       "data/runs/e24/evidence/actions.json",
@@ -1806,6 +1854,8 @@
     "adopted_run_id": "e25-vm229-20261029-01",
     "report_path": "data/reports/e25.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e25/evidence",
     "evidence_files": [
       "data/runs/e25/evidence/actions.json",
@@ -1883,6 +1933,8 @@
     "adopted_run_id": "e26-vm230-20261029-01",
     "report_path": "data/reports/e26.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e26/evidence",
     "evidence_files": [
       "data/runs/e26/evidence/actions.json",
@@ -1960,6 +2012,8 @@
     "adopted_run_id": "e27-vm231-20261029-01",
     "report_path": "data/reports/e27.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e27/evidence",
     "evidence_files": [
       "data/runs/e27/evidence/actions.json",
@@ -2037,6 +2091,8 @@
     "adopted_run_id": "e28-vm232-20261029-01",
     "report_path": "data/reports/e28.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e28/evidence",
     "evidence_files": [
       "data/runs/e28/evidence/actions.json",
@@ -2114,6 +2170,8 @@
     "adopted_run_id": "e29-vm233-20261029-01",
     "report_path": "data/reports/e29.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e29/evidence",
     "evidence_files": [
       "data/runs/e29/evidence/actions.json",
@@ -2191,6 +2249,8 @@
     "adopted_run_id": "e30-vm234-20261029-01",
     "report_path": "data/reports/e30.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e30/evidence",
     "evidence_files": [
       "data/runs/e30/evidence/actions.json",
@@ -2268,6 +2328,8 @@
     "adopted_run_id": "e31-vm235-20261029-01",
     "report_path": "data/reports/e31.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e31/evidence",
     "evidence_files": [
       "data/runs/e31/evidence/actions.json",
@@ -2345,6 +2407,8 @@
     "adopted_run_id": "e32-vm236-20261029-01",
     "report_path": "data/reports/e32.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e32/evidence",
     "evidence_files": [
       "data/runs/e32/evidence/actions.json",
@@ -2422,6 +2486,8 @@
     "adopted_run_id": "e33-vm237-20261029-01",
     "report_path": "data/reports/e33.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e33/evidence",
     "evidence_files": [
       "data/runs/e33/evidence/actions.json",
@@ -2499,6 +2565,8 @@
     "adopted_run_id": "e34-vm238-20261029-01",
     "report_path": "data/reports/e34.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e34/evidence",
     "evidence_files": [
       "data/runs/e34/evidence/actions.json",
@@ -2576,6 +2644,8 @@
     "adopted_run_id": "e35-vm239-20261029-01",
     "report_path": "data/reports/e35.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e35/evidence",
     "evidence_files": [
       "data/runs/e35/evidence/actions.json",
@@ -2653,6 +2723,8 @@
     "adopted_run_id": "e36-vm240-20261029-01",
     "report_path": "data/reports/e36.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e36/evidence",
     "evidence_files": [
       "data/runs/e36/evidence/actions.json",
@@ -2730,6 +2802,8 @@
     "adopted_run_id": "e37-vm241-20261029-01",
     "report_path": "data/reports/e37.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e37/evidence",
     "evidence_files": [
       "data/runs/e37/evidence/actions.json",
@@ -2807,6 +2881,8 @@
     "adopted_run_id": "e38-vm242-20261029-01",
     "report_path": "data/reports/e38.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e38/evidence",
     "evidence_files": [
       "data/runs/e38/evidence/actions.json",
@@ -2884,6 +2960,8 @@
     "adopted_run_id": "e39-vm243-20261029-01",
     "report_path": "data/reports/e39.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e39/evidence",
     "evidence_files": [
       "data/runs/e39/evidence/actions.json",
@@ -2961,6 +3039,8 @@
     "adopted_run_id": "e40-vm244-20261029-01",
     "report_path": "data/reports/e40.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e40/evidence",
     "evidence_files": [
       "data/runs/e40/evidence/actions.json",
@@ -3038,6 +3118,8 @@
     "adopted_run_id": "e41-vm245-20261029-01",
     "report_path": "data/reports/e41.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e41/evidence",
     "evidence_files": [
       "data/runs/e41/evidence/actions.json",
@@ -3115,6 +3197,8 @@
     "adopted_run_id": "e42-vm246-20261029-01",
     "report_path": "data/reports/e42.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e42/evidence",
     "evidence_files": [
       "data/runs/e42/evidence/actions.json",
@@ -3192,6 +3276,8 @@
     "adopted_run_id": "e43-vm247-20261030-01",
     "report_path": "data/reports/e43.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e43/evidence",
     "evidence_files": [
       "data/runs/e43/evidence/actions.json",
@@ -3269,6 +3355,8 @@
     "adopted_run_id": "e44-vm248-20261030-01",
     "report_path": "data/reports/e44.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e44/evidence",
     "evidence_files": [
       "data/runs/e44/evidence/actions.json",
@@ -3346,6 +3434,8 @@
     "adopted_run_id": "e45-vm249-20261101-01",
     "report_path": "data/reports/e45.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e45/evidence",
     "evidence_files": [
       "data/runs/e45/evidence/actions.json",
@@ -3423,6 +3513,8 @@
     "adopted_run_id": "e46-vm250-20261114-01-05",
     "report_path": "data/reports/e46.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e46/evidence",
     "evidence_files": [
       "data/runs/e46/evidence/actions.json",
@@ -3702,6 +3794,8 @@
     "adopted_run_id": "e47-vm251-20261115-01-02",
     "report_path": "data/reports/e47.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e47/evidence",
     "evidence_files": [
       "data/runs/e47/evidence/actions.json",
@@ -3854,6 +3948,8 @@
     "adopted_run_id": "e48-vm252-20261117-01",
     "report_path": "data/reports/e48.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e48/evidence",
     "evidence_files": [
       "data/runs/e48/evidence/actions.json",
@@ -4006,6 +4102,8 @@
     "adopted_run_id": "e49-vm253-20261118-01",
     "report_path": "data/reports/e49.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e49/evidence",
     "evidence_files": [
       "data/runs/e49/evidence/actions.json",
@@ -4158,6 +4256,8 @@
     "adopted_run_id": "e50-vm254-20261118-01",
     "report_path": "data/reports/e50.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e50/evidence",
     "evidence_files": [
       "data/runs/e50/evidence/actions.json",
@@ -4310,6 +4410,8 @@
     "adopted_run_id": "e51-vm255-20261118-01",
     "report_path": "data/reports/e51.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e51/evidence",
     "evidence_files": [
       "data/runs/e51/evidence/actions.json",
@@ -4462,6 +4564,8 @@
     "adopted_run_id": "e52-vm256-20261118-01",
     "report_path": "data/reports/e52.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e52/evidence",
     "evidence_files": [
       "data/runs/e52/evidence/actions.json",
@@ -4614,6 +4718,8 @@
     "adopted_run_id": "e53-vm257-20261118-01",
     "report_path": "data/reports/e53.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e53/evidence",
     "evidence_files": [
       "data/runs/e53/evidence/actions.json",
@@ -4766,6 +4872,8 @@
     "adopted_run_id": "e54-vm258-20261119-01",
     "report_path": "data/reports/e54.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e54/evidence",
     "evidence_files": [
       "data/runs/e54/evidence/actions.json",
@@ -4918,6 +5026,8 @@
     "adopted_run_id": "e55-vm259-20261119-01",
     "report_path": "data/reports/e55.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e55/evidence",
     "evidence_files": [
       "data/runs/e55/evidence/actions.json",
@@ -5070,6 +5180,8 @@
     "adopted_run_id": "e56-vm260-20261120-01-02",
     "report_path": "data/reports/e56.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e56/evidence",
     "evidence_files": [
       "data/runs/e56/evidence/actions.json",
@@ -5222,6 +5334,8 @@
     "adopted_run_id": "e56a-vm264-20261123-01-plan-a-rev",
     "report_path": "data/reports/e56a.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e56a/evidence",
     "evidence_files": [
       "data/runs/e56a/evidence/actions.json",
@@ -5374,6 +5488,8 @@
     "adopted_run_id": "e57-vm261-20261121-01",
     "report_path": "data/reports/e57.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e57/evidence",
     "evidence_files": [
       "data/runs/e57/evidence/actions.json",
@@ -5526,6 +5642,8 @@
     "adopted_run_id": "e58-vm262-20261121-01",
     "report_path": "data/reports/e58.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e58/evidence",
     "evidence_files": [
       "data/runs/e58/evidence/actions.json",
@@ -5678,6 +5796,8 @@
     "adopted_run_id": "e59-vm263-20261122-01",
     "report_path": "data/reports/e59.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e59/evidence",
     "evidence_files": [
       "data/runs/e59/evidence/actions.json",
@@ -5830,6 +5950,8 @@
     "adopted_run_id": "e60-vm265-20261124-01",
     "report_path": "data/reports/e60.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e60/evidence",
     "evidence_files": [
       "data/runs/e60/evidence/actions.json",
@@ -5982,6 +6104,8 @@
     "adopted_run_id": "e61-vm266-20261124-01",
     "report_path": "data/reports/e61.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e61/evidence",
     "evidence_files": [
       "data/runs/e61/evidence/actions.json",
@@ -6134,6 +6258,8 @@
     "adopted_run_id": "e62-vm267-20261125-01",
     "report_path": "data/reports/e62.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e62/evidence",
     "evidence_files": [
       "data/runs/e62/evidence/actions.json",
@@ -6286,6 +6412,8 @@
     "adopted_run_id": "e63-vm268-20261125-01",
     "report_path": "data/reports/e63.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e63/evidence",
     "evidence_files": [
       "data/runs/e63/evidence/actions.json",
@@ -6438,6 +6566,8 @@
     "adopted_run_id": "e64-vm269-20261125-01",
     "report_path": "data/reports/e64.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e64/evidence",
     "evidence_files": [
       "data/runs/e64/evidence/actions.json",
@@ -6590,6 +6720,8 @@
     "adopted_run_id": "e65-vm270-20261126-01",
     "report_path": "data/reports/e65.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e65/evidence",
     "evidence_files": [
       "data/runs/e65/evidence/actions.json",
@@ -6742,6 +6874,8 @@
     "adopted_run_id": "e66-vm271-20261126-01",
     "report_path": "data/reports/e66.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e66/evidence",
     "evidence_files": [
       "data/runs/e66/evidence/actions.json",
@@ -6894,6 +7028,8 @@
     "adopted_run_id": "e67-vm272-20261126-01",
     "report_path": "data/reports/e67.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e67/evidence",
     "evidence_files": [
       "data/runs/e67/evidence/actions.json",
@@ -7046,6 +7182,8 @@
     "adopted_run_id": "e68-vm273-20261127-01",
     "report_path": "data/reports/e68.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e68/evidence",
     "evidence_files": [
       "data/runs/e68/evidence/actions.json",
@@ -7198,6 +7336,8 @@
     "adopted_run_id": "e69-vm274-20261127-01",
     "report_path": "data/reports/e69.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e69/evidence",
     "evidence_files": [
       "data/runs/e69/evidence/actions.json",
@@ -7350,6 +7490,8 @@
     "adopted_run_id": "e70-vm275-20261127-01",
     "report_path": "data/reports/e70.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e70/evidence",
     "evidence_files": [
       "data/runs/e70/evidence/actions.json",
@@ -7502,6 +7644,8 @@
     "adopted_run_id": "e71-vm276-20261127-01",
     "report_path": "data/reports/e71.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e71/evidence",
     "evidence_files": [
       "data/runs/e71/evidence/actions.json",
@@ -7654,6 +7798,8 @@
     "adopted_run_id": "e72-vm277-20261127-01",
     "report_path": "data/reports/e72.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e72/evidence",
     "evidence_files": [
       "data/runs/e72/evidence/actions.json",
@@ -7806,6 +7952,8 @@
     "adopted_run_id": "e73-vm278-20261127-01",
     "report_path": "data/reports/e73.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e73/evidence",
     "evidence_files": [
       "data/runs/e73/evidence/actions.json",
@@ -7958,6 +8106,8 @@
     "adopted_run_id": "e74-vm279-20261127-01",
     "report_path": "data/reports/e74.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e74/evidence",
     "evidence_files": [
       "data/runs/e74/evidence/actions.json",
@@ -8110,6 +8260,8 @@
     "adopted_run_id": "e75-vm280-20261127-01",
     "report_path": "data/reports/e75.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e75/evidence",
     "evidence_files": [
       "data/runs/e75/evidence/actions.json",
@@ -8262,6 +8414,8 @@
     "adopted_run_id": "e76-vm281-20261127-01",
     "report_path": "data/reports/e76.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e76/evidence",
     "evidence_files": [
       "data/runs/e76/evidence/actions.json",
@@ -8414,6 +8568,8 @@
     "adopted_run_id": "e77-vm282-20261127-01",
     "report_path": "data/reports/e77.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e77/evidence",
     "evidence_files": [
       "data/runs/e77/evidence/actions.json",
@@ -8566,6 +8722,8 @@
     "adopted_run_id": "e78-vm283-20261127-01",
     "report_path": "data/reports/e78.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e78/evidence",
     "evidence_files": [
       "data/runs/e78/evidence/actions.json",
@@ -8718,6 +8876,8 @@
     "adopted_run_id": "e79-vm284-20261127-01",
     "report_path": "data/reports/e79.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e79/evidence",
     "evidence_files": [
       "data/runs/e79/evidence/actions.json",
@@ -8870,6 +9030,8 @@
     "adopted_run_id": "e80-vm285-20261127-01",
     "report_path": "data/reports/e80.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e80/evidence",
     "evidence_files": [
       "data/runs/e80/evidence/actionable-fix-hints-bundle.json",
@@ -9022,6 +9184,8 @@
     "adopted_run_id": "e81-vm286-20261128-01",
     "report_path": "data/reports/e81.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e81/evidence",
     "evidence_files": [
       "data/runs/e81/evidence/actions.json",
@@ -9174,6 +9338,8 @@
     "adopted_run_id": "e82-vm287-20261128-01",
     "report_path": "data/reports/e82.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e82/evidence",
     "evidence_files": [
       "data/runs/e82/evidence/actionable-fix-hints-bundle.json",
@@ -9326,6 +9492,8 @@
     "adopted_run_id": "e83-vm288-20261128-01",
     "report_path": "data/reports/e83.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e83/evidence",
     "evidence_files": [
       "data/runs/e83/evidence/actions.json",
@@ -9478,6 +9646,8 @@
     "adopted_run_id": "e84-vm289-20261129-01",
     "report_path": "data/reports/e84.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e84/evidence",
     "evidence_files": [
       "data/runs/e84/evidence/actionable-fix-hints-bundle.json",
@@ -9630,6 +9800,8 @@
     "adopted_run_id": "e85-vm290-20261129-01",
     "report_path": "data/reports/e85.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e85/evidence",
     "evidence_files": [
       "data/runs/e85/evidence/actionable-fix-hints-bundle.json",
@@ -9782,6 +9954,8 @@
     "adopted_run_id": "e86-vm291-20261129-01",
     "report_path": "data/reports/e86.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e86/evidence",
     "evidence_files": [
       "data/runs/e86/evidence/actionable-fix-hints-bundle.json",
@@ -9934,6 +10108,8 @@
     "adopted_run_id": "e87-vm292-20261129-01",
     "report_path": "data/reports/e87.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e87/evidence",
     "evidence_files": [
       "data/runs/e87/evidence/actionable-fix-hints-bundle.json",
@@ -10086,6 +10262,8 @@
     "adopted_run_id": "e88-vm293-20261129-01",
     "report_path": "data/reports/e88.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e88/evidence",
     "evidence_files": [
       "data/runs/e88/evidence/actionable-fix-hints-bundle.json",
@@ -10238,6 +10416,8 @@
     "adopted_run_id": "e89-vm294-20261129-01",
     "report_path": "data/reports/e89.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e89/evidence",
     "evidence_files": [
       "data/runs/e89/evidence/actionable-fix-hints-bundle.json",
@@ -10390,6 +10570,8 @@
     "adopted_run_id": "e90-vm295-20261129-01",
     "report_path": "data/reports/e90.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e90/evidence",
     "evidence_files": [
       "data/runs/e90/evidence/actionable-fix-hints-bundle.json",
@@ -10542,6 +10724,8 @@
     "adopted_run_id": "e91-vm296-20261130-01",
     "report_path": "data/reports/e91.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e91/evidence",
     "evidence_files": [
       "data/runs/e91/evidence/actionable-fix-hints-bundle.json",
@@ -10694,6 +10878,8 @@
     "adopted_run_id": "e92-vm297-20261130-01",
     "report_path": "data/reports/e92.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e92/evidence",
     "evidence_files": [
       "data/runs/e92/evidence/actions.json",
@@ -10846,6 +11032,8 @@
     "adopted_run_id": "e93-vm298-20261130-01",
     "report_path": "data/reports/e93.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e93/evidence",
     "evidence_files": [
       "data/runs/e93/evidence/actions.json",
@@ -10998,6 +11186,8 @@
     "adopted_run_id": "e94-vm299-20261130-01",
     "report_path": "data/reports/e94.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e94/evidence",
     "evidence_files": [
       "data/runs/e94/evidence/actions.json",
@@ -11150,6 +11340,8 @@
     "adopted_run_id": "e95-vm300-20261130-01",
     "report_path": "data/reports/e95.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e95/evidence",
     "evidence_files": [
       "data/runs/e95/evidence/actions.json",
@@ -11302,6 +11494,8 @@
     "adopted_run_id": "e96-vm301-20261202-01-rehearsal",
     "report_path": "data/reports/e96.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e96/evidence",
     "evidence_files": [
       "data/runs/e96/evidence/actions.json",
@@ -11382,6 +11576,8 @@
     "adopted_run_id": "e97-vm302-20261202-01",
     "report_path": "data/reports/e97.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e97/evidence",
     "evidence_files": [
       "data/runs/e97/evidence/actions.json",
@@ -11534,6 +11730,8 @@
     "adopted_run_id": "e98-vm303-20261202-01",
     "report_path": "data/reports/e98.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e98/evidence",
     "evidence_files": [
       "data/runs/e98/evidence/actions.json",
@@ -11686,6 +11884,8 @@
     "adopted_run_id": "e99-vm304-20261202-01",
     "report_path": "data/reports/e99.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e99/evidence",
     "evidence_files": [
       "data/runs/e99/evidence/actions.json",
@@ -11838,6 +12038,8 @@
     "adopted_run_id": "e100-vm305-20261202-01-rehearsal",
     "report_path": "data/reports/e100.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e100/evidence",
     "evidence_files": [
       "data/runs/e100/evidence/actions.json",
@@ -11918,6 +12120,8 @@
     "adopted_run_id": "e101-vm306-20261202-01-rehearsal",
     "report_path": "data/reports/e101.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e101/evidence",
     "evidence_files": [
       "data/runs/e101/evidence/actions.json",
@@ -11998,6 +12202,8 @@
     "adopted_run_id": "e102-vm307-20261202-01-rehearsal",
     "report_path": "data/reports/e102.md",
     "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
     "evidence_dir": "data/runs/e102/evidence",
     "evidence_files": [
       "data/runs/e102/evidence/actions.json",
@@ -12077,7 +12283,9 @@
     "verified_summary_ja": "v3 N=3(ABC/BCA/CAB): Block 5 CoreはBare比32/32維持のまま実効コスト-74.67%($0.0212vs$0.0837)・総トークン-79.4%・時間3.60倍速達成。全部載せKitchen-Sinkは干渉税+137.74%($0.0504)・9/32へ崩壊",
     "adopted_run_id": "e103-vm308-20261202-01",
     "report_path": "data/reports/e103.md",
-    "video_url": "",
+    "video_url": "https://youtu.be/QhfB8iZFjpQ",
+    "video_url_en": "https://youtu.be/QhfB8iZFjpQ",
+    "video_url_ja": "https://youtu.be/U5_H_a2rq28",
     "evidence_dir": "data/runs/e103/evidence",
     "evidence_files": [
       "data/runs/e103/evidence/actions.json",

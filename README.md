@@ -3,6 +3,7 @@
 * **Interactive Trial Explorer (GitHub Pages):** https://tappers-labo.github.io/ai-labo-benchmark-data
 * **Block 5 Bill of Design (JA Viewer):** https://tappers-labo.github.io/ai-labo-benchmark-data/#doc=bill-of-design
 * **Dataset Repository:** https://github.com/tappers-labo/ai-labo-benchmark-data
+* **YouTube Walkthroughs (Lv.1):** [English (Tappers AI Labo)](https://www.youtube.com/@tappers-labo-en) | [日本語 (Tappers AI Labo 日本語)](https://www.youtube.com/@tappers-labo-jp)
 * **Experiments Covered:** `104` (`E01–E103 + E56A`) | **Full Reports (JA):** `104` | **Sanitized Raw Runs:** `103` | **Raw JSON Files:** `1978`
 
 ## Directory Structure
