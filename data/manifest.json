@@ -1,10 +1,11 @@
 {
   "schema_version": "1.1.0",
-  "generated_at_utc": "2026-12-05T23:52:03Z",
-  "generated_at_jst": "2026-12-06 08:52:03 JST",
+  "generated_at_utc": "2026-12-06T06:16:00Z",
+  "generated_at_jst": "2026-12-06 15:16:00 JST",
   "experiments_total": 104,
   "reports_exported": 104,
   "bill_of_design_md_path": "data/bill_of_design_ja.md",
+  "sandbox_architecture_md_path": "data/sandbox_architecture_ja.md",
   "sponsors_enabled": false,
   "youtube_links_enabled": true,
   "youtube_channels": {
@@ -17,6 +18,20 @@
       "url": "https://www.youtube.com/@tappers-labo-jp"
     }
   },
+  "flagship_videos": {
+    "overview-104-block5": {
+      "en": "https://youtu.be/vjn0R2qKg3E",
+      "ja": "https://youtu.be/_fn81Cd1jMQ"
+    },
+    "e103-kitchen-sink-v3": {
+      "en": "https://youtu.be/QhfB8iZFjpQ",
+      "ja": "https://youtu.be/U5_H_a2rq28"
+    },
+    "minipc-architecture": {
+      "en": "https://youtu.be/nS1ytKlTkHY",
+      "ja": "https://youtu.be/wjLUAwGsku0"
+    }
+  },
   "runs_exported": 103,
   "include_actions_trace": true,
   "json_files_exported": 1978,
@@ -26,10 +41,11 @@
     "data/experiments_master.csv": "66aab2b9f19d4899e76943f20e3b45ac81e39873f54266df88c92fd1db58ccf2",
     "data/experiments_master.json": "c4beaa9e75b672097de6bb5d252156a3100f6ea24a2bd626f1f3e062bc86247a",
     "data/experiments_master.jsonl": "35a0feb2667b14226fa353eb395383c358bc9b5d3dcb7aa7562efd011ac00c68",
-    "data/bill_of_design_ja.md": "25f9247966019bf81891f1b1042ea5c3d141276ccc6303e384033e2c8d7d3b77"
+    "data/bill_of_design_ja.md": "25f9247966019bf81891f1b1042ea5c3d141276ccc6303e384033e2c8d7d3b77",
+    "data/sandbox_architecture_ja.md": "5cb1c44f41247d3a47035c151b255383e0046862b035fe3c884eaef4bb63989a"
   },
   "verification_receipt": {
-    "files_scanned": 2093,
+    "files_scanned": 2094,
     "json_parse_errors": [],
     "hit_counts": {
       "private_ip_hits": 0,
