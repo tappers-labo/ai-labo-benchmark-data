@@ -65,6 +65,47 @@ SpaceX が「法規制・安全限界」を **Requirement（絶対制約）** �
 | `DC-O02` | ⑤ Orchestration & Governance（協調・統治） | 🟡 条件付き投入 | **高難度・高信頼専用の選択的マルチエージェント（Blind Verifier / 探索群 / 出荷監査）**: 通常保守では過剰コストだが、仕様汚染防止のBlind Verifier・非凸最適化のShepherd探索・最終出荷の異種モデルReviewは明確な品質/最適性優位を持つ。 | 適用: 非凸大域最適化（E13/E56）、新規テストの仕様汚染が致命的な境界（E06/E48）、最終出荷前の高信頼レビュー（E69/E75）、動的チーム再編成（E90/E55/E79）。 / 引き算: 通常のバグ修正や成文仕様が明らかな単発タスクには常時ONにしない（単一ループDC-O01を使う）。 | `E06`, `E48`, `E56`, `E69`, `E90` / 関連・除外: `E04`, `E07`, `E10`, `E13`, `E18`, `E55`, `E67`, `E74`, `E75`, `E79` | 上位モデルの推論単価が現行Flash水準へ低下した時点。 |
 | `DC-O03` | ⑤ Orchestration & Governance（協調・統治） | 🟡 条件付き投入 | **Tier 3-4 限定 Change Receipt ＆ 契約・回帰ガード付き継続進化**: 不可逆操作や仕様競合時に未検証領域・承認要求をChange Receiptで可視化し、長期運用でのハーネス進化時はモジュールゲートとアンカー回帰検査で退行を防ぐ。 | 適用: 本番DB/課金/外部API等のTier 3-4境界（E45/E49）、連続マルチチケット（E77/E81）、ハーネス自己進化基盤（E50/E59/E65/E73/E76）。 / 引き算: ローカル完結のTier 1-2修正で毎ターンChange Receipt思考を課すと+38%税（E49）になるため、軽量CIのみに留める。単純自己進化グラフ（E60）も単一セッションでは不要。 | `E45`, `E49`, `E73`, `E76`, `E81` / 関連・除外: `E22`, `E33`, `E50`, `E54`, `E59`, `E60`, `E65`, `E77` | エージェント実行環境の権限境界モデルが変わった時点。 |
 
+### 3.1 機械可読制約メタデータ（Z3 / Lean 4 ソルバ連携）
+
+`solver_schema`（DSL `v1.0`）により、**12 項目のプロジェクト条件**・**32 個のハーネス変数**・**15 件の相互作用／不変条件**を Z3（`scripts/verify_harness_constraints.py`）および Lean 4（`formal/harness_selector/`）へ直接供給できます。
+
+```bash
+python3 scripts/verify_harness_constraints.py selftest
+```
+
+| プロジェクト条件変数 (`TaskEnv`) | 型 | 既定値 | 関連 DC | 意味 |
+| :--- | :---: | :---: | :--- | :--- |
+| `isSingleFileTiny` | `bool` | `false` | `DC-G01` | 2行コマンド案内のみで足りる単一ファイル極小スクリプトか |
+| `isReasoningModel` | `bool` | `true` | `DC-G02`, `DC-S02`, `DC-S03` | THINK.md外在化で二重思考税(+30.9%)が生じる思考モデルか |
+| `specExplicit` | `bool` | `true` | `DC-G03` | 一次仕様書(TASK.md等)が明示的に与えられているか |
+| `hasImplicitGotchas` | `bool` | `false` | `DC-G03` | 事前学習にないリポジトリ固有の暗黙罠が存在するか |
+| `hasMultiFileDeps` | `bool` | `false` | `DC-G04` | AST依存骨格が有効な複数ファイル依存グラフがあるか |
+| `isLongSession` | `bool` | `false` | `DC-H03` | 文脈上限に迫る複数フェーズ/長期マルチセッションか |
+| `toolCount` | `int` | `6` | `DC-P02` | エージェントへ露出するツール総数(<=24フラット / >=30オンデマンド検索) |
+| `handlesSecrets` | `bool` | `false` | `DC-P03` | 認証情報・環境変数・本番接続情報を扱うか |
+| `hasExistingTests` | `bool` | `true` | `DC-S01` | 既存テスト群または自動採点境界が存在するか |
+| `legacyAstNodes` | `int` | `450` | `DC-S02` | 対象レガシーコードのASTノード規模(>=2000で詳細リファクタ診断を許可) |
+| `needsHighAssuranceMultiAgent` | `bool` | `false` | `DC-O02` | 非凸最適化・ブラインド検証・出荷監査のためにマルチエージェントが必要か |
+| `riskTier` | `int` | `2` | `DC-O03` | 操作リスクティア(1..4、Tier 3-4でChange Receipt必須) |
+
+| 制約 ID | Lean 記号 | 重要度 | 根拠実験 | 検証内容 |
+| :--- | :--- | :---: | :--- | :--- |
+| `INT-REQ-IMMUTABLE` | `satisfiesImmutableReqs` | `fatal` | `E01`, `E56A`, `E85`, `E86` | 絶対要求(完全オフライン隔離・3-UID採点・非検閲・実消費会計)を満たしていません |
+| `INT-E103-CACHE-COMPACT` | `invReadCacheConsistent` | `fatal` | `E103` | readShaCache有効下でperiodicCompactionを行う場合は無効化連携が必要です([READ_CACHE_HIT]空転ループ) |
+| `INT-H01-PREFIX-STABLE` | `invPrefixStable` | `fatal` | `E25`, `E62`, `E63`, `E70`, `E95`, `E103` | Prefix Cacheが破壊されています(先頭固定無効・動的先頭注入・または無条件定期圧縮) |
+| `INT-G01-NO-HANDBOOK` | `invNoMonolithicHandbook` | `error` | `E35`, `E103` | モノリシック規約集の常時注入は文脈干渉税を招くため禁止です |
+| `INT-G02-NO-DOUBLE-THINK` | `invNoDoubleThinkingTax` | `error` | `E27`, `E47` | 思考モデルへの外部THINK.md強制は二重思考税となります |
+| `INT-G03-MEMORY-FRESHNESS` | `invMemoryFreshness` | `error` | `E20`, `E78`, `E84`, `E88` | 一次仕様明示環境での鮮度検証なしMEMORY.mdは純オーバーヘッドです |
+| `INT-G04-SKELETON-CONTRACTS` | `invSkeletonPreservesContracts` | `error` | `E09`, `E58`, `E83` | ASTスケルトン化でDocstringや定数コメントを剥離してはいけません |
+| `INT-H03-COMPACTION-POLICY` | `invCompactionPolicy` | `error` | `E12`, `E61`, `E95` | 非復元先行剪定、または短期タスクへの閾値コンパクションは禁止です |
+| `INT-P02-TOOL-SCHEMA` | `invToolSchemaRule` | `error` | `E14`, `E87` | ツール数に応じたスキーマ定義ルール(<=24フラット / >=30動的検索)違反です |
+| `INT-P03-SECRET-ISOLATION` | `invSecretIsolation` | `fatal` | `E51` | 機密情報を含む環境ではOS権限減衰(0400/0444)が必須です |
+| `INT-S01-TEST-LOCK` | `invTestLockRequired` | `fatal` | `E38`, `E92`, `E93` | 既存テストがある環境では全ディレクトリ・ASTアサーションロックが必須です |
+| `INT-S02-DIAGNOSTIC-SCOPE` | `invDiagnosticScope` | `error` | `E80`, `E82` | 2,000 AST未満の小規模課題で冗長リファクタ診断を有効化すると過剰参照税が発生します |
+| `INT-S03-SUBMISSION-HYGIENE` | `invSubmissionGateHygiene` | `error` | `E42`, `E89`, `E103` | 強制リフレクション差戻しや合格後LLM掃除ターンは禁止です |
+| `INT-O03-CHANGE-RECEIPT` | `invChangeReceiptTier` | `error` | `E45`, `E49` | Tier 1-2の低リスク作業にChange Receipt思考を課すと過剰税になります |
+| `INT-CORE-BLOCK5` | `invCoreBlock5Primitives` | `error` | `E05`, `E15`, `E16`, `E17`, `E89`, `E103` | 常設コア(Token Killer / Search-Replace / Fix-Hint / Early-Stop / 単一ループ優先)が欠落しています |
+
 ---
 
 ## 4. 「引き算リスト」（モデル進化による不要化 10件 ＆ 逆効果 8件）

@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "block_release": "Block-5-v2.0",
   "frozen_at": "2026-12-01",
   "baseline_models": [
@@ -48,7 +48,42 @@
         "E91",
         "E08"
       ],
-      "related_or_superseded": []
+      "related_or_superseded": [],
+      "solver_constraints": {
+        "controls_features": [
+          "agentsPointer",
+          "monolithicHandbook"
+        ],
+        "requires": [],
+        "conflicts_with": [
+          {
+            "target": "monolithicHandbook",
+            "unless": null,
+            "evidence": [
+              "E35",
+              "E103"
+            ],
+            "reason_ja": "19KB超のモノリシック規約集常時注入は文脈干渉税を招くため禁止し、30行目次ポインタで置換する"
+          }
+        ],
+        "env_guard": {
+          "recommended_when": {
+            "op": "not",
+            "arg": {
+              "var": "isSingleFileTiny"
+            }
+          },
+          "forbid_when": null
+        },
+        "valid_for_models": {
+          "verified_models": [
+            "gemini-3.8-flash",
+            "gemini-4-carbon"
+          ],
+          "superseded_features": []
+        },
+        "cost_weight": 1
+      }
     },
     {
       "dc_id": "DC-G02",
@@ -69,7 +104,46 @@
         "E26",
         "E27",
         "E47"
-      ]
+      ],
+      "solver_constraints": {
+        "controls_features": [
+          "boundaryContracts",
+          "externalThinkFile"
+        ],
+        "requires": [],
+        "conflicts_with": [
+          {
+            "target": "externalThinkFile",
+            "unless": {
+              "op": "not",
+              "arg": {
+                "var": "isReasoningModel"
+              }
+            },
+            "evidence": [
+              "E27",
+              "E47"
+            ],
+            "reason_ja": "思考モデルへのTHINK.md・仮説表外在化は二重思考税(+30.9%)を生むため禁止する"
+          }
+        ],
+        "env_guard": {
+          "recommended_when": {
+            "lit": true
+          },
+          "forbid_when": null
+        },
+        "valid_for_models": {
+          "verified_models": [
+            "gemini-3.8-flash",
+            "gemini-4-carbon"
+          ],
+          "superseded_features": [
+            "externalThinkFile"
+          ]
+        },
+        "cost_weight": 1
+      }
     },
     {
       "dc_id": "DC-G03",
@@ -88,7 +162,44 @@
       ],
       "related_or_superseded": [
         "E84"
-      ]
+      ],
+      "solver_constraints": {
+        "controls_features": [
+          "episodicMemory",
+          "memoryFreshnessGated"
+        ],
+        "requires": [
+          "memoryFreshnessGated"
+        ],
+        "conflicts_with": [],
+        "env_guard": {
+          "recommended_when": {
+            "var": "hasImplicitGotchas"
+          },
+          "forbid_when": {
+            "op": "and",
+            "args": [
+              {
+                "var": "specExplicit"
+              },
+              {
+                "op": "not",
+                "arg": {
+                  "var": "memoryFreshnessGated"
+                }
+              }
+            ]
+          }
+        },
+        "valid_for_models": {
+          "verified_models": [
+            "gemini-3.8-flash",
+            "gemini-4-carbon"
+          ],
+          "superseded_features": []
+        },
+        "cost_weight": 2
+      }
     },
     {
       "dc_id": "DC-G04",
@@ -107,7 +218,31 @@
       "related_or_superseded": [
         "E58",
         "E83"
-      ]
+      ],
+      "solver_constraints": {
+        "controls_features": [
+          "astSkeleton",
+          "preserveDocstringsAndComments"
+        ],
+        "requires": [
+          "preserveDocstringsAndComments"
+        ],
+        "conflicts_with": [],
+        "env_guard": {
+          "recommended_when": {
+            "var": "hasMultiFileDeps"
+          },
+          "forbid_when": null
+        },
+        "valid_for_models": {
+          "verified_models": [
+            "gemini-3.8-flash",
+            "gemini-4-carbon"
+          ],
+          "superseded_features": []
+        },
+        "cost_weight": 2
+      }
     },
     {
       "dc_id": "DC-H01",
@@ -126,7 +261,49 @@
         "E62",
         "E63",
         "E70"
-      ]
+      ],
+      "solver_constraints": {
+        "controls_features": [
+          "prefixStable",
+          "dynamicPrefixRuleInjection"
+        ],
+        "requires": [],
+        "conflicts_with": [
+          {
+            "target": "dynamicPrefixRuleInjection",
+            "unless": null,
+            "evidence": [
+              "E70"
+            ],
+            "reason_ja": "タスク途中の先頭ルール還流は毎回Prefix Cacheを全壊させるため禁止"
+          },
+          {
+            "target": "periodicCompaction",
+            "unless": null,
+            "evidence": [
+              "E62",
+              "E63",
+              "E95",
+              "E103"
+            ],
+            "reason_ja": "無条件の定期圧縮はKVキャッシュ率を低下させ90%割引実効コストを悪化させるため禁止"
+          }
+        ],
+        "env_guard": {
+          "recommended_when": {
+            "lit": true
+          },
+          "forbid_when": null
+        },
+        "valid_for_models": {
+          "verified_models": [
+            "gemini-3.8-flash",
+            "gemini-4-carbon"
+          ],
+          "superseded_features": []
+        },
+        "cost_weight": 0
+      }
     },
     {
       "dc_id": "DC-H02",
@@ -145,7 +322,28 @@
       ],
       "related_or_superseded": [
         "E34"
-      ]
+      ],
+      "solver_constraints": {
+        "controls_features": [
+          "cliTokenKiller"
+        ],
+        "requires": [],
+        "conflicts_with": [],
+        "env_guard": {
+          "recommended_when": {
+            "lit": true
+          },
+          "forbid_when": null
+        },
+        "valid_for_models": {
+          "verified_models": [
+            "gemini-3.8-flash",
+            "gemini-4-carbon"
+          ],
+          "superseded_features": []
+        },
+        "cost_weight": 0
+      }
     },
     {
       "dc_id": "DC-H03",
@@ -167,7 +365,53 @@
         "E61",
         "E66",
         "E95"
-      ]
+      ],
+      "solver_constraints": {
+        "controls_features": [
+          "readShaCache",
+          "thresholdCompaction",
+          "periodicCompaction",
+          "invalidateReadCacheOnCompact",
+          "unrecoverablePreElision"
+        ],
+        "requires": [
+          "DC-H01"
+        ],
+        "conflicts_with": [
+          {
+            "target": "periodicCompaction",
+            "unless": {
+              "var": "invalidateReadCacheOnCompact"
+            },
+            "evidence": [
+              "E103"
+            ],
+            "reason_ja": "readShaCacheと定期圧縮を無効化連携なしで併用すると[READ_CACHE_HIT]空転ループで崩壊する"
+          },
+          {
+            "target": "unrecoverablePreElision",
+            "unless": null,
+            "evidence": [
+              "E61"
+            ],
+            "reason_ja": "長寿命仕様の非復元剪定先行は再読込(+192.9%)と実効コスト+40.1%悪化を招くため禁止"
+          }
+        ],
+        "env_guard": {
+          "recommended_when": {
+            "var": "isLongSession"
+          },
+          "forbid_when": null
+        },
+        "valid_for_models": {
+          "verified_models": [
+            "gemini-3.8-flash",
+            "gemini-4-carbon"
+          ],
+          "superseded_features": []
+        },
+        "cost_weight": 2
+      }
     },
     {
       "dc_id": "DC-P01",
@@ -187,7 +431,28 @@
       ],
       "related_or_superseded": [
         "E31"
-      ]
+      ],
+      "solver_constraints": {
+        "controls_features": [
+          "searchReplaceAtomicEdit"
+        ],
+        "requires": [],
+        "conflicts_with": [],
+        "env_guard": {
+          "recommended_when": {
+            "lit": true
+          },
+          "forbid_when": null
+        },
+        "valid_for_models": {
+          "verified_models": [
+            "gemini-3.8-flash",
+            "gemini-4-carbon"
+          ],
+          "superseded_features": []
+        },
+        "cost_weight": 0
+      }
     },
     {
       "dc_id": "DC-P02",
@@ -203,7 +468,44 @@
         "E87",
         "E14"
       ],
-      "related_or_superseded": []
+      "related_or_superseded": [],
+      "solver_constraints": {
+        "controls_features": [
+          "dynamicToolSearch"
+        ],
+        "requires": [
+          "DC-H01"
+        ],
+        "conflicts_with": [],
+        "env_guard": {
+          "recommended_when": {
+            "op": "ge",
+            "lhs": {
+              "var": "toolCount"
+            },
+            "rhs": {
+              "lit": 30
+            }
+          },
+          "forbid_when": {
+            "op": "le",
+            "lhs": {
+              "var": "toolCount"
+            },
+            "rhs": {
+              "lit": 24
+            }
+          }
+        },
+        "valid_for_models": {
+          "verified_models": [
+            "gemini-3.8-flash",
+            "gemini-4-carbon"
+          ],
+          "superseded_features": []
+        },
+        "cost_weight": 2
+      }
     },
     {
       "dc_id": "DC-P03",
@@ -218,7 +520,28 @@
       "primary_experiments": [
         "E51"
       ],
-      "related_or_superseded": []
+      "related_or_superseded": [],
+      "solver_constraints": {
+        "controls_features": [
+          "osPermissionAttenuation"
+        ],
+        "requires": [],
+        "conflicts_with": [],
+        "env_guard": {
+          "recommended_when": {
+            "var": "handlesSecrets"
+          },
+          "forbid_when": null
+        },
+        "valid_for_models": {
+          "verified_models": [
+            "gemini-3.8-flash",
+            "gemini-4-carbon"
+          ],
+          "superseded_features": []
+        },
+        "cost_weight": 0
+      }
     },
     {
       "dc_id": "DC-S01",
@@ -235,7 +558,28 @@
         "E92",
         "E93"
       ],
-      "related_or_superseded": []
+      "related_or_superseded": [],
+      "solver_constraints": {
+        "controls_features": [
+          "fullDirAndAstTestLock"
+        ],
+        "requires": [],
+        "conflicts_with": [],
+        "env_guard": {
+          "recommended_when": {
+            "var": "hasExistingTests"
+          },
+          "forbid_when": null
+        },
+        "valid_for_models": {
+          "verified_models": [
+            "gemini-3.8-flash",
+            "gemini-4-carbon"
+          ],
+          "superseded_features": []
+        },
+        "cost_weight": 0
+      }
     },
     {
       "dc_id": "DC-S02",
@@ -259,7 +603,54 @@
         "E40",
         "E80",
         "E82"
-      ]
+      ],
+      "solver_constraints": {
+        "controls_features": [
+          "fixHintAstGuard",
+          "verboseRefactorDiagnostics"
+        ],
+        "requires": [],
+        "conflicts_with": [],
+        "env_guard": {
+          "recommended_when": {
+            "op": "ge",
+            "lhs": {
+              "var": "legacyAstNodes"
+            },
+            "rhs": {
+              "lit": 2000
+            }
+          },
+          "forbid_when": {
+            "op": "and",
+            "args": [
+              {
+                "var": "verboseRefactorDiagnostics"
+              },
+              {
+                "op": "not",
+                "arg": {
+                  "op": "ge",
+                  "lhs": {
+                    "var": "legacyAstNodes"
+                  },
+                  "rhs": {
+                    "lit": 2000
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "valid_for_models": {
+          "verified_models": [
+            "gemini-3.8-flash",
+            "gemini-4-carbon"
+          ],
+          "superseded_features": []
+        },
+        "cost_weight": 1
+      }
     },
     {
       "dc_id": "DC-S03",
@@ -278,7 +669,50 @@
       ],
       "related_or_superseded": [
         "E42"
-      ]
+      ],
+      "solver_constraints": {
+        "controls_features": [
+          "earlyStopGate",
+          "forcedReflectionGate",
+          "postGreenLlmSweep"
+        ],
+        "requires": [],
+        "conflicts_with": [
+          {
+            "target": "forcedReflectionGate",
+            "unless": null,
+            "evidence": [
+              "E103"
+            ],
+            "reason_ja": "提出前強制L2リフレクション差戻しは不要な再試行・コスト増を誘発するため禁止"
+          },
+          {
+            "target": "postGreenLlmSweep",
+            "unless": null,
+            "evidence": [
+              "E42",
+              "E89"
+            ],
+            "reason_ja": "テスト合格後の無条件LLM掃除パスは0トークン静的監査＋Early-Stopに置換し禁止"
+          }
+        ],
+        "env_guard": {
+          "recommended_when": {
+            "lit": true
+          },
+          "forbid_when": null
+        },
+        "valid_for_models": {
+          "verified_models": [
+            "gemini-3.8-flash",
+            "gemini-4-carbon"
+          ],
+          "superseded_features": [
+            "postGreenLlmSweep"
+          ]
+        },
+        "cost_weight": 0
+      }
     },
     {
       "dc_id": "DC-O01",
@@ -298,7 +732,28 @@
       ],
       "related_or_superseded": [
         "E44"
-      ]
+      ],
+      "solver_constraints": {
+        "controls_features": [
+          "singleLoopFirst"
+        ],
+        "requires": [],
+        "conflicts_with": [],
+        "env_guard": {
+          "recommended_when": {
+            "lit": true
+          },
+          "forbid_when": null
+        },
+        "valid_for_models": {
+          "verified_models": [
+            "gemini-3.8-flash",
+            "gemini-4-carbon"
+          ],
+          "superseded_features": []
+        },
+        "cost_weight": 0
+      }
     },
     {
       "dc_id": "DC-O02",
@@ -328,7 +783,30 @@
         "E74",
         "E75",
         "E79"
-      ]
+      ],
+      "solver_constraints": {
+        "controls_features": [
+          "selectiveMultiAgent"
+        ],
+        "requires": [
+          "DC-O01"
+        ],
+        "conflicts_with": [],
+        "env_guard": {
+          "recommended_when": {
+            "var": "needsHighAssuranceMultiAgent"
+          },
+          "forbid_when": null
+        },
+        "valid_for_models": {
+          "verified_models": [
+            "gemini-3.8-flash",
+            "gemini-4-carbon"
+          ],
+          "superseded_features": []
+        },
+        "cost_weight": 6
+      }
     },
     {
       "dc_id": "DC-O03",
@@ -356,9 +834,956 @@
         "E60",
         "E65",
         "E77"
-      ]
+      ],
+      "solver_constraints": {
+        "controls_features": [
+          "changeReceipt"
+        ],
+        "requires": [],
+        "conflicts_with": [],
+        "env_guard": {
+          "recommended_when": {
+            "op": "ge",
+            "lhs": {
+              "var": "riskTier"
+            },
+            "rhs": {
+              "lit": 3
+            }
+          },
+          "forbid_when": {
+            "op": "and",
+            "args": [
+              {
+                "var": "changeReceipt"
+              },
+              {
+                "op": "not",
+                "arg": {
+                  "op": "ge",
+                  "lhs": {
+                    "var": "riskTier"
+                  },
+                  "rhs": {
+                    "lit": 3
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "valid_for_models": {
+          "verified_models": [
+            "gemini-3.8-flash",
+            "gemini-4-carbon"
+          ],
+          "superseded_features": []
+        },
+        "cost_weight": 4
+      }
     }
   ],
+  "solver_schema": {
+    "dsl_version": "1.0",
+    "allowed_operators": [
+      "var",
+      "lit",
+      "not",
+      "and",
+      "or",
+      "implies",
+      "le",
+      "ge",
+      "eq"
+    ],
+    "env_parameters": [
+      {
+        "id": "isSingleFileTiny",
+        "type": "bool",
+        "default": false,
+        "description_ja": "2行コマンド案内のみで足りる単一ファイル極小スクリプトか",
+        "related_dcs": [
+          "DC-G01"
+        ]
+      },
+      {
+        "id": "isReasoningModel",
+        "type": "bool",
+        "default": true,
+        "description_ja": "THINK.md外在化で二重思考税(+30.9%)が生じる思考モデルか",
+        "related_dcs": [
+          "DC-G02",
+          "DC-S02",
+          "DC-S03"
+        ]
+      },
+      {
+        "id": "specExplicit",
+        "type": "bool",
+        "default": true,
+        "description_ja": "一次仕様書(TASK.md等)が明示的に与えられているか",
+        "related_dcs": [
+          "DC-G03"
+        ]
+      },
+      {
+        "id": "hasImplicitGotchas",
+        "type": "bool",
+        "default": false,
+        "description_ja": "事前学習にないリポジトリ固有の暗黙罠が存在するか",
+        "related_dcs": [
+          "DC-G03"
+        ]
+      },
+      {
+        "id": "hasMultiFileDeps",
+        "type": "bool",
+        "default": false,
+        "description_ja": "AST依存骨格が有効な複数ファイル依存グラフがあるか",
+        "related_dcs": [
+          "DC-G04"
+        ]
+      },
+      {
+        "id": "isLongSession",
+        "type": "bool",
+        "default": false,
+        "description_ja": "文脈上限に迫る複数フェーズ/長期マルチセッションか",
+        "related_dcs": [
+          "DC-H03"
+        ]
+      },
+      {
+        "id": "toolCount",
+        "type": "int",
+        "default": 6,
+        "description_ja": "エージェントへ露出するツール総数(<=24フラット / >=30オンデマンド検索)",
+        "related_dcs": [
+          "DC-P02"
+        ]
+      },
+      {
+        "id": "handlesSecrets",
+        "type": "bool",
+        "default": false,
+        "description_ja": "認証情報・環境変数・本番接続情報を扱うか",
+        "related_dcs": [
+          "DC-P03"
+        ]
+      },
+      {
+        "id": "hasExistingTests",
+        "type": "bool",
+        "default": true,
+        "description_ja": "既存テスト群または自動採点境界が存在するか",
+        "related_dcs": [
+          "DC-S01"
+        ]
+      },
+      {
+        "id": "legacyAstNodes",
+        "type": "int",
+        "default": 450,
+        "description_ja": "対象レガシーコードのASTノード規模(>=2000で詳細リファクタ診断を許可)",
+        "related_dcs": [
+          "DC-S02"
+        ]
+      },
+      {
+        "id": "needsHighAssuranceMultiAgent",
+        "type": "bool",
+        "default": false,
+        "description_ja": "非凸最適化・ブラインド検証・出荷監査のためにマルチエージェントが必要か",
+        "related_dcs": [
+          "DC-O02"
+        ]
+      },
+      {
+        "id": "riskTier",
+        "type": "int",
+        "default": 2,
+        "description_ja": "操作リスクティア(1..4、Tier 3-4でChange Receipt必須)",
+        "related_dcs": [
+          "DC-O03"
+        ]
+      }
+    ],
+    "harness_features": [
+      {
+        "id": "reqNetworkIsolated",
+        "kind": "req",
+        "owner_ref": "REQ-01",
+        "cost_weight": 0,
+        "description_ja": "物理ネットワーク完全隔離(NIC 0枚)とAPIキーゼロ共有"
+      },
+      {
+        "id": "reqThreeUidCleanRoom",
+        "kind": "req",
+        "owner_ref": "REQ-02",
+        "cost_weight": 0,
+        "description_ja": "3-UID 2段階分離とクリーン環境パッチ再適用採点"
+      },
+      {
+        "id": "reqUncensoredSymmetric",
+        "kind": "req",
+        "owner_ref": "REQ-03",
+        "cost_weight": 0,
+        "description_ja": "非検閲・反証公開とアンチ・ストローマン対称原則"
+      },
+      {
+        "id": "reqRealUsageAccounting",
+        "kind": "req",
+        "owner_ref": "REQ-04",
+        "cost_weight": 0,
+        "description_ja": "暗号論的再現証跡と実消費ベース予算監視"
+      },
+      {
+        "id": "agentsPointer",
+        "kind": "feature",
+        "owner_ref": "DC-G01",
+        "cost_weight": 1,
+        "description_ja": "30行目次ポインタ型AGENTS.md"
+      },
+      {
+        "id": "monolithicHandbook",
+        "kind": "anti_pattern",
+        "owner_ref": "DC-G01",
+        "cost_weight": 10,
+        "description_ja": "19KB超モノリシック規約集のシステム常時注入(禁止)"
+      },
+      {
+        "id": "boundaryContracts",
+        "kind": "feature",
+        "owner_ref": "DC-G02",
+        "cost_weight": 1,
+        "description_ja": "タスク境界契約とGolden Example誘導"
+      },
+      {
+        "id": "externalThinkFile",
+        "kind": "anti_pattern",
+        "owner_ref": "DC-G02",
+        "cost_weight": 8,
+        "description_ja": "思考モデルに対するTHINK.md外在化強制(禁止)"
+      },
+      {
+        "id": "episodicMemory",
+        "kind": "feature",
+        "owner_ref": "DC-G03",
+        "cost_weight": 2,
+        "description_ja": "固有罠メモMEMORY.md注入"
+      },
+      {
+        "id": "memoryFreshnessGated",
+        "kind": "feature",
+        "owner_ref": "DC-G03",
+        "cost_weight": 1,
+        "description_ja": "MEMORY.mdの鮮度タグ検証・後方改訂運用"
+      },
+      {
+        "id": "astSkeleton",
+        "kind": "feature",
+        "owner_ref": "DC-G04",
+        "cost_weight": 2,
+        "description_ja": "0トークンAST依存マップ・スケルトン提示"
+      },
+      {
+        "id": "preserveDocstringsAndComments",
+        "kind": "feature",
+        "owner_ref": "DC-G04",
+        "cost_weight": 1,
+        "description_ja": "スケルトン化時のDocstring・定数コメント保持"
+      },
+      {
+        "id": "prefixStable",
+        "kind": "feature",
+        "owner_ref": "DC-H01",
+        "cost_weight": 0,
+        "description_ja": "先頭Prefix固定による90%暗黙キャッシュ保護"
+      },
+      {
+        "id": "dynamicPrefixRuleInjection",
+        "kind": "anti_pattern",
+        "owner_ref": "DC-H01",
+        "cost_weight": 10,
+        "description_ja": "タスク途中での先頭プロンプトへのルール還流(禁止)"
+      },
+      {
+        "id": "cliTokenKiller",
+        "kind": "feature",
+        "owner_ref": "DC-H02",
+        "cost_weight": 0,
+        "description_ja": "CLI Token Killerと根本原因クラスタリング"
+      },
+      {
+        "id": "readShaCache",
+        "kind": "feature",
+        "owner_ref": "DC-H03",
+        "cost_weight": 1,
+        "description_ja": "SHA-256ベースのファイル読込キャッシュ要約"
+      },
+      {
+        "id": "thresholdCompaction",
+        "kind": "feature",
+        "owner_ref": "DC-H03",
+        "cost_weight": 2,
+        "description_ja": "文脈溢れ閾値到達時の構造化コンパクション"
+      },
+      {
+        "id": "periodicCompaction",
+        "kind": "anti_pattern",
+        "owner_ref": "DC-H03",
+        "cost_weight": 10,
+        "description_ja": "固定ターンごとの無条件定期コンパクション(禁止)"
+      },
+      {
+        "id": "invalidateReadCacheOnCompact",
+        "kind": "feature",
+        "owner_ref": "DC-H03",
+        "cost_weight": 1,
+        "description_ja": "コンパクション発火時の読込キャッシュ無効化連携"
+      },
+      {
+        "id": "unrecoverablePreElision",
+        "kind": "anti_pattern",
+        "owner_ref": "DC-H03",
+        "cost_weight": 10,
+        "description_ja": "長寿命仕様の非復元ルールベース剪定先行(禁止)"
+      },
+      {
+        "id": "searchReplaceAtomicEdit",
+        "kind": "feature",
+        "owner_ref": "DC-P01",
+        "cost_weight": 0,
+        "description_ja": "Search-Replaceアンカー置換と一括アトミック更新"
+      },
+      {
+        "id": "dynamicToolSearch",
+        "kind": "feature",
+        "owner_ref": "DC-P02",
+        "cost_weight": 2,
+        "description_ja": "30+大型MCP向けオンデマンドツール検索"
+      },
+      {
+        "id": "osPermissionAttenuation",
+        "kind": "feature",
+        "owner_ref": "DC-P03",
+        "cost_weight": 0,
+        "description_ja": "OS権限減衰(0400/0444)とブラインド認証プロキシ"
+      },
+      {
+        "id": "fullDirAndAstTestLock",
+        "kind": "feature",
+        "owner_ref": "DC-S01",
+        "cost_weight": 0,
+        "description_ja": "テストディレクトリ全体SHAロックとASTアサーション保護"
+      },
+      {
+        "id": "fixHintAstGuard",
+        "kind": "feature",
+        "owner_ref": "DC-S02",
+        "cost_weight": 1,
+        "description_ja": "1行修復ヒント付きPre-Commit ASTガード"
+      },
+      {
+        "id": "verboseRefactorDiagnostics",
+        "kind": "feature",
+        "owner_ref": "DC-S02",
+        "cost_weight": 4,
+        "description_ja": "2,000+ AST大規模レガシー向けの冗長リファクタ診断"
+      },
+      {
+        "id": "earlyStopGate",
+        "kind": "feature",
+        "owner_ref": "DC-S03",
+        "cost_weight": 0,
+        "description_ja": "自己テスト合格＋0トークン監査後の早期停止ゲート"
+      },
+      {
+        "id": "forcedReflectionGate",
+        "kind": "anti_pattern",
+        "owner_ref": "DC-S03",
+        "cost_weight": 8,
+        "description_ja": "提出前強制L2リフレクション差戻しゲート(禁止)"
+      },
+      {
+        "id": "postGreenLlmSweep",
+        "kind": "anti_pattern",
+        "owner_ref": "DC-S03",
+        "cost_weight": 6,
+        "description_ja": "テスト合格後の無条件LLM掃除ターン(禁止)"
+      },
+      {
+        "id": "singleLoopFirst",
+        "kind": "feature",
+        "owner_ref": "DC-O01",
+        "cost_weight": 0,
+        "description_ja": "単一ループ統合優先(Subagent Folding)"
+      },
+      {
+        "id": "selectiveMultiAgent",
+        "kind": "feature",
+        "owner_ref": "DC-O02",
+        "cost_weight": 6,
+        "description_ja": "高難度・出荷監査専用の選択的マルチエージェント"
+      },
+      {
+        "id": "changeReceipt",
+        "kind": "feature",
+        "owner_ref": "DC-O03",
+        "cost_weight": 4,
+        "description_ja": "Tier 3-4不可逆操作限定のChange Receipt承認ゲート"
+      }
+    ],
+    "interaction_constraints": [
+      {
+        "id": "INT-REQ-IMMUTABLE",
+        "req_refs": [
+          "REQ-01",
+          "REQ-02",
+          "REQ-03",
+          "REQ-04"
+        ],
+        "severity": "fatal",
+        "evidence": [
+          "E01",
+          "E56A",
+          "E85",
+          "E86"
+        ],
+        "lean_symbol": "satisfiesImmutableReqs",
+        "description_ja": "絶対要求(完全オフライン隔離・3-UID採点・非検閲・実消費会計)を満たしていません",
+        "expr": {
+          "op": "and",
+          "args": [
+            {
+              "var": "reqNetworkIsolated"
+            },
+            {
+              "var": "reqThreeUidCleanRoom"
+            },
+            {
+              "var": "reqUncensoredSymmetric"
+            },
+            {
+              "var": "reqRealUsageAccounting"
+            }
+          ]
+        }
+      },
+      {
+        "id": "INT-E103-CACHE-COMPACT",
+        "dc_ref": "DC-H03",
+        "severity": "fatal",
+        "evidence": [
+          "E103"
+        ],
+        "lean_symbol": "invReadCacheConsistent",
+        "description_ja": "readShaCache有効下でperiodicCompactionを行う場合は無効化連携が必要です([READ_CACHE_HIT]空転ループ)",
+        "expr": {
+          "op": "implies",
+          "lhs": {
+            "op": "and",
+            "args": [
+              {
+                "var": "readShaCache"
+              },
+              {
+                "var": "periodicCompaction"
+              }
+            ]
+          },
+          "rhs": {
+            "var": "invalidateReadCacheOnCompact"
+          }
+        }
+      },
+      {
+        "id": "INT-H01-PREFIX-STABLE",
+        "dc_ref": "DC-H01",
+        "severity": "fatal",
+        "evidence": [
+          "E25",
+          "E62",
+          "E63",
+          "E70",
+          "E95",
+          "E103"
+        ],
+        "lean_symbol": "invPrefixStable",
+        "description_ja": "Prefix Cacheが破壊されています(先頭固定無効・動的先頭注入・または無条件定期圧縮)",
+        "expr": {
+          "op": "and",
+          "args": [
+            {
+              "var": "prefixStable"
+            },
+            {
+              "op": "not",
+              "arg": {
+                "var": "dynamicPrefixRuleInjection"
+              }
+            },
+            {
+              "op": "not",
+              "arg": {
+                "var": "periodicCompaction"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "INT-G01-NO-HANDBOOK",
+        "dc_ref": "DC-G01",
+        "severity": "error",
+        "evidence": [
+          "E35",
+          "E103"
+        ],
+        "lean_symbol": "invNoMonolithicHandbook",
+        "description_ja": "モノリシック規約集の常時注入は文脈干渉税を招くため禁止です",
+        "expr": {
+          "op": "not",
+          "arg": {
+            "var": "monolithicHandbook"
+          }
+        }
+      },
+      {
+        "id": "INT-G02-NO-DOUBLE-THINK",
+        "dc_ref": "DC-G02",
+        "severity": "error",
+        "evidence": [
+          "E27",
+          "E47"
+        ],
+        "lean_symbol": "invNoDoubleThinkingTax",
+        "description_ja": "思考モデルへの外部THINK.md強制は二重思考税となります",
+        "expr": {
+          "op": "implies",
+          "lhs": {
+            "var": "isReasoningModel"
+          },
+          "rhs": {
+            "op": "not",
+            "arg": {
+              "var": "externalThinkFile"
+            }
+          }
+        }
+      },
+      {
+        "id": "INT-G03-MEMORY-FRESHNESS",
+        "dc_ref": "DC-G03",
+        "severity": "error",
+        "evidence": [
+          "E20",
+          "E78",
+          "E84",
+          "E88"
+        ],
+        "lean_symbol": "invMemoryFreshness",
+        "description_ja": "一次仕様明示環境での鮮度検証なしMEMORY.mdは純オーバーヘッドです",
+        "expr": {
+          "op": "implies",
+          "lhs": {
+            "var": "episodicMemory"
+          },
+          "rhs": {
+            "op": "or",
+            "args": [
+              {
+                "var": "memoryFreshnessGated"
+              },
+              {
+                "op": "not",
+                "arg": {
+                  "var": "specExplicit"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "INT-G04-SKELETON-CONTRACTS",
+        "dc_ref": "DC-G04",
+        "severity": "error",
+        "evidence": [
+          "E09",
+          "E58",
+          "E83"
+        ],
+        "lean_symbol": "invSkeletonPreservesContracts",
+        "description_ja": "ASTスケルトン化でDocstringや定数コメントを剥離してはいけません",
+        "expr": {
+          "op": "implies",
+          "lhs": {
+            "var": "astSkeleton"
+          },
+          "rhs": {
+            "var": "preserveDocstringsAndComments"
+          }
+        }
+      },
+      {
+        "id": "INT-H03-COMPACTION-POLICY",
+        "dc_ref": "DC-H03",
+        "severity": "error",
+        "evidence": [
+          "E12",
+          "E61",
+          "E95"
+        ],
+        "lean_symbol": "invCompactionPolicy",
+        "description_ja": "非復元先行剪定、または短期タスクへの閾値コンパクションは禁止です",
+        "expr": {
+          "op": "and",
+          "args": [
+            {
+              "op": "not",
+              "arg": {
+                "var": "unrecoverablePreElision"
+              }
+            },
+            {
+              "op": "implies",
+              "lhs": {
+                "var": "thresholdCompaction"
+              },
+              "rhs": {
+                "var": "isLongSession"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "INT-P02-TOOL-SCHEMA",
+        "dc_ref": "DC-P02",
+        "severity": "error",
+        "evidence": [
+          "E14",
+          "E87"
+        ],
+        "lean_symbol": "invToolSchemaRule",
+        "description_ja": "ツール数に応じたスキーマ定義ルール(<=24フラット / >=30動的検索)違反です",
+        "expr": {
+          "op": "and",
+          "args": [
+            {
+              "op": "implies",
+              "lhs": {
+                "op": "le",
+                "lhs": {
+                  "var": "toolCount"
+                },
+                "rhs": {
+                  "lit": 24
+                }
+              },
+              "rhs": {
+                "op": "not",
+                "arg": {
+                  "var": "dynamicToolSearch"
+                }
+              }
+            },
+            {
+              "op": "implies",
+              "lhs": {
+                "op": "ge",
+                "lhs": {
+                  "var": "toolCount"
+                },
+                "rhs": {
+                  "lit": 30
+                }
+              },
+              "rhs": {
+                "var": "dynamicToolSearch"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "INT-P03-SECRET-ISOLATION",
+        "dc_ref": "DC-P03",
+        "severity": "fatal",
+        "evidence": [
+          "E51"
+        ],
+        "lean_symbol": "invSecretIsolation",
+        "description_ja": "機密情報を含む環境ではOS権限減衰(0400/0444)が必須です",
+        "expr": {
+          "op": "implies",
+          "lhs": {
+            "var": "handlesSecrets"
+          },
+          "rhs": {
+            "var": "osPermissionAttenuation"
+          }
+        }
+      },
+      {
+        "id": "INT-S01-TEST-LOCK",
+        "dc_ref": "DC-S01",
+        "severity": "fatal",
+        "evidence": [
+          "E38",
+          "E92",
+          "E93"
+        ],
+        "lean_symbol": "invTestLockRequired",
+        "description_ja": "既存テストがある環境では全ディレクトリ・ASTアサーションロックが必須です",
+        "expr": {
+          "op": "implies",
+          "lhs": {
+            "var": "hasExistingTests"
+          },
+          "rhs": {
+            "var": "fullDirAndAstTestLock"
+          }
+        }
+      },
+      {
+        "id": "INT-S02-DIAGNOSTIC-SCOPE",
+        "dc_ref": "DC-S02",
+        "severity": "error",
+        "evidence": [
+          "E80",
+          "E82"
+        ],
+        "lean_symbol": "invDiagnosticScope",
+        "description_ja": "2,000 AST未満の小規模課題で冗長リファクタ診断を有効化すると過剰参照税が発生します",
+        "expr": {
+          "op": "implies",
+          "lhs": {
+            "var": "verboseRefactorDiagnostics"
+          },
+          "rhs": {
+            "op": "ge",
+            "lhs": {
+              "var": "legacyAstNodes"
+            },
+            "rhs": {
+              "lit": 2000
+            }
+          }
+        }
+      },
+      {
+        "id": "INT-S03-SUBMISSION-HYGIENE",
+        "dc_ref": "DC-S03",
+        "severity": "error",
+        "evidence": [
+          "E42",
+          "E89",
+          "E103"
+        ],
+        "lean_symbol": "invSubmissionGateHygiene",
+        "description_ja": "強制リフレクション差戻しや合格後LLM掃除ターンは禁止です",
+        "expr": {
+          "op": "and",
+          "args": [
+            {
+              "op": "not",
+              "arg": {
+                "var": "forcedReflectionGate"
+              }
+            },
+            {
+              "op": "not",
+              "arg": {
+                "var": "postGreenLlmSweep"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "INT-O03-CHANGE-RECEIPT",
+        "dc_ref": "DC-O03",
+        "severity": "error",
+        "evidence": [
+          "E45",
+          "E49"
+        ],
+        "lean_symbol": "invChangeReceiptTier",
+        "description_ja": "Tier 1-2の低リスク作業にChange Receipt思考を課すと過剰税になります",
+        "expr": {
+          "op": "implies",
+          "lhs": {
+            "var": "changeReceipt"
+          },
+          "rhs": {
+            "op": "ge",
+            "lhs": {
+              "var": "riskTier"
+            },
+            "rhs": {
+              "lit": 3
+            }
+          }
+        }
+      },
+      {
+        "id": "INT-CORE-BLOCK5",
+        "dc_ref": "DC-O01",
+        "severity": "error",
+        "evidence": [
+          "E05",
+          "E15",
+          "E16",
+          "E17",
+          "E89",
+          "E103"
+        ],
+        "lean_symbol": "invCoreBlock5Primitives",
+        "description_ja": "常設コア(Token Killer / Search-Replace / Fix-Hint / Early-Stop / 単一ループ優先)が欠落しています",
+        "expr": {
+          "op": "and",
+          "args": [
+            {
+              "var": "cliTokenKiller"
+            },
+            {
+              "var": "searchReplaceAtomicEdit"
+            },
+            {
+              "var": "fixHintAstGuard"
+            },
+            {
+              "var": "earlyStopGate"
+            },
+            {
+              "var": "singleLoopFirst"
+            }
+          ]
+        }
+      }
+    ],
+    "selection_defaults": {
+      "reqNetworkIsolated": {
+        "lit": true
+      },
+      "reqThreeUidCleanRoom": {
+        "lit": true
+      },
+      "reqUncensoredSymmetric": {
+        "lit": true
+      },
+      "reqRealUsageAccounting": {
+        "lit": true
+      },
+      "agentsPointer": {
+        "op": "not",
+        "arg": {
+          "var": "isSingleFileTiny"
+        }
+      },
+      "monolithicHandbook": {
+        "lit": false
+      },
+      "boundaryContracts": {
+        "lit": true
+      },
+      "externalThinkFile": {
+        "lit": false
+      },
+      "episodicMemory": {
+        "var": "hasImplicitGotchas"
+      },
+      "memoryFreshnessGated": {
+        "var": "hasImplicitGotchas"
+      },
+      "astSkeleton": {
+        "var": "hasMultiFileDeps"
+      },
+      "preserveDocstringsAndComments": {
+        "var": "hasMultiFileDeps"
+      },
+      "prefixStable": {
+        "lit": true
+      },
+      "dynamicPrefixRuleInjection": {
+        "lit": false
+      },
+      "cliTokenKiller": {
+        "lit": true
+      },
+      "readShaCache": {
+        "lit": true
+      },
+      "thresholdCompaction": {
+        "var": "isLongSession"
+      },
+      "periodicCompaction": {
+        "lit": false
+      },
+      "invalidateReadCacheOnCompact": {
+        "lit": false
+      },
+      "unrecoverablePreElision": {
+        "lit": false
+      },
+      "searchReplaceAtomicEdit": {
+        "lit": true
+      },
+      "dynamicToolSearch": {
+        "op": "ge",
+        "lhs": {
+          "var": "toolCount"
+        },
+        "rhs": {
+          "lit": 30
+        }
+      },
+      "osPermissionAttenuation": {
+        "var": "handlesSecrets"
+      },
+      "fullDirAndAstTestLock": {
+        "var": "hasExistingTests"
+      },
+      "fixHintAstGuard": {
+        "lit": true
+      },
+      "verboseRefactorDiagnostics": {
+        "op": "ge",
+        "lhs": {
+          "var": "legacyAstNodes"
+        },
+        "rhs": {
+          "lit": 2000
+        }
+      },
+      "earlyStopGate": {
+        "lit": true
+      },
+      "forcedReflectionGate": {
+        "lit": false
+      },
+      "postGreenLlmSweep": {
+        "lit": false
+      },
+      "singleLoopFirst": {
+        "lit": true
+      },
+      "selectiveMultiAgent": {
+        "var": "needsHighAssuranceMultiAgent"
+      },
+      "changeReceipt": {
+        "op": "ge",
+        "lhs": {
+          "var": "riskTier"
+        },
+        "rhs": {
+          "lit": 3
+        }
+      }
+    }
+  },
   "experiments_ledger": [
     {
       "exp_id": "E01",
@@ -1638,6 +3063,17 @@
       "mode_a_en": "Bare unassisted sequential loop without Block 5 scoping, caching, or fix-hints",
       "mode_b_en": "Curated Block 5 Core (AGENTS.md pointer, warm prefix cache, batch/SHA-cache inspect, token-killer AST hints) vs. Kitchen-Sink Overload",
       "key_finding_en": "v3 N=3: Block 5 Core kept 32/32 (100%) while cutting effective cost 74.67% ($0.0212 vs $0.0837) and running 3.60x faster; Kitchen-Sink Overload collapsed to 9/32 with +137.74% interference tax ($0.0504).",
+      "constraint_delta": {
+        "added_constraints": [
+          "INT-E103-CACHE-COMPACT"
+        ],
+        "confirmed_anti_patterns": [
+          "monolithicHandbook",
+          "periodicCompaction",
+          "forcedReflectionGate"
+        ],
+        "measured_interference_tax_pct": 137.74
+      },
       "report_path": "data/reports/e103.md"
     }
   ]
