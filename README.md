@@ -9,7 +9,7 @@
 
 ## Directory Structure
 
-- `index.html` — Self-contained bilingual (EN / 日本語) Trial Explorer + built-in Markdown reader (zero external CDN dependencies)
+- `index.html` — Self-contained bilingual (EN / 日本語) Trial Explorer + built-in Markdown reader (lazy-loaded Mermaid.js diagrams with offline fallback)
 - `data/experiments_master.csv` / `.json` / `.jsonl` — Unified ledger of all 104 benchmarks + per-trial digest
 - `data/bill_of_design.json` & `data/bill_of_design_ja.md` — Frozen Block 5 (v2.0) Design Criteria, immutable requirements, subtraction list, & traceability ledger
 - `data/sandbox_architecture_ja.md` — Sanitized Proxmox + systemd isolated benchmark infrastructure design & security boundary notes
