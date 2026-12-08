@@ -1,9 +1,10 @@
 {
   "schema_version": "1.1.0",
-  "generated_at_utc": "2026-12-06T15:38:27Z",
-  "generated_at_jst": "2026-12-07 00:38:27 JST",
-  "experiments_total": 104,
-  "reports_exported": 104,
+  "generated_at_utc": "2026-12-08T00:08:04Z",
+  "generated_at_jst": "2026-12-08 09:08:04 JST",
+  "experiments_total": 105,
+  "experiment_range": "E01–E104 + E56A",
+  "reports_exported": 105,
   "bill_of_design_md_path": "data/bill_of_design_ja.md",
   "sandbox_architecture_md_path": "data/sandbox_architecture_ja.md",
   "sponsors_enabled": false,
@@ -32,20 +33,20 @@
       "ja": "https://youtu.be/wjLUAwGsku0"
     }
   },
-  "runs_exported": 103,
+  "runs_exported": 104,
   "include_actions_trace": true,
-  "json_files_exported": 1978,
-  "runs_total_bytes": 27981219,
+  "json_files_exported": 2011,
+  "runs_total_bytes": 28419116,
   "sha256": {
-    "data/bill_of_design.json": "e57d830c81ae62bfa890a6abd068d1ded9db10df4e6cc4fc60808636b99c8e38",
-    "data/experiments_master.csv": "66aab2b9f19d4899e76943f20e3b45ac81e39873f54266df88c92fd1db58ccf2",
-    "data/experiments_master.json": "c4beaa9e75b672097de6bb5d252156a3100f6ea24a2bd626f1f3e062bc86247a",
-    "data/experiments_master.jsonl": "35a0feb2667b14226fa353eb395383c358bc9b5d3dcb7aa7562efd011ac00c68",
-    "data/bill_of_design_ja.md": "acc916e29c5d210b42f34ce0d72460b7df6e6a449553b6e41ca448e639a0dd5d",
+    "data/bill_of_design.json": "df75d33c0066c6f043e19dde52937aa20fe017f705ef2e8980de2eca8c3afe32",
+    "data/experiments_master.csv": "45c0fdb72c80beeedfee25b1bf17a168f0e5d090609da05dfccb6be9aa1e407b",
+    "data/experiments_master.json": "b93f7adcd8598d03c1884e00915a5d573f18ad2050b4a2f4cf2b52b7b3b97ba8",
+    "data/experiments_master.jsonl": "0744e44ad8da3ae5d128290387803a2dc0abfc5d707f6141d8babeef911aa68f",
+    "data/bill_of_design_ja.md": "a91b742994db0a98a0835c3dd5889fc1a4b4aa5058628b21a0c758ba72e0e593",
     "data/sandbox_architecture_ja.md": "5cb1c44f41247d3a47035c151b255383e0046862b035fe3c884eaef4bb63989a"
   },
   "verification_receipt": {
-    "files_scanned": 2094,
+    "files_scanned": 2128,
     "json_parse_errors": [],
     "hit_counts": {
       "private_ip_hits": 0,

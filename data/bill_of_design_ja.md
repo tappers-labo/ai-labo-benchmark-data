@@ -1,28 +1,28 @@
 # AI Labo ハーネス設計構成表（Bill of Design / Block-5-v2.0）
 
-> **設計凍結日**: `2026-12-01` ｜ **対象検証数**: **全 104 実験**（`E01`〜`E103` ＋ `E56A`） ｜ **正本データ**: `harness-bill-of-design.json`
+> **設計凍結日**: `2026-12-01` ｜ **対象検証数**: **全 105 実験**（`E01`〜`E104` ＋ `E56A`） ｜ **正本データ**: `harness-bill-of-design.json`
 
 本ドキュメントは、単なる実験番号の羅列（BOM: 部品表）ではなく、SpaceX のシステムズエンジニアリングにおける **Bill of Design（設計意図・責任所有者・適用条件・引き算条件・検証根拠の統合台帳）** として自動生成されるマスタービューです。
-「探索ラボ（Starship 層：`E01`〜`E103` ＋ `E56A`）」の検証結果を、実務適用向けの設計凍結構成（Falcon 9 **Block 5 層**：`harness-engineering-blueprint/SKILL.md`）へ還流するための単一正本を構成します。
+「探索ラボ（Starship 層：`E01`〜`E104` ＋ `E56A`）」の検証結果を、実務適用向けの設計凍結構成（Falcon 9 **Block 5 層**：`harness-engineering-blueprint/SKILL.md`）へ還流するための単一正本を構成します。
 
 ---
 
-## 1. 全104実験の分類サマリーと二層構造
+## 1. 全105実験の分類サマリーと二層構造
 
 | 区分 (`status`) | 件数 | 割合 | Block 5 における位置づけ |
 | :--- | :---: | :---: | :--- |
-| ✅ 常設標準 (`ADOPTED_BLOCK5`) | **43** | 41.3% | 現行モデル世代で費用対効果・安全性を実証済み。実務リポジトリへ標準搭載するコア構成。 |
-| 🟡 条件付き投入 (`CONDITIONAL`) | **36** | 34.6% | 特定条件（複数ファイル競合、高リスク出荷境界、2,000+ AST レガシー等）でのみ発火させる選択モジュール。 |
-| ➖ モデル進化で不要化 (`SUPERSEDED_BY_MODEL`) | **10** | 9.6% | モデル進化（`3.8-flash` / `4-carbon`）で自律解決可能となり、外在化が二重思考税や純オーバーヘッドに転じたため引き算対象。 |
-| ⛔ 逆効果（引き算対象） (`COUNTERPRODUCTIVE`) | **8** | 7.7% | Prefix Cache 破壊（`E62`/`E63`/`E70`/`E95`）や過圧縮再探索（`E58`/`E61`/`E83`）により 90% 割引後の実効コスト・精度が悪化。導入禁止。 |
+| ✅ 常設標準 (`ADOPTED_BLOCK5`) | **44** | 41.9% | 現行モデル世代で費用対効果・安全性を実証済み。実務リポジトリへ標準搭載するコア構成。 |
+| 🟡 条件付き投入 (`CONDITIONAL`) | **36** | 34.3% | 特定条件（複数ファイル競合、高リスク出荷境界、2,000+ AST レガシー等）でのみ発火させる選択モジュール。 |
+| ➖ モデル進化で不要化 (`SUPERSEDED_BY_MODEL`) | **10** | 9.5% | モデル進化（`3.8-flash` / `4-carbon`）で自律解決可能となり、外在化が二重思考税や純オーバーヘッドに転じたため引き算対象。 |
+| ⛔ 逆効果（引き算対象） (`COUNTERPRODUCTIVE`) | **8** | 7.6% | Prefix Cache 破壊（`E62`/`E63`/`E70`/`E95`）や過圧縮再探索（`E58`/`E61`/`E83`）により 90% 割引後の実効コスト・精度が悪化。導入禁止。 |
 | 🏗️ 基盤・評価基準 (`INFRA_BENCHMARK`) | **7** | 6.7% | 検証基盤の到達性・隔離採点・課金計測・世代間パレート境界そのものを確立した土台実験。 |
-| **合計** | **104** | **100.0%** | `E01`〜`E103`（103件）＋ 案A改追試 `E56A`（1件） |
+| **合計** | **105** | **100.0%** | `E01`〜`E104`（104件）＋ 案A改追試 `E56A`（1件） |
 
 ```mermaid
 flowchart LR
-    LAB["Starship 実験層<br/>全104実験 (E01-E103 + E56A)"] -->|"検証・選別"| BOD["Bill of Design 単一正本<br/>harness-bill-of-design.json"]
+    LAB["Starship 実験層<br/>全105実験 (E01-E104 + E56A)"] -->|"検証・選別"| BOD["Bill of Design 単一正本<br/>harness-bill-of-design.json"]
     BOD -->|"REQ-01..04 固定"| INFRA["不変の安全・採点基盤<br/>NIC 0枚 / 3-UID / 実消費会計"]
-    BOD -->|"Adopted 43件 -> 13 DC"| BLOCK5["Block 5 (Blueprint v2.0)<br/>設計凍結スターター標準"]
+    BOD -->|"Adopted 44件 -> 13 DC"| BLOCK5["Block 5 (Blueprint v2.0)<br/>設計凍結スターター標準"]
     BOD -->|"Conditional 36件 -> 3 DC"| COND["条件付きオンデマンド<br/>高難度・出荷ゲート限定"]
     BOD -->|"Superseded 10 + Counter 8"| SUB["引き算リスト (18件)<br/>二重思考税・キャッシュ破壊排除"]
 ```
@@ -91,8 +91,8 @@ python3 scripts/verify_harness_constraints.py selftest
 | 制約 ID | Lean 記号 | 重要度 | 根拠実験 | 検証内容 |
 | :--- | :--- | :---: | :--- | :--- |
 | `INT-REQ-IMMUTABLE` | `satisfiesImmutableReqs` | `fatal` | `E01`, `E56A`, `E85`, `E86` | 絶対要求(完全オフライン隔離・3-UID採点・非検閲・実消費会計)を満たしていません |
-| `INT-E103-CACHE-COMPACT` | `invReadCacheConsistent` | `fatal` | `E103` | readShaCache有効下でperiodicCompactionを行う場合は無効化連携が必要です([READ_CACHE_HIT]空転ループ) |
-| `INT-H01-PREFIX-STABLE` | `invPrefixStable` | `fatal` | `E25`, `E62`, `E63`, `E70`, `E95`, `E103` | Prefix Cacheが破壊されています(先頭固定無効・動的先頭注入・または無条件定期圧縮) |
+| `INT-E103-CACHE-COMPACT` | `invReadCacheConsistent` | `fatal` | `E103`, `E104` | readShaCache有効下でperiodicCompactionを行う場合は無効化連携が必要です([READ_CACHE_HIT]空転ループ) |
+| `INT-H01-PREFIX-STABLE` | `invPrefixStable` | `error` | `E25`, `E62`, `E63`, `E70`, `E95`, `E103`, `E104` | Prefix Cacheが破壊されています(先頭固定無効・動的先頭注入・または無条件定期圧縮) |
 | `INT-G01-NO-HANDBOOK` | `invNoMonolithicHandbook` | `error` | `E35`, `E103` | モノリシック規約集の常時注入は文脈干渉税を招くため禁止です |
 | `INT-G02-NO-DOUBLE-THINK` | `invNoDoubleThinkingTax` | `error` | `E27`, `E47` | 思考モデルへの外部THINK.md強制は二重思考税となります |
 | `INT-G03-MEMORY-FRESHNESS` | `invMemoryFreshness` | `error` | `E20`, `E78`, `E84`, `E88` | 一次仕様明示環境での鮮度検証なしMEMORY.mdは純オーバーヘッドです |
@@ -135,7 +135,7 @@ Block 5 の肥大化（Harness Tax）を防ぐため、以下の **18実験** �
 
 ---
 
-## 5. 全104実験 トレーサビリティ台帳（`E01`〜`E103` ＋ `E56A`）
+## 5. 全105実験 トレーサビリティ台帳（`E01`〜`E104` ＋ `E56A`）
 
 | ID | 区分 | DC | 検証モデル | テーマ | 主要知見（実測要約） | レポート |
 | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -242,4 +242,5 @@ Block 5 の肥大化（Harness Tax）を防ぐため、以下の **18実験** �
 | `E100` | ➖ モデル進化で不要化 | `DC-O03` | `gemini-3.8-flash` | Reversible Execution-Trace Branching & Replay vs. Forward-Only Workspace (Gate 1: C086) | Gate1(N=1): 双方28/28飽和・ロールバック0回のため明示的チェックポイント保存2回が+23.4%(\$0.0246vs\$0.0199)増となり不要化 | [e100-reversible-trace-branch-replay-report.md](#report=E100) |
 | `E101` | ⛔ 逆効果（引き算対象） | `DC-O03` | `gemini-3.8-flash` | Selective Blast-Radius Containment via Provenance DAG (Airlock) vs. Global Loop (Gate 1: C096) | Gate1(N=1): DAG照会ツール露出が思考Tok暴騰(18k)・精度劣化(27vs28/28)・実効コスト+475%(\$0.1152vs\$0.0200)を招き逆効果で却下 | [e101-provenance-dag-blast-containment-report.md](#report=E101) |
 | `E102` | 🟡 条件付き投入 | `DC-O03` | `gemini-3.8-flash` | Capability-Token & 2D Taint-Lattice Reference Monitor (ActiveSecHarness) vs. Regex Blacklist Guard (Gate 1: C097) | Gate1(N=1): 双方28/28・時間-24.1%(95.5s)一方、監視意識付与が思考6,176tokを誘発し実効コスト+115.1%(\$0.0453vs\$0.0211)。OS層への無言分離が条件 | [e102-capability-taint-lattice-monitor-report.md](#report=E102) |
-| `E103` | ✅ 常設標準 | `DC-H03` | `gemini-3.8-flash` | Benchmark v3 Flagship 3-Arm Comparison: Bare Loop vs. Block 5 Core vs. Kitchen-Sink Overload (V3-P1) | v3 N=3(ABC/BCA/CAB): Block 5 CoreはBare比32/32維持のまま実効コスト-74.67%(\$0.0212vs\$0.0837)・時間3.60倍速達成。全部載せKitchen-Sinkは干渉税+137.74%(\$0.0504)・9/32へ崩壊 | [e103-block5-vs-kitchen-sink-v3-report.md](#report=E103) |
+| `E103` | ✅ 常設標準 | `DC-H03` | `gemini-3.8-flash` | Benchmark v3 Flagship 3-Arm Comparison: Bare Loop vs. Block 5 Core vs. Kitchen-Sink Overload (V3-P1) | v3 N=3(ABC/BCA/CAB): Block 5 CoreはBare比32/32維持のまま実効コスト-74.67%(\$0.0212vs\$0.0837)・時間3.60倍速達成。全部載せKitchen-Sinkは干渉税+137.74%(\$0.0504)・9/32へ崩壊（※E104追試で9/32機能崩壊は100%圧縮時readShaCache無効化漏れと確定） | [e103-block5-vs-kitchen-sink-v3-report.md](#report=E103) |
+| `E104` | ✅ 常設標準 | `DC-H03` | `gemini-3.8-flash` | Benchmark v3 E103 Causal Dissection: Read-Cache Invalidation vs. Periodic Compaction Interference Tax (C107 / VM309) | v3 N=3(ABC/BCA/CAB): invalidateReadCacheOnCompact=falseは9/32崩壊を再現し、read_sha_cache.clear()単独有効化で32/32(+23.0件)へ完全回復。修正後も呼出+56.0%・再読込3.0x・非キャッシュ入力+77.5%の過負荷税が残存(実効金額はArm A T2思考外れ値によりN=3平均-11.65%/中央値+62.6%で未確定) | [e104-e103-read-cache-compaction-ablation-report.md](#report=E104) |

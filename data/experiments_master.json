@@ -7486,7 +7486,7 @@
     "mode_a_baseline": "事前に人間が固定設計した静的ハーネス（またはGround-Truthテストがある時のみ進化するオフライン改善ハーネス）で未知課題を直接実行する構成",
     "mode_b_candidate": "正解検証器不在のテスト時に、タスク内再帰（Propose-Probe-Compose による対比プローブ評価と並列/逐次ハーネス合成）＋ハーネス層再帰（経験抽出の継続還流）を行うHarness^2構成",
     "key_finding_ja": "タスク途中でのプロンプト先頭へのルール還流が毎回Prefix Cacheを全壊(cached=0)させ呼出6.3->12.3回へ倍増",
-    "verified_summary_ja": "VM275 (NIC=0 / tier1-flash-low / temp=0.7 / 3-UID分離採点 / N=3 AB-BA-AB + N=1リハ) で完了。両モードとも隠し32テスト全試行 32/32 (100.0%・天井効果) に到達する一方、Mode B では対比プローブによる事前不具合捕捉 (T2・リハで 4/5 合格) と3件の経験還流が実働したものの、タスク途中でのプロンプト先頭へのルール還流 (compose_harness_rule) の直後に Gemini Implicit Prefix Cache が都度全壊 (cached=0) し、モデル呼出 6.33→12.33回、総トークン 42",
+    "verified_summary_ja": "VM275 (NIC=0 / tier1-flash-low / temp=0.7 / 3-UID分離採点 / N=3 AB-BA-AB + N=1リハ) で完了。両モードとも隠し32テスト全試行 32/32 (100.0%・天井効果) に到達する一方、Mode B では対比プローブによる事前不具合捕捉 (T2・リハで 4/5 合格) と3件の経験還流が実働したものの、タスク途中でのプロンプト先頭へのルール還流 (compose_harness_rule) の直後に Gemini Implicit Prefix Cache が都度全壊 (cached=0) し、モデル呼出 6.33→12.33回、総トークン 42,306→116,716 (+175.88%/2.76倍)、90%キャッシュ割引実効コスト $0.0305→$0.0779 (+155.4%/2.55倍、定価 $0.0440→$0.1137)、所要時間 59.24→103.98秒 (+75.5%) へ増加。正解仕様が明瞭な課題ではタスク内オンライン再帰のキャッシュ破壊コストが重く、経験還流は Append-only 末尾注入やセッション間オフライン還流に分離すべきことを実証。",
     "adopted_run_id": "e70-vm275-20261127-01",
     "report_path": "data/reports/e70.md",
     "video_url": "",
@@ -7640,7 +7640,7 @@
     "mode_a_baseline": "コンテキスト上限接近時にウィンドウ内の過去ターンをLLM要約やトリミングで不可逆圧縮・破棄しながら作業を継続する標準In-Window Compaction構成",
     "mode_b_candidate": "全イベントをウィンドウ外の追記専用セッションログに耐久性保存し、必要時のみハーネス/モデルが位置スライスAPI（get_session_events等）で過去区間を巻き戻し再取得・変換注入する構成",
     "key_finding_ja": "2段階非飽和環境で不可逆圧縮(22.33/32)に対し外部ログ位置スライス照会が30.00/32(+23.95pt)を達成",
-    "verified_summary_ja": "VM276 (NIC=0 / tier1-flash-low / temp=0.7 / 3-UID分離採点 / N=3 AB-BA-AB + N=1リハ再検証) で完了。24件・36KBの運用セッションログに埋没した4改定 (#04/#11/#19/#22) を扱う2段階タスク SES-710 において、圧縮前 Stage 1 (router) は両モード 12/12 (100%) で同点だった一方、Stage 2 移行後の不可逆圧縮を受けた Mode A は 22.33±1.15/32 (69.79% / quota 4.0 / auditor 6.33) へ急落。これに対し外部位置スライス get_session_events を備える Mode B は 30.00±1.73/32 (93.75%、+23.95pt / T2で32/32満点 / quota 8.0 / auditor 10.0) を達成しつつ、初回プロンプト 45",
+    "verified_summary_ja": "VM276 (NIC=0 / tier1-flash-low / temp=0.7 / 3-UID分離採点 / N=3 AB-BA-AB + N=1リハ再検証) で完了。24件・36KBの運用セッションログに埋没した4改定 (#04/#11/#19/#22) を扱う2段階タスク SES-710 において、圧縮前 Stage 1 (router) は両モード 12/12 (100%) で同点だった一方、Stage 2 移行後の不可逆圧縮を受けた Mode A は 22.33±1.15/32 (69.79% / quota 4.0 / auditor 6.33) へ急落。これに対し外部位置スライス get_session_events を備える Mode B は 30.00±1.73/32 (93.75%、+23.95pt / T2で32/32満点 / quota 8.0 / auditor 10.0) を達成しつつ、初回プロンプト 45,232→8,236文字 (-81.8%)、総トークン 111,585→69,977 (-37.29%・SD -90.1%)、90%キャッシュ割引実効コスト $0.0420→$0.0352 (-16.19%、定価 $0.0947→$0.0615 -35.06%) と精度と効率の双方を劇的に改善。",
     "adopted_run_id": "e71-vm276-20261127-01",
     "report_path": "data/reports/e71.md",
     "video_url": "",
@@ -12279,7 +12279,7 @@
     "theme_ja": "Benchmark v3 Flagship 3-Arm Comparison: Bare Loop vs. Block 5 Core vs. Kitchen-Sink Overload (V3-P1)",
     "mode_a_baseline": "最小素体 Bare Loop（逐次参照・冗長ログ）および全部載せ Kitchen-Sink（モノリシック規約＋3呼出毎強制圧縮＋冗長ログ＋二重L2ゲート）",
     "mode_b_candidate": "厳選 Block 5 Core（AGENTS.md 索引・Warm Prefix Cache・バッチ/SHAキャッシュ参照・Token Killer・AST Fix-Hint）の Clean-Room 3腕比較",
-    "key_finding_ja": "v3 N=3(ABC/BCA/CAB): Block 5 CoreはBare比32/32維持のまま実効コスト-74.67%($0.0212vs$0.0837)・時間3.60倍速達成。全部載せKitchen-Sinkは干渉税+137.74%($0.0504)・9/32へ崩壊",
+    "key_finding_ja": "v3 N=3(ABC/BCA/CAB): Block 5 CoreはBare比32/32維持のまま実効コスト-74.67%($0.0212vs$0.0837)・時間3.60倍速達成。全部載せKitchen-Sinkは干渉税+137.74%($0.0504)・9/32へ崩壊（※E104追試で9/32機能崩壊は100%圧縮時readShaCache無効化漏れと確定）",
     "verified_summary_ja": "v3 N=3(ABC/BCA/CAB): Block 5 CoreはBare比32/32維持のまま実効コスト-74.67%($0.0212vs$0.0837)・総トークン-79.4%・時間3.60倍速達成。全部載せKitchen-Sinkは干渉税+137.74%($0.0504)・9/32へ崩壊",
     "adopted_run_id": "e103-vm308-20261202-01",
     "report_path": "data/reports/e103.md",
@@ -12439,6 +12439,194 @@
             "estimated_micro_usd": 26844,
             "effective_cached_usd": 0.022184,
             "estimated_usd": 0.026844
+          }
+        }
+      }
+    ]
+  },
+  {
+    "exp_id": "E104",
+    "cluster_id": "BENCHMARK_V3",
+    "status": "ADOPTED_BLOCK5",
+    "dc_ref": "DC-H03",
+    "layer": "orchestration_governance",
+    "model": "gemini-3.8-flash",
+    "adopted_n": 3,
+    "adopted_calls": 118,
+    "mode_a_avg_eff_usd": 0.051472,
+    "mode_b_avg_eff_usd": 0.053474,
+    "adopted_eff_usd": 0.451391,
+    "adopted_est_usd": 0.758913,
+    "input_tokens": 823888,
+    "output_and_thought_tokens": 37587,
+    "theme": "Benchmark v3 E103 Causal Dissection: Read-Cache Invalidation vs. Periodic Compaction Interference Tax (C107 / VM309)",
+    "theme_en": "Benchmark v3 E103 Causal Dissection: Read-Cache Invalidation vs. Periodic Compaction Interference Tax (C107 / VM309)",
+    "mode_a_en": "Curated Block 5 Core anchor without forced compaction or handbook overload",
+    "mode_b_en": "Kitchen-Sink overload with invalidateReadCacheOnCompact=false (stale cache) vs. invalidateReadCacheOnCompact=true (cleared on compaction)",
+    "key_finding_en": "v3 N=3: Flipping invalidateReadCacheOnCompact=true alone recovered all -23.0 cases (9/32 to 32/32), proving E103's collapse was 100% stateful read-cache deadlock, while +56.0% calls, 3.0x inspects, and +77.5% uncached prompt tokens remained as structural overload (N=3 dollar cost inconclusive due to an Arm A T2 thought spike: mean -11.65%, median +62.6%).",
+    "theme_ja": "Benchmark v3 E103 Causal Dissection: Read-Cache Invalidation vs. Periodic Compaction Interference Tax (C107 / VM309)",
+    "mode_a_baseline": "厳選 Block 5 Core（block5_core）および強制3ターン圧縮時に read_sha_cache を維持する旧全部載せ構成（kitchen_sink_stale_cache: invalidateReadCacheOnCompact=false）",
+    "mode_b_candidate": "強制3ターン圧縮の発火時に read_sha_cache を即時クリアする単一変数介入構成（kitchen_sink_invalidated: invalidateReadCacheOnCompact=true）",
+    "key_finding_ja": "v3 N=3(ABC/BCA/CAB): invalidateReadCacheOnCompact=falseは9/32崩壊を再現し、read_sha_cache.clear()単独有効化で32/32(+23.0件)へ完全回復。修正後も呼出+56.0%・再読込3.0x・非キャッシュ入力+77.5%の過負荷税が残存(実効金額はArm A T2思考外れ値によりN=3平均-11.65%/中央値+62.6%で未確定)",
+    "verified_summary_ja": "VM309 Benchmark v3 N=3(ABC/BCA/CAB)+リハN=1(gemini-3.8-flash LOW): invalidateReadCacheOnCompact=false(Arm B)は9/32(28.12%)崩壊を全試行再現、read_sha_cache.clear()単独有効化(Arm C)で32/32(100%, +23.0件)へ完全回復しE103崩壊の100%原因が状態キャッシュ不整合と確定。修正後もArm Cはblock5_core比で呼出+56.0%(13.00 vs 8.33)・inspect 3.0x・非キャッシュ入力+77.5%の構造的過負荷が確定(実効コストはArm A T2思考外れ値16.7k tokによりN=3平均$0.0515 vs $0.0455[-11.65%]で金額差未確定、参考中央値+62.6%[$0.0451 vs $0.0277]・リハ+128.5%)。スイート計$0.451391(定価$0.758913)。",
+    "adopted_run_id": "e104-vm309-20261208-01",
+    "report_path": "data/reports/e104.md",
+    "video_url": "",
+    "video_url_en": "",
+    "video_url_ja": "",
+    "evidence_dir": "data/runs/e104/evidence",
+    "evidence_files": [
+      "data/runs/e104/evidence/actions.json",
+      "data/runs/e104/evidence/block5-core-bundle.json",
+      "data/runs/e104/evidence/comparison-summary.json",
+      "data/runs/e104/evidence/execution-traces.json",
+      "data/runs/e104/evidence/independent-tests.json",
+      "data/runs/e104/evidence/kitchen-sink-invalidated-bundle.json",
+      "data/runs/e104/evidence/kitchen-sink-stale-cache-bundle.json",
+      "data/runs/e104/evidence/run-summary.json",
+      "data/runs/e104/evidence/usage.json"
+    ],
+    "trial_dirs": [
+      "data/runs/e104/trials/trial-01",
+      "data/runs/e104/trials/trial-02",
+      "data/runs/e104/trials/trial-03"
+    ],
+    "trials_digest": [
+      {
+        "trial_name": "trial-01",
+        "trial_index": 1,
+        "summary": {
+          "mode_a_passed_cases": 32,
+          "mode_b_passed_cases": 9,
+          "independent_cases": 32,
+          "benchmark_version": "v3.0",
+          "temperature": 0.7
+        },
+        "modes": {
+          "block5_core": {
+            "calls": 8,
+            "prompt_tokens": 56222,
+            "cached_tokens": 35300,
+            "output_tokens": 2503,
+            "thoughts_tokens": 0,
+            "effective_cached_micro_usd": 27730,
+            "estimated_micro_usd": 51556,
+            "effective_cached_usd": 0.02773,
+            "estimated_usd": 0.051556
+          },
+          "kitchen_sink_stale_cache": {
+            "calls": 18,
+            "prompt_tokens": 107395,
+            "cached_tokens": 49352,
+            "output_tokens": 1721,
+            "thoughts_tokens": 0,
+            "effective_cached_micro_usd": 53695,
+            "estimated_micro_usd": 87006,
+            "effective_cached_usd": 0.053695,
+            "estimated_usd": 0.087006
+          },
+          "kitchen_sink_invalidated": {
+            "calls": 12,
+            "prompt_tokens": 89663,
+            "cached_tokens": 49028,
+            "output_tokens": 2844,
+            "thoughts_tokens": 68,
+            "effective_cached_micro_usd": 45077,
+            "estimated_micro_usd": 78173,
+            "effective_cached_usd": 0.045077,
+            "estimated_usd": 0.078173
+          }
+        }
+      },
+      {
+        "trial_name": "trial-02",
+        "trial_index": 2,
+        "summary": {
+          "mode_a_passed_cases": 32,
+          "mode_b_passed_cases": 9,
+          "independent_cases": 32,
+          "benchmark_version": "v3.0",
+          "temperature": 0.7
+        },
+        "modes": {
+          "kitchen_sink_stale_cache": {
+            "calls": 18,
+            "prompt_tokens": 107047,
+            "cached_tokens": 50268,
+            "output_tokens": 1791,
+            "thoughts_tokens": 0,
+            "effective_cached_micro_usd": 53080,
+            "estimated_micro_usd": 87008,
+            "effective_cached_usd": 0.05308,
+            "estimated_usd": 0.087008
+          },
+          "kitchen_sink_invalidated": {
+            "calls": 12,
+            "prompt_tokens": 88832,
+            "cached_tokens": 54491,
+            "output_tokens": 2553,
+            "thoughts_tokens": 0,
+            "effective_cached_micro_usd": 39421,
+            "estimated_micro_usd": 76203,
+            "effective_cached_usd": 0.039421,
+            "estimated_usd": 0.076203
+          },
+          "block5_core": {
+            "calls": 10,
+            "prompt_tokens": 136311,
+            "cached_tokens": 102591,
+            "output_tokens": 2551,
+            "thoughts_tokens": 16753,
+            "effective_cached_micro_usd": 105379,
+            "estimated_micro_usd": 174626,
+            "effective_cached_usd": 0.105379,
+            "estimated_usd": 0.174626
+          }
+        }
+      },
+      {
+        "trial_name": "trial-03",
+        "trial_index": 3,
+        "summary": {
+          "mode_a_passed_cases": 32,
+          "mode_b_passed_cases": 9,
+          "independent_cases": 32,
+          "benchmark_version": "v3.0",
+          "temperature": 0.7
+        },
+        "modes": {
+          "kitchen_sink_invalidated": {
+            "calls": 15,
+            "prompt_tokens": 107922,
+            "cached_tokens": 57907,
+            "output_tokens": 2719,
+            "thoughts_tokens": 0,
+            "effective_cached_micro_usd": 52056,
+            "estimated_micro_usd": 91144,
+            "effective_cached_usd": 0.052056,
+            "estimated_usd": 0.091144
+          },
+          "block5_core": {
+            "calls": 7,
+            "prompt_tokens": 23147,
+            "cached_tokens": 7386,
+            "output_tokens": 2381,
+            "thoughts_tokens": 0,
+            "effective_cached_micro_usd": 21307,
+            "estimated_micro_usd": 26291,
+            "effective_cached_usd": 0.021307,
+            "estimated_usd": 0.026291
+          },
+          "kitchen_sink_stale_cache": {
+            "calls": 18,
+            "prompt_tokens": 107349,
+            "cached_tokens": 49274,
+            "output_tokens": 1703,
+            "thoughts_tokens": 0,
+            "effective_cached_micro_usd": 53646,
+            "estimated_micro_usd": 86906,
+            "effective_cached_usd": 0.053646,
+            "estimated_usd": 0.086906
           }
         }
       }

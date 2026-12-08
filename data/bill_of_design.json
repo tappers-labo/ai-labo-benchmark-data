@@ -1275,7 +1275,8 @@
         "dc_ref": "DC-H03",
         "severity": "fatal",
         "evidence": [
-          "E103"
+          "E103",
+          "E104"
         ],
         "lean_symbol": "invReadCacheConsistent",
         "description_ja": "readShaCache有効下でperiodicCompactionを行う場合は無効化連携が必要です([READ_CACHE_HIT]空転ループ)",
@@ -1300,14 +1301,15 @@
       {
         "id": "INT-H01-PREFIX-STABLE",
         "dc_ref": "DC-H01",
-        "severity": "fatal",
+        "severity": "error",
         "evidence": [
           "E25",
           "E62",
           "E63",
           "E70",
           "E95",
-          "E103"
+          "E103",
+          "E104"
         ],
         "lean_symbol": "invPrefixStable",
         "description_ja": "Prefix Cacheが破壊されています(先頭固定無効・動的先頭注入・または無条件定期圧縮)",
@@ -3058,11 +3060,11 @@
       "adopted_n": 3,
       "total_eff_usd": 0.466162,
       "theme": "Benchmark v3 Flagship 3-Arm Comparison: Bare Loop vs. Block 5 Core vs. Kitchen-Sink Overload (V3-P1)",
-      "key_finding_ja": "v3 N=3(ABC/BCA/CAB): Block 5 CoreはBare比32/32維持のまま実効コスト-74.67%($0.0212vs$0.0837)・時間3.60倍速達成。全部載せKitchen-Sinkは干渉税+137.74%($0.0504)・9/32へ崩壊",
+      "key_finding_ja": "v3 N=3(ABC/BCA/CAB): Block 5 CoreはBare比32/32維持のまま実効コスト-74.67%($0.0212vs$0.0837)・時間3.60倍速達成。全部載せKitchen-Sinkは干渉税+137.74%($0.0504)・9/32へ崩壊（※E104追試で9/32機能崩壊は100%圧縮時readShaCache無効化漏れと確定）",
       "theme_en": "Benchmark v3 Flagship 3-Arm Comparison: Bare Loop vs. Block 5 Core vs. Kitchen-Sink Overload (V3-P1)",
       "mode_a_en": "Bare unassisted sequential loop without Block 5 scoping, caching, or fix-hints",
       "mode_b_en": "Curated Block 5 Core (AGENTS.md pointer, warm prefix cache, batch/SHA-cache inspect, token-killer AST hints) vs. Kitchen-Sink Overload",
-      "key_finding_en": "v3 N=3: Block 5 Core kept 32/32 (100%) while cutting effective cost 74.67% ($0.0212 vs $0.0837) and running 3.60x faster; Kitchen-Sink Overload collapsed to 9/32 with +137.74% interference tax ($0.0504).",
+      "key_finding_en": "v3 N=3: Block 5 Core kept 32/32 (100%) while cutting effective cost 74.67% ($0.0212 vs $0.0837) and running 3.60x faster; Kitchen-Sink Overload collapsed to 9/32 with +137.74% interference tax ($0.0504) (E104 follow-up proved the 9/32 score collapse was 100% due to missing readShaCache invalidation on compaction).",
       "constraint_delta": {
         "added_constraints": [
           "INT-E103-CACHE-COMPACT"
@@ -3075,6 +3077,38 @@
         "measured_interference_tax_pct": 137.74
       },
       "report_path": "data/reports/e103.md"
+    },
+    {
+      "exp_id": "E104",
+      "status": "ADOPTED_BLOCK5",
+      "dc_ref": "DC-H03",
+      "layer": "orchestration_governance",
+      "model": "gemini-3.8-flash",
+      "adopted_n": 3,
+      "total_eff_usd": 0.451391,
+      "theme": "Benchmark v3 E103 Causal Dissection: Read-Cache Invalidation vs. Periodic Compaction Interference Tax (C107 / VM309)",
+      "key_finding_ja": "v3 N=3(ABC/BCA/CAB): invalidateReadCacheOnCompact=falseは9/32崩壊を再現し、read_sha_cache.clear()単独有効化で32/32(+23.0件)へ完全回復。修正後も呼出+56.0%・再読込3.0x・非キャッシュ入力+77.5%の過負荷税が残存(実効金額はArm A T2思考外れ値によりN=3平均-11.65%/中央値+62.6%で未確定)",
+      "theme_en": "Benchmark v3 E103 Causal Dissection: Read-Cache Invalidation vs. Periodic Compaction Interference Tax (C107 / VM309)",
+      "mode_a_en": "Curated Block 5 Core anchor without forced compaction or handbook overload",
+      "mode_b_en": "Kitchen-Sink overload with invalidateReadCacheOnCompact=false (stale cache) vs. invalidateReadCacheOnCompact=true (cleared on compaction)",
+      "key_finding_en": "v3 N=3: Flipping invalidateReadCacheOnCompact=true alone recovered all -23.0 cases (9/32 to 32/32), proving E103's collapse was 100% stateful read-cache deadlock, while +56.0% calls, 3.0x inspects, and +77.5% uncached prompt tokens remained as structural overload (N=3 dollar cost inconclusive due to an Arm A T2 thought spike: mean -11.65%, median +62.6%).",
+      "constraint_delta": {
+        "confirmed_invariants": [
+          "INT-E103-CACHE-COMPACT"
+        ],
+        "separated_economic_penalties": [
+          "periodicCompaction",
+          "monolithicHandbook",
+          "forcedReflectionGate"
+        ],
+        "recovered_cases": 23.0,
+        "remaining_calls_delta_pct": 56.0,
+        "remaining_inspect_multiplier": 3.0,
+        "remaining_uncached_prompt_delta_pct": 77.5,
+        "median_remaining_cost_tax_pct": 62.6,
+        "n3_mean_dollar_cost_inconclusive": true
+      },
+      "report_path": "data/reports/e104.md"
     }
   ]
 }
